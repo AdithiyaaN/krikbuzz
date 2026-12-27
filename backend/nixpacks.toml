@@ -4,13 +4,5 @@ nixPkgs = ["python311"]
 [phases.install]
 cmds = ["pip install -e ."]
 
-[phases.migrate]
-cmds = [
-  "alembic upgrade head",
-  "python -m app.simulator init-demo",
-  "python -m app.cli bootstrap-admin"
-]
-dependsOn = ["install"]
-
 [start]
-cmd = "uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 2"
+cmd = "bash start-api.sh"
