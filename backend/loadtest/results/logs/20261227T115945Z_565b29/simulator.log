@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-27T11:59:50.686876+00:00","level":"INFO","logger":"__main__","message":"Demo simulator started"}
+{"timestamp":"2026-12-27T12:03:10.138015+00:00","level":"INFO","logger":"__main__","message":"Demo simulator stopped"}
+{"timestamp":"2026-12-27T12:03:10.138220+00:00","level":"INFO","logger":"app.core.database.TimedQueuePool","message":"Pool disposed. Pool size: 5  Connections in pool: 0 Current Overflow: -5 Current Checked out connections: 0"}
+{"timestamp":"2026-12-27T12:03:10.138258+00:00","level":"INFO","logger":"app.core.database.TimedQueuePool","message":"Pool recreating"}

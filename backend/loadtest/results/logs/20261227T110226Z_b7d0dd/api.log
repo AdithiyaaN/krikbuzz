@@ -1,0 +1,836 @@
+INFO:     Started server process [70731]
+INFO:     Waiting for application startup.
+{"timestamp":"2026-12-27T11:02:28.117226+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API starting"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+{"timestamp":"2026-12-27T11:02:28.123728+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55647 - "GET /api/health/ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55647 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55647 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+{"timestamp":"2026-12-27T11:02:29.214861+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55655 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55659 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55652 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55651 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55656 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55650 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55657 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55658 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55653 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55649 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55654 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55655 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55652 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55650 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55649 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55653 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55656 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55651 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55654 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55650 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55657 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55652 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55655 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55658 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55659 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55649 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55653 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55650 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55654 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55657 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55656 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55655 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55652 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55651 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55658 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55659 - "POST /api/auth/register HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T11:02:30.316776+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55656 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55657 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55655 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55650 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55649 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55653 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55654 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55652 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55651 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/simulate HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:55647 - "GET /api/matches/demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55647 - "GET /api/matches/demo/predictions/markets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55652 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55653 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55654 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55656 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55655 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55657 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55658 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55659 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55691 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55692 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55693 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55690 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55695 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55697 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55712 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55720 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55704 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55707 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55705 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55708 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55711 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55698 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55715 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55716 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55701 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55718 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55722 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55723 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55725 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55726 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55699 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55709 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55696 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55719 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55714 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55702 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55694 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55700 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55713 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55721 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55727 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55724 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55710 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55717 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55652 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55652 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55652 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55653 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55652 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55653 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55652 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55653 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55652 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55651 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55653 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55650 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55649 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55647 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+{"timestamp":"2026-12-27T11:02:31.321285+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:32.328846+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55647 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55647 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55647 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55744 - "WebSocket /ws?matchId=demo&since=1" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:02:33.143549+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:02:33.334805+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:34.340536+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:35.346565+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:36.353037+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:37.358290+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:38.364619+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:39.370201+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:40.377261+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:41.384004+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:42.391756+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:43.398860+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:44.404498+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:45.411569+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:46.419589+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:47.426432+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:48.435166+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:49.440989+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:50.446796+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:51.454046+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:52.461688+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:53.469678+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:54.475119+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:55.481107+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:56.486682+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:57.491919+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:58.497362+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:02:59.502566+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:00.509402+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:01.516728+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:02.527231+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:03.533196+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:04.540186+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:05.546594+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:06.552629+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:07.556489+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:08.564073+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:09.571377+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:10.579353+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:11.585117+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:12.598705+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:13.606472+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:14.613396+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:15.620621+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:16.626794+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:17.634340+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:18.339977+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+{"timestamp":"2026-12-27T11:03:18.647743+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55847 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "GET /api/matches/demo/balls?since=1&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+{"timestamp":"2026-12-27T11:03:18.906892+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-287' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+INFO:     127.0.0.1:55847 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55849 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55848 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55850 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55852 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55851 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55856 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55853 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55855 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55847 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55854 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55861 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.936153+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:55849 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55848 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55850 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55851 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55852 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55862 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.942393+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:55863 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.946091+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:55864 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.953406+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:55865 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.957603+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:55867 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.962517+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:55853 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55856 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55847 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55855 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55869 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.973512+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:55870 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.976378+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:55872 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.984758+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:55874 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:03:18.989253+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T11:03:19.655810+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:20.663704+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:21.667856+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:22.673294+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:23.679368+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:24.687287+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:25.695203+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:26.699128+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:27.706768+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:28.713846+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:29.720553+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:30.728566+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:31.732219+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:32.737937+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:33.745268+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:34.752956+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:35.761301+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:36.765494+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:37.772251+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:38.779072+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:39.787585+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:40.795400+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:41.801018+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:42.809427+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:43.816176+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:44.822470+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:45.829734+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:46.836043+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:47.844135+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:48.849005+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:49.855080+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:50.860470+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:51.868132+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:52.875683+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:53.882548+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:54.889747+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:55.894100+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:56.901960+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:57.909263+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:58.914779+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:03:59.922881+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:00.930025+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:01.937385+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:02.944526+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:03.951756+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:03.994525+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T11:04:03.994711+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T11:04:03.994772+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T11:04:03.994825+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T11:04:03.994948+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T11:04:03.994995+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T11:04:03.995125+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T11:04:03.995222+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:04:03.996012+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:04:03.996340+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:55975 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /api/matches/demo/balls?since=19&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55976 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55977 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55978 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55982 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55983 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55980 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55981 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55979 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55984 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55976 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55977 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55978 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55979 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55975 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55980 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55976 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55977 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55978 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55975 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55976 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55979 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55977 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55980 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55989 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.584457+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:55981 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55990 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.597054+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:55978 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55975 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55976 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55982 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55979 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55977 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56006 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.621050+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:56008 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.628297+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:56009 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.632908+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:55980 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56013 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.637386+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:56018 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.651953+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:55996 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55981 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55995 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55984 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55978 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56001 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55983 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55994 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55997 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56000 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55999 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55993 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56019 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.669725+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:56020 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.672566+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:56021 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.675148+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+INFO:     127.0.0.1:56004 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56005 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56022 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.680319+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=11"}
+INFO:     127.0.0.1:56023 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.690538+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=12"}
+INFO:     127.0.0.1:56024 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.695169+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=13"}
+INFO:     127.0.0.1:56025 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.703462+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=14"}
+INFO:     127.0.0.1:56026 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.707888+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=15"}
+INFO:     127.0.0.1:56003 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56002 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56027 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.717280+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=16"}
+{"timestamp":"2026-12-27T11:04:04.752291+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-771' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753553+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-772' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753611+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-773' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753670+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-774' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753700+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-775' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753725+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-776' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753767+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-777' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753794+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-778' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753819+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-779' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:04:04.753843+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-780' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+INFO:     127.0.0.1:55975 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55978 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55977 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55976 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55980 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55981 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55979 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56036 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.785272+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=17"}
+INFO:     127.0.0.1:55983 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55982 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56037 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.788287+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=18"}
+INFO:     127.0.0.1:56038 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.790646+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=19"}
+INFO:     127.0.0.1:56039 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.792845+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=20"}
+INFO:     127.0.0.1:56040 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.795016+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=21"}
+INFO:     127.0.0.1:56041 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.797614+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=22"}
+INFO:     127.0.0.1:56042 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.806197+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=23"}
+INFO:     127.0.0.1:56043 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.810712+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=24"}
+INFO:     127.0.0.1:56044 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:04:04.818152+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=25"}
+{"timestamp":"2026-12-27T11:04:04.956438+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:05.964277+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:06.970097+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:07.974854+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:08.981790+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:09.986318+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:10.993692+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:12.000499+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:13.007435+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:14.014464+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:15.019513+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:16.026992+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:17.034405+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:18.047366+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:19.056209+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:20.061468+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:21.069094+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:22.076142+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:23.083142+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:24.087952+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:25.095510+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:26.102799+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:27.109498+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:28.116417+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:29.120229+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:30.128574+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:31.135574+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:32.141810+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:33.148647+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:34.151668+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:35.158925+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:36.166137+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:37.172481+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:38.180244+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:39.184232+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:40.190042+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:41.197278+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:42.203610+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:43.211338+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:44.214409+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:45.222212+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:46.229239+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:47.235909+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:48.243688+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:49.247433+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:49.998563+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=24"}
+{"timestamp":"2026-12-27T11:04:49.998771+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=23"}
+{"timestamp":"2026-12-27T11:04:49.998854+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=22"}
+{"timestamp":"2026-12-27T11:04:50.000114+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=21"}
+{"timestamp":"2026-12-27T11:04:50.001227+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=20"}
+{"timestamp":"2026-12-27T11:04:50.002525+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=19"}
+{"timestamp":"2026-12-27T11:04:50.004538+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=18"}
+{"timestamp":"2026-12-27T11:04:50.005304+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=17"}
+{"timestamp":"2026-12-27T11:04:50.006573+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=16"}
+{"timestamp":"2026-12-27T11:04:50.007497+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=15"}
+{"timestamp":"2026-12-27T11:04:50.009310+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=14"}
+{"timestamp":"2026-12-27T11:04:50.010646+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=13"}
+{"timestamp":"2026-12-27T11:04:50.011486+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=12"}
+{"timestamp":"2026-12-27T11:04:50.013203+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=11"}
+{"timestamp":"2026-12-27T11:04:50.014680+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T11:04:50.015562+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T11:04:50.017368+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T11:04:50.018421+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T11:04:50.019425+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T11:04:50.022646+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T11:04:50.022772+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T11:04:50.023550+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T11:04:50.027455+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:04:50.027975+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:04:50.028626+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+{"timestamp":"2026-12-27T11:04:50.254935+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:56149 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56149 - "GET /api/matches/demo/balls?since=38&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56149 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56149 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56150 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56151 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56152 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56153 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56155 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56154 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56156 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56149 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56161 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56157 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56159 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56170 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56160 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56162 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56168 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56163 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56164 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56171 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56169 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56167 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56158 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56165 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56172 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56173 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56151 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56153 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56166 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56155 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56175 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T11:04:51.262576+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:52.269397+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:53.276296+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:54.281971+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:55.287952+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:56.295260+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:57.302029+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:58.306731+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:04:59.314622+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:00.320707+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:01.328080+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:02.334069+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:03.339991+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:04.346475+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:05.352269+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:06.358255+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:07.363269+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:08.369556+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:09.378330+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:10.382747+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:11.388910+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:12.393711+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:13.401009+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:14.406938+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:15.412986+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:16.418780+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:17.426372+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:18.433264+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:19.437954+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:20.443298+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/websockets/websockets_sansio_impl.py", line 421, in run_asgi
+    result = await self.app(self.scope, self.receive, self.send)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 377, in handle
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 205, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 202, in app
+    await func(session)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 873, in app
+    await dependant.call(**solved_result.values)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/main.py", line 111, in match_feed
+    user = consume_ticket(db, ticket) if ticket else None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/services/websocket.py", line 57, in consume_ticket
+    user_id = db.scalar(
+              ^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+INFO:     connection rejected (500 Internal Server Error)
+INFO:     127.0.0.1:56150 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56152 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56174 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56178 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56179 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56182 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T11:05:21.447460+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:22.452886+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:23.461407+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:24.469190+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:25.474645+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:26.483312+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:27.488610+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:28.495171+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:29.500909+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:30.505879+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:31.512282+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:32.520497+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:33.525697+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:34.532161+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:35.536643+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:36.545428+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:37.553805+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:38.560615+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:39.565627+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:40.571506+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:41.578176+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:42.583918+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:43.589705+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:44.597063+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:45.601596+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:46.607651+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:47.613781+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:48.620911+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:49.628437+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:50.635353+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/websockets/websockets_sansio_impl.py", line 421, in run_asgi
+    result = await self.app(self.scope, self.receive, self.send)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 377, in handle
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 205, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 202, in app
+    await func(session)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 873, in app
+    await dependant.call(**solved_result.values)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/main.py", line 111, in match_feed
+    user = consume_ticket(db, ticket) if ticket else None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/services/websocket.py", line 57, in consume_ticket
+    user_id = db.scalar(
+              ^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+INFO:     connection rejected (500 Internal Server Error)
+INFO:     Shutting down
+INFO:     connection rejected (500 Internal Server Error)
+{"timestamp":"2026-12-27T11:05:51.642559+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:52.650046+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:53.656608+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:54.664590+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:55.671605+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:56.679065+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:05:57.686199+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}

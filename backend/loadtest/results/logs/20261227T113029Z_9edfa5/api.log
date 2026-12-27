@@ -1,0 +1,406 @@
+INFO:     Started server process [73534]
+INFO:     Waiting for application startup.
+{"timestamp":"2026-12-27T11:30:31.683971+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API starting"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+{"timestamp":"2026-12-27T11:30:31.690949+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:58043 - "GET /api/health/ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58043 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58048 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58046 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58047 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58050 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58055 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58045 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58051 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58055 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58045 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58046 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58050 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58047 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58051 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58048 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58055 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58045 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58046 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58047 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58050 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58051 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58048 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58045 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58046 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58047 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58048 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58045 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58051 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58046 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58050 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58047 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/simulate HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58043 - "GET /api/matches/demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "GET /api/matches/demo/predictions/markets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58049 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58050 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58052 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58051 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58053 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58054 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58055 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58081 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58076 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58079 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58075 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58092 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58088 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58080 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58077 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58113 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58085 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58094 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58093 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58096 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58098 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58097 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58101 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58103 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58100 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58107 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58109 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58089 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58114 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58112 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58090 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58082 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58083 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58102 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58106 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58110 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58086 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58095 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58105 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58111 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58084 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58091 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58099 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58108 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58050 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58048 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58047 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58045 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58046 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58043 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58043 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58122 - "WebSocket /ws?matchId=demo&since=1" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:30:36.537456+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:31:21.674687+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:58137 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58137 - "GET /api/matches/demo/balls?since=1&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58137 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58137 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58138 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58139 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58140 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58137 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58145 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58151 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.233500+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:58143 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58142 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58139 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58141 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58144 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58146 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58138 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58152 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.243440+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:58153 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.246204+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:58140 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58143 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58137 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58155 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.259651+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:58156 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.262504+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:58157 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.266636+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:58138 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58142 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58141 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58139 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58159 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.278319+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:58160 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.282814+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:58161 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.286094+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:58162 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:31:22.291657+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T11:32:07.384140+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T11:32:07.384760+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T11:32:07.385095+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T11:32:07.385296+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T11:32:07.385542+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T11:32:07.385648+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T11:32:07.385760+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T11:32:07.385854+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:32:07.385931+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:32:07.386163+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:58183 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /api/matches/demo/balls?since=19&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58184 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58186 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58185 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58192 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58187 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58190 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58191 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58189 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58184 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58185 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58186 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58187 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58183 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58188 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58184 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58185 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58186 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58183 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58187 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58198 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:07.970269+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:58184 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58185 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58199 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:07.983738+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:58203 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:07.987593+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:58186 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58187 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58189 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58216 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.014402+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:58190 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58183 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58184 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58191 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58207 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58185 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58224 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.037512+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:58225 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.041603+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:58226 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.048970+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:58227 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.053428+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:58192 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58205 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58209 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58208 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58210 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58204 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58215 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58187 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58214 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58186 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58206 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58213 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58211 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58229 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.077806+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:58231 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.080574+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+INFO:     127.0.0.1:58233 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.083108+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=11"}
+INFO:     127.0.0.1:58234 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.085800+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=12"}
+INFO:     127.0.0.1:58235 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.088750+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=13"}
+INFO:     127.0.0.1:58236 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.100555+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=14"}
+INFO:     127.0.0.1:58212 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58185 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58184 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58190 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58191 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58189 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58240 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.135457+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=15"}
+INFO:     127.0.0.1:58241 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.138784+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=16"}
+INFO:     127.0.0.1:58192 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.146869+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=17"}
+INFO:     127.0.0.1:58243 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.153331+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=18"}
+INFO:     127.0.0.1:58186 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58187 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58245 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.157975+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=19"}
+INFO:     127.0.0.1:58246 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.163543+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=20"}
+INFO:     127.0.0.1:58248 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.168290+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=21"}
+INFO:     127.0.0.1:58250 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.173611+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=22"}
+INFO:     127.0.0.1:58251 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.179925+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=23"}
+INFO:     127.0.0.1:58204 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58252 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.186857+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=24"}
+INFO:     127.0.0.1:58253 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:32:08.197679+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=25"}
+{"timestamp":"2026-12-27T11:32:53.256432+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=24"}
+{"timestamp":"2026-12-27T11:32:53.257315+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=23"}
+{"timestamp":"2026-12-27T11:32:53.257493+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=22"}
+{"timestamp":"2026-12-27T11:32:53.257652+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=21"}
+{"timestamp":"2026-12-27T11:32:53.258019+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=20"}
+{"timestamp":"2026-12-27T11:32:53.258141+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=19"}
+{"timestamp":"2026-12-27T11:32:53.258277+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=18"}
+{"timestamp":"2026-12-27T11:32:53.258526+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=17"}
+{"timestamp":"2026-12-27T11:32:53.258668+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=16"}
+{"timestamp":"2026-12-27T11:32:53.259024+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=15"}
+{"timestamp":"2026-12-27T11:32:53.259131+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=14"}
+{"timestamp":"2026-12-27T11:32:53.259264+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=13"}
+{"timestamp":"2026-12-27T11:32:53.259357+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=12"}
+{"timestamp":"2026-12-27T11:32:53.259453+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=11"}
+{"timestamp":"2026-12-27T11:32:53.259550+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T11:32:53.259652+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T11:32:53.259737+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T11:32:53.259820+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T11:32:53.259905+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T11:32:53.259992+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T11:32:53.260332+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T11:32:53.260423+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T11:32:53.260584+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:32:53.260672+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:32:53.260749+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:58282 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58282 - "GET /api/matches/demo/balls?since=38&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58282 - "GET /api/matches/demo HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+{"timestamp":"2026-12-27T11:32:54.145536+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API shutting down"}
+{"timestamp":"2026-12-27T11:32:54.791023+00:00","level":"INFO","logger":"app.core.database.TimedQueuePool","message":"Pool disposed. Pool size: 5  Connections in pool: 0 Current Overflow: -5 Current Checked out connections: 0"}
+{"timestamp":"2026-12-27T11:32:54.791502+00:00","level":"INFO","logger":"app.core.database.TimedQueuePool","message":"Pool recreating"}
+INFO:     Application shutdown complete.
+INFO:     Finished server process [73534]

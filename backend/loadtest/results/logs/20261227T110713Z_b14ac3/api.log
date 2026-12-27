@@ -1,0 +1,521 @@
+INFO:     Started server process [71606]
+INFO:     Waiting for application startup.
+{"timestamp":"2026-12-27T11:07:15.159634+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API starting"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+{"timestamp":"2026-12-27T11:07:15.165450+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:56616 - "GET /api/health/ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56616 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56616 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56619 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56622 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56618 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56623 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56620 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56624 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56625 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56626 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56628 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56627 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56619 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56618 - "POST /api/auth/register HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T11:07:16.207250+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:56620 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56622 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56623 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56624 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56619 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56618 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56620 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56622 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56623 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56619 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56618 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56620 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56622 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56623 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56624 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56619 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56618 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56620 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56622 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56623 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56619 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56618 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56620 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56624 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56622 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T11:07:17.217432+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:56616 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/simulate HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56616 - "GET /api/matches/demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56616 - "GET /api/matches/demo/predictions/markets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56622 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56624 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56623 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56627 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56625 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56628 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56626 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56650 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56654 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56653 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56651 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56658 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56655 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56660 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56679 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56688 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56671 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56670 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56665 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56667 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56672 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56674 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56675 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56677 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56678 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56680 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56683 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56686 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56685 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56687 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56664 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56669 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56673 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56676 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56681 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56682 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56657 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56668 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56661 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56656 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56666 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56662 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56659 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56684 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56621 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56621 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56621 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56622 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56621 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56622 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56621 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56623 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56622 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56621 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56616 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56619 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56620 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:56618 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+{"timestamp":"2026-12-27T11:07:18.223027+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:19.231181+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:56616 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56616 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56616 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56700 - "WebSocket /ws?matchId=demo&since=1" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:20.020045+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:07:20.236196+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:21.242153+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:22.247518+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:23.254251+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:24.261572+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:25.268768+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:26.275188+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:27.280139+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:28.287097+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:28.461215+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:56719 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56719 - "GET /api/matches/demo/balls?since=1&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56719 - "GET /api/matches/demo/balls?since=4&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56719 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56719 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56721 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56723 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56722 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56719 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56724 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56720 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56728 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56726 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56725 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56727 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56734 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.020676+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:56721 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56723 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56735 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.034189+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:56738 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.037029+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:56740 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.040160+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:56727 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56719 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56720 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56726 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56724 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56725 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56743 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.051665+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:56744 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.054015+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:56745 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.056423+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:56746 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.058673+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:56747 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.060790+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:56748 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:29.063989+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T11:07:29.292638+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:30.298075+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:31.303755+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:31.369390+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-190' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:07:32.309591+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:33.316751+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:34.323214+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:35.330712+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:36.337619+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:37.343796+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:37.526917+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T11:07:37.527460+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T11:07:37.527653+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T11:07:37.527816+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T11:07:37.528243+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T11:07:37.528422+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T11:07:37.528625+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T11:07:37.528840+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:07:37.529161+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:07:37.529480+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:56779 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56779 - "GET /api/matches/demo/balls?since=5&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56779 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56779 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56780 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56785 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56781 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56783 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56782 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56786 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56787 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56784 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56790 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56789 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56791 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56788 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56794 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56779 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56796 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56793 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56795 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56803 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56792 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56805 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56781 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56800 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56798 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56780 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56814 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:38.128844+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:56804 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56782 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56815 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:07:38.132241+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:07:38.349090+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:39.355207+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:40.362172+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:41.368030+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:42.375086+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:43.382022+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:44.389541+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:45.394970+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:46.400158+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:47.407461+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:48.413697+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:49.421480+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:50.428090+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:51.435892+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:52.444182+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:53.449987+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:54.456097+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:55.461024+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:56.466885+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:57.473513+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:58.477914+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:07:59.482446+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:00.489324+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:01.497389+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:02.502610+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:03.508764+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:04.514169+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:05.519410+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:06.526809+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:08:07.534417+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/websockets/websockets_sansio_impl.py", line 421, in run_asgi
+    result = await self.app(self.scope, self.receive, self.send)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 377, in handle
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 205, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 202, in app
+    await func(session)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 873, in app
+    await dependant.call(**solved_result.values)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/main.py", line 111, in match_feed
+    user = consume_ticket(db, ticket) if ticket else None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/services/websocket.py", line 57, in consume_ticket
+    user_id = db.scalar(
+              ^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+INFO:     connection rejected (500 Internal Server Error)
+INFO:     127.0.0.1:56787 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56786 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56783 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56817 - "WebSocket /ws?matchId=demo&since=8" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     Shutting down
+{"timestamp":"2026-12-27T11:08:08.165516+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/websockets/websockets_sansio_impl.py", line 421, in run_asgi
+    result = await self.app(self.scope, self.receive, self.send)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 377, in handle
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 205, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 202, in app
+    await func(session)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 873, in app
+    await dependant.call(**solved_result.values)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/main.py", line 152, in match_feed
+    if not await asyncio.to_thread(_user_token_is_current, session_factory, user_id, token_version):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/main.py", line 243, in _user_token_is_current
+    user = db.scalar(select(User).where(User.id == user_id))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+{"timestamp":"2026-12-27T11:08:08.182047+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     Waiting for application shutdown.
+{"timestamp":"2026-12-27T11:08:08.264183+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API shutting down"}
+INFO:     Application shutdown complete.
+INFO:     Finished server process [71606]

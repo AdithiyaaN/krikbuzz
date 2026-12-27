@@ -1,0 +1,2002 @@
+INFO:     Started server process [75303]
+INFO:     Waiting for application startup.
+{"timestamp":"2026-12-27T11:59:47.485390+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API starting"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+{"timestamp":"2026-12-27T11:59:47.492421+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:61049 - "GET /api/health/ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61049 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61049 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61049 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61058 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61055 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61056 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61059 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61057 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61060 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61062 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61061 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61055 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61056 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61060 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61058 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61059 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61057 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61062 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61061 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61055 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61059 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61057 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61058 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61060 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61056 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61062 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61061 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61055 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61059 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61052 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61057 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61060 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61058 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61056 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61053 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61054 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61061 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/simulate HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:61049 - "GET /api/matches/demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61049 - "GET /api/matches/demo/predictions/markets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61057 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61058 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61056 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61059 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61062 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61060 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61061 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61082 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61084 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61083 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61085 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61088 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61099 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61105 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61086 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61093 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61095 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61098 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61087 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61100 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61102 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61090 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61106 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61091 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61109 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61111 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61112 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61117 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61115 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61119 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61089 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61103 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61107 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61110 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61114 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61116 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61097 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61104 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61113 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61118 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61108 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61101 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61092 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61056 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61056 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61056 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61056 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61057 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61055 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61054 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61052 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61053 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:61049 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61049 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61049 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61130 - "WebSocket /ws?matchId=demo&since=1" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:59:52.298659+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:61049 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61133 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61135 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61137 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61138 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61139 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61140 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61141 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61144 - "GET /api/health/pool HTTP/1.1" 200 OK
+{"timestamp":"2026-12-27T12:00:37.268095+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:61144 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61144 - "GET /api/matches/demo/balls?since=1&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61144 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61144 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61150 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61148 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61151 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61152 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61149 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61144 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61162 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.828001+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:61155 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61156 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61153 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61151 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61152 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61150 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61149 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61148 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61154 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61163 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.838429+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:61164 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.841560+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:61165 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.843771+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:61166 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.845896+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:61167 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.848058+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:61144 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61155 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61173 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.866173+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:61174 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.872226+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:61153 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61175 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.884327+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:61148 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61179 - "WebSocket /ws?matchId=demo&since=19" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:00:37.894454+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+INFO:     127.0.0.1:61144 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61183 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61189 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61190 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61191 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61196 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61197 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61200 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61201 - "GET /api/health/pool HTTP/1.1" 200 OK
+{"timestamp":"2026-12-27T12:01:23.021901+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T12:01:23.022310+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T12:01:23.022442+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T12:01:23.022548+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T12:01:23.022668+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T12:01:23.022755+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T12:01:23.022978+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T12:01:23.023056+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T12:01:23.023132+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T12:01:23.023213+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:61207 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61207 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61207 - "GET /api/matches/demo/balls?since=19&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61207 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61209 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61210 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61208 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61211 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61213 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61214 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61212 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61215 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61216 - "GET /api/matches/demo/balls?since=37&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61207 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61207 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61208 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61209 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61210 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61211 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61207 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61212 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61208 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61209 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61210 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61207 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61208 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61211 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61212 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61221 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.605530+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:61209 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61210 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61208 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61213 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61207 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61211 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61224 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.628501+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:61228 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.631693+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:61229 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.636637+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:61209 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61210 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61214 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61212 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61244 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.661130+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:61245 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.664148+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:61246 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.670620+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:61208 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61216 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61211 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61225 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61232 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61233 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61215 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61207 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61213 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61231 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61230 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61234 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61237 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61235 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61238 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61209 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61249 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.700642+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:61250 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.705466+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:61251 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.707765+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+INFO:     127.0.0.1:61252 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.713688+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=11"}
+INFO:     127.0.0.1:61253 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.715860+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=12"}
+INFO:     127.0.0.1:61254 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.718517+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=13"}
+INFO:     127.0.0.1:61255 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.724270+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=14"}
+INFO:     127.0.0.1:61256 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.733083+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=15"}
+INFO:     127.0.0.1:61239 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61236 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61257 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.738576+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=16"}
+INFO:     127.0.0.1:61258 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.750087+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=17"}
+INFO:     127.0.0.1:61208 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61266 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.771036+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=18"}
+INFO:     127.0.0.1:61207 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61270 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.789744+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=19"}
+INFO:     127.0.0.1:61213 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61209 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61210 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61211 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61212 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61214 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61271 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.801104+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=20"}
+INFO:     127.0.0.1:61272 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.804281+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=21"}
+INFO:     127.0.0.1:61273 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.808458+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=22"}
+INFO:     127.0.0.1:61274 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.812633+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=23"}
+INFO:     127.0.0.1:61275 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.818609+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=24"}
+INFO:     127.0.0.1:61276 - "WebSocket /ws?matchId=demo&since=38" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T12:01:23.822917+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=25"}
+INFO:     127.0.0.1:61207 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61282 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61289 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61290 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61302 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61311 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61313 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61314 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61324 - "GET /api/health/pool HTTP/1.1" 200 OK
+{"timestamp":"2026-12-27T12:02:09.199134+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=24"}
+{"timestamp":"2026-12-27T12:02:09.199784+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=23"}
+{"timestamp":"2026-12-27T12:02:09.199952+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=22"}
+{"timestamp":"2026-12-27T12:02:09.200088+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=21"}
+{"timestamp":"2026-12-27T12:02:09.200567+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=20"}
+{"timestamp":"2026-12-27T12:02:09.200692+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=19"}
+{"timestamp":"2026-12-27T12:02:09.200793+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=18"}
+{"timestamp":"2026-12-27T12:02:09.200883+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=17"}
+{"timestamp":"2026-12-27T12:02:09.201107+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=16"}
+{"timestamp":"2026-12-27T12:02:09.201191+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=15"}
+{"timestamp":"2026-12-27T12:02:09.201261+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=14"}
+{"timestamp":"2026-12-27T12:02:09.201337+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=13"}
+{"timestamp":"2026-12-27T12:02:09.201419+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=12"}
+{"timestamp":"2026-12-27T12:02:09.201499+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=11"}
+{"timestamp":"2026-12-27T12:02:09.201576+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T12:02:09.201660+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T12:02:09.201961+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T12:02:09.202065+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T12:02:09.202149+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T12:02:09.202238+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T12:02:09.202308+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T12:02:09.202384+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T12:02:09.202459+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T12:02:09.202535+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T12:02:09.202621+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:61324 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61324 - "GET /api/matches/demo/balls?since=38&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61324 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61324 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61325 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61326 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61327 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61328 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61329 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61334 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61332 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61330 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61333 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61324 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61331 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61338 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61335 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61341 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61336 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61344 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61337 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61347 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61339 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61346 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61342 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61340 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61325 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61343 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61327 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61349 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61354 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61352 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61345 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T12:02:39.855225+00:00","level":"WARNING","logger":"app.main","message":"WebSocket ticket validation timed out waiting for a database connection"}
+INFO:     127.0.0.1:61386 - "WebSocket /ws?matchId=demo&since=56" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T12:03:09.873680+00:00","level":"WARNING","logger":"app.main","message":"WebSocket ticket validation timed out waiting for a database connection"}
+INFO:     127.0.0.1:61387 - "WebSocket /ws?matchId=demo&since=56" 403
+INFO:     connection rejected (403 Forbidden)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 535, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/dependencies/utils.py", line 857, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/dependencies.py", line 34, in get_current_user
+    user = db.scalar(select(User).where(User.id == user_id))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/protocols/http/httptools_impl.py", line 437, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py", line 1222, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 2969, in app
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1940, in _handle_selected
+    await route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1926, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 3055, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1955, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 119, in replay_balls
+    match = _lookup_match(db, match_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/api/routes/matches.py", line 30, in _lookup_match
+    match = db.scalar(query)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2616, in scalar
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1282, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/app/core/database.py", line 108, in _do_get
+    return super()._do_get()
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/adithiyaan/adithiyaa/Projects/krikbuzz-live/backend/.venv/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 165, in _do_get
+    raise exc.TimeoutError(
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/21/3o7r)
+INFO:     127.0.0.1:61563 - "GET /api/health/pool HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+{"timestamp":"2026-12-27T12:03:10.384921+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API shutting down"}
+{"timestamp":"2026-12-27T12:03:10.771455+00:00","level":"INFO","logger":"app.core.database.TimedQueuePool","message":"Pool disposed. Pool size: 5  Connections in pool: 0 Current Overflow: -5 Current Checked out connections: 0"}
+{"timestamp":"2026-12-27T12:03:10.771685+00:00","level":"INFO","logger":"app.core.database.TimedQueuePool","message":"Pool recreating"}
+INFO:     Application shutdown complete.
+INFO:     Finished server process [75303]

@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-27T10:52:25.379584+00:00","level":"INFO","logger":"app.services.commentary","message":"Commentary worker started"}
+{"timestamp":"2026-12-27T10:53:51.984074+00:00","level":"INFO","logger":"app.services.commentary","message":"Commentary worker started"}
+{"timestamp":"2026-12-27T10:53:52.584233+00:00","level":"ERROR","logger":"app.services.commentary","message":"Commentary worker iteration failed","exception_type":"OperationalError"}
+{"timestamp":"2026-12-27T10:53:53.586256+00:00","level":"ERROR","logger":"app.services.commentary","message":"Commentary worker iteration failed","exception_type":"OperationalError"}
+{"timestamp":"2026-12-27T10:53:55.589479+00:00","level":"ERROR","logger":"app.services.commentary","message":"Commentary worker iteration failed","exception_type":"OperationalError"}

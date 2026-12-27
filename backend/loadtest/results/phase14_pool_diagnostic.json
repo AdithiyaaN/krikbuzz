@@ -1,0 +1,252 @@
+{
+  "backend_resources": {
+    "average_cpu_percent_sum": 23.225,
+    "max_cpu_percent_sum": 66.6,
+    "max_rss_mb_sum": 998.562,
+    "sample_count": 4
+  },
+  "commentary_provider_performance": {
+    "latency_ms": {
+      "count": 0,
+      "max_ms": null,
+      "median_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "measured": false,
+    "note": "No external commentary provider was configured; deterministic mode has no provider request latency.",
+    "outcomes": {}
+  },
+  "database_and_commentary_correctness": {
+    "api_restart_reconnects_observed": false,
+    "ball_sequence_count_unique": true,
+    "ball_sequences_monotonic": true,
+    "chat_rows": 0,
+    "chat_sequence_count_unique": true,
+    "chat_sequences_monotonic": true,
+    "commentary_caught_up": true,
+    "commentary_completion_percent": 100.0,
+    "commentary_persist_delay": {
+      "count": 6,
+      "max_ms": 280.9,
+      "median_ms": 191.604,
+      "p95_ms": 280.9,
+      "p99_ms": 280.9
+    },
+    "commentary_retries_total": 0,
+    "commentary_rows": 6,
+    "completed_commentary_rows": 6,
+    "deterministic_commentary_rows": 6,
+    "duplicate_commentary_balls": 0,
+    "duplicate_prediction_groups": 0,
+    "duplicate_prediction_rejected": true,
+    "duplicate_prediction_status_409": 50,
+    "fan_simulator_control_status": 403,
+    "http_5xx_count": 0,
+    "missing_commentary_results": 0,
+    "overall_replay_complete": true,
+    "persisted_ball_count": 6,
+    "postgres_connections": {
+      "active": 1,
+      "configured_app_pool_capacity": 45,
+      "estimated_pool_utilization_percent": 24.444,
+      "idle": 10,
+      "max_connections": 100,
+      "total": 11
+    },
+    "postgres_settings": {
+      "effective_cache_size": "4GB",
+      "work_mem": "4MB"
+    },
+    "prediction_rows": 50,
+    "predictions_all_accepted": true,
+    "predictions_submitted_before_simulator": 50,
+    "settled_prediction_rows": 50,
+    "unauthorized_me_status": 401
+  },
+  "environment": {
+    "api_url": "http://127.0.0.1:8100/api",
+    "api_workers": 1,
+    "architecture": "arm64",
+    "client_count_max": 50,
+    "commentary_provider": "none",
+    "database": {
+      "database_host": "127.0.0.1",
+      "database_name": "krikbuzz_phase14_loadtest",
+      "max_connections": 100,
+      "postgres_version": "PostgreSQL 16.16 (Homebrew) on aarch64-apple-darwin25.6.0, compiled by Apple clang version 21.0.0 (clang-2100.4.1.1), 64-bit",
+      "shared_buffers": "128MB"
+    },
+    "database_max_overflow": "10",
+    "database_pool_size": "5",
+    "database_pool_timeout_seconds": "5",
+    "logical_cpu_count": 10,
+    "physical_memory_bytes": 17179869184,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "processor_description": "arm",
+    "python": "3.11.18",
+    "scenario_duration_seconds": 12.0,
+    "simulator_delivery_interval_seconds": 3,
+    "sustained_duration_seconds": 12.0
+  },
+  "failure_tests": [],
+  "generated_at_utc": "2026-12-27T11:45:09Z",
+  "http_status_counts": {
+    "200": 60,
+    "201": 151,
+    "401": 1,
+    "403": 1,
+    "409": 50
+  },
+  "overall_50_viewer_pass": false,
+  "process_log_audit": {
+    "api.log": {
+      "database_error_lines": 0,
+      "error_lines": 0
+    },
+    "commentary-worker.log": {
+      "database_error_lines": 0,
+      "error_lines": 0
+    },
+    "simulator.log": {
+      "database_error_lines": 0,
+      "error_lines": 0
+    }
+  },
+  "report": "Krikbuzz Live Phase 14 load and reliability benchmark",
+  "rest_latency_by_endpoint": {
+    "/auth/me": {
+      "count": 1,
+      "max_ms": 4.57,
+      "median_ms": 4.57,
+      "p95_ms": 4.57,
+      "p99_ms": 4.57
+    },
+    "/auth/register": {
+      "count": 51,
+      "max_ms": 514.425,
+      "median_ms": 296.845,
+      "p95_ms": 448.127,
+      "p99_ms": 514.425
+    },
+    "/auth/ws-ticket": {
+      "count": 50,
+      "max_ms": 796.448,
+      "median_ms": 326.446,
+      "p95_ms": 683.727,
+      "p99_ms": 796.448
+    },
+    "/health": {
+      "count": 1,
+      "max_ms": 6.949,
+      "median_ms": 6.949,
+      "p95_ms": 6.949,
+      "p99_ms": 6.949
+    },
+    "/health/pool": {
+      "count": 4,
+      "max_ms": 8.269,
+      "median_ms": 6.142,
+      "p95_ms": 8.269,
+      "p99_ms": 8.269
+    },
+    "/matches/demo": {
+      "count": 2,
+      "max_ms": 9.605,
+      "median_ms": 7.728,
+      "p95_ms": 9.605,
+      "p99_ms": 9.605
+    },
+    "/matches/demo/balls?since=999999999999": {
+      "count": 52,
+      "max_ms": 512.794,
+      "median_ms": 90.128,
+      "p95_ms": 422.772,
+      "p99_ms": 512.794
+    },
+    "/matches/demo/predictions": {
+      "count": 100,
+      "max_ms": 342.454,
+      "median_ms": 158.657,
+      "p95_ms": 321.039,
+      "p99_ms": 342.454
+    },
+    "/matches/demo/predictions/markets": {
+      "count": 1,
+      "max_ms": 9.586,
+      "median_ms": 9.586,
+      "p95_ms": 9.586,
+      "p99_ms": 9.586
+    },
+    "/matches/demo/simulate": {
+      "count": 1,
+      "max_ms": 7.39,
+      "median_ms": 7.39,
+      "p95_ms": 7.39,
+      "p99_ms": 7.39
+    }
+  },
+  "runtime_diagnostics": {
+    "max_active_websocket_connections": 50,
+    "max_checkout_wait_ms": 96.366,
+    "max_connection_hold_ms": 329.475,
+    "max_listener_reconnect_count": 0,
+    "max_notification_catch_up_runs": 8,
+    "max_pool_checked_out": 0,
+    "max_pool_peak_checked_out": 15,
+    "max_pool_timeout_count": 0,
+    "max_websocket_background_tasks": 0,
+    "sample_count": 4
+  },
+  "scenarios": [
+    {
+      "api_restart_injected": false,
+      "ball_delivery_latency": {
+        "count": 250,
+        "max_ms": 23.367,
+        "median_ms": 11.136,
+        "p95_ms": 22.98,
+        "p99_ms": 23.307
+      },
+      "ball_events_received_after_replay": 250,
+      "chat_posts": 0,
+      "clients": 50,
+      "connection_attempts": 50,
+      "connection_success_rate_percent": 100.0,
+      "duplicate_events": 0,
+      "duration_seconds": 12.0,
+      "end_seq": 6,
+      "failed_connections": 0,
+      "intentional_disconnects": 0,
+      "missing_events_after_replay": 0,
+      "name": "50_viewers",
+      "out_of_order_events": 0,
+      "persisted_balls_during_scenario": 5,
+      "reconnect_attempts": 0,
+      "reconnect_success_rate_percent": null,
+      "reconnect_successes": 0,
+      "recovered_events_by_rest_replay": 0,
+      "replay_complete": true,
+      "replay_requests": 0,
+      "start_seq": 1,
+      "successful_connections": 50,
+      "unexpected_disconnects": 0
+    }
+  ],
+  "targets": {
+    "50_concurrent_viewers": true,
+    "50_viewer_websocket_connections_succeeded": true,
+    "authentication_and_admin_authorization_correct": true,
+    "ball_delivery_p95_under_1_second": true,
+    "chat_rate_limit_correct": false,
+    "commentary_worker_restart_recovered": false,
+    "duplicate_commentary_zero": true,
+    "missing_commentary_zero": true,
+    "missing_events_after_replay_zero": true,
+    "postgres_restart_recovered": true,
+    "prediction_concurrency_correct": true,
+    "regular_50_viewer_connections_stable": true,
+    "sustained_50_viewer_connections_stable": false,
+    "unexpected_http_5xx_zero": true
+  }
+}

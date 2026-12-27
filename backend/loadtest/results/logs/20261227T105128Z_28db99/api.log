@@ -1,0 +1,248 @@
+INFO:     Started server process [68698]
+INFO:     Waiting for application startup.
+{"timestamp":"2026-12-27T10:51:29.895510+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API starting"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+{"timestamp":"2026-12-27T10:51:29.902533+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "GET /api/health/ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65244 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65244 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65246 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65248 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65254 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65249 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65247 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65252 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65250 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65255 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65251 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65253 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65256 - "POST /api/auth/register HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T10:51:30.967174+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65246 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65247 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65248 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65254 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65249 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65252 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65253 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65251 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65250 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65255 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65256 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65246 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65247 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65248 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65249 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65250 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65246 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65247 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65248 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65249 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65250 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65251 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65246 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65247 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65248 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65249 - "POST /api/auth/register HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T10:51:31.997217+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65250 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65246 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65247 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65251 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65252 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65248 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/simulate HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/predictions/markets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65249 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65250 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65251 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65253 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65255 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65252 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65254 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65256 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65278 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65280 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65279 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65282 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65283 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65287 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65289 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65285 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65291 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65296 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65293 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65286 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65297 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65300 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65302 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65304 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65305 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65303 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65290 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65310 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65312 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65314 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65292 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65299 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65284 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65307 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65309 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65311 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65315 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65295 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65301 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65308 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65316 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65306 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65298 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65313 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65249 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65249 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65249 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65250 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65249 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65250 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65249 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65251 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65250 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65249 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65244 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65247 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65248 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:65246 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+{"timestamp":"2026-12-27T10:51:33.000249+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T10:51:34.007087+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65333 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:35.012109+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65336 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:36.015914+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65340 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65341 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:37.022471+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65344 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65345 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:38.028415+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65349 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:39.034845+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65353 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65354 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:40.040459+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65357 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65358 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:41.045077+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65361 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65362 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:42.049181+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65365 - "WebSocket /ws" 403
+INFO:     connection rejected (403 Forbidden)
+{"timestamp":"2026-12-27T10:51:43.052970+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:65244 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65244 - "GET /api/api/matches/demo/balls?since=1&limit=500 HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+{"timestamp":"2026-12-27T10:51:43.762728+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API shutting down"}
+INFO:     Application shutdown complete.
+INFO:     Finished server process [68698]

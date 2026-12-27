@@ -1,0 +1,488 @@
+INFO:     Started server process [70420]
+INFO:     Waiting for application startup.
+{"timestamp":"2026-12-27T11:00:52.023697+00:00","level":"INFO","logger":"app.main","message":"Krikbuzz API starting"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)
+{"timestamp":"2026-12-27T11:00:52.030722+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55233 - "GET /api/health/ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55233 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55233 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55236 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55240 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55241 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55237 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55235 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55243 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55239 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55238 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55242 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55245 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55244 - "POST /api/auth/register HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T11:00:53.130973+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55239 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55235 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55237 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55241 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55240 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55236 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55238 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55242 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55243 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55244 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55245 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55235 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55237 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55236 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55238 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55239 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55240 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55241 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55235 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55236 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55237 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55238 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55239 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55240 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55235 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55241 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55236 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55237 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55238 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55235 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55240 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55239 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/auth/register HTTP/1.1" 201 Created
+{"timestamp":"2026-12-27T11:00:54.135731+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/simulate HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:55233 - "GET /api/matches/demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55233 - "GET /api/matches/demo/predictions/markets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55239 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55240 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55241 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55242 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55243 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55245 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55244 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55270 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55269 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55268 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55284 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55272 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55274 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55296 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55271 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55282 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55288 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55267 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55283 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55290 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55273 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55292 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55295 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55297 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55301 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55278 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55302 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55304 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55305 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55280 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55281 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55287 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55293 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55276 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55300 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55303 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55307 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55289 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55294 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55299 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55306 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55291 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55279 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55298 - "POST /api/matches/demo/predictions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55239 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55239 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55239 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55239 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55240 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55238 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55237 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55235 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55236 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:55233 - "POST /api/matches/demo/predictions HTTP/1.1" 409 Conflict
+{"timestamp":"2026-12-27T11:00:55.138748+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:00:56.147584+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55233 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55233 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55233 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55320 - "WebSocket /ws?matchId=demo&since=1" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:00:56.803194+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:00:57.153019+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:00:58.160053+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:00:59.165413+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:00.170497+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:01.177902+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:02.183317+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:03.189173+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:04.194550+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:05.202115+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:05.238143+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:55339 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55339 - "GET /api/matches/demo/balls?since=1&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55339 - "GET /api/matches/demo/balls?since=4&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55339 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55339 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55340 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55345 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55344 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55339 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55341 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55342 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55348 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55343 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55354 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.797624+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:55346 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55347 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55340 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55355 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.810173+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:55345 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55341 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55343 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55339 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55342 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55344 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55360 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.817311+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:55361 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.820452+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:55362 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.825498+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:55363 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.829522+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:55364 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.834655+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:55365 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.838816+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:55346 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55347 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55366 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.850671+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:55367 - "WebSocket /ws?matchId=demo&since=5" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:05.853274+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T11:01:06.208826+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:07.215539+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:08.222627+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:08.299509+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-190' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:09.227794+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:10.232939+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:11.237776+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:12.244857+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:13.252240+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:14.257955+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:14.307603+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T11:01:14.307855+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T11:01:14.307936+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T11:01:14.308002+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T11:01:14.308060+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T11:01:14.308218+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T11:01:14.308381+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T11:01:14.309055+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:01:14.309974+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:01:14.310353+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+INFO:     127.0.0.1:55391 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55391 - "GET /api/matches/demo/balls?since=5&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55391 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55391 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55392 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55395 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55393 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55396 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55397 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55394 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55404 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55405 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55399 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55403 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55400 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55407 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55416 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55398 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55401 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55408 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55391 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55426 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.903750+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=1"}
+INFO:     127.0.0.1:55414 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55402 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55412 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55406 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55392 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55397 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55413 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55399 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55393 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55400 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55405 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55403 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55395 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55394 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55411 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55396 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55404 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55427 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.919522+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=2"}
+INFO:     127.0.0.1:55428 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.923826+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=3"}
+INFO:     127.0.0.1:55429 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.927077+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=4"}
+INFO:     127.0.0.1:55430 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.931347+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=5"}
+INFO:     127.0.0.1:55415 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55431 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.937031+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=6"}
+INFO:     127.0.0.1:55433 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.944138+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=7"}
+INFO:     127.0.0.1:55434 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.950572+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=8"}
+INFO:     127.0.0.1:55410 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55391 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55407 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55414 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55398 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55401 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55408 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55435 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.956218+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=9"}
+INFO:     127.0.0.1:55402 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55436 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.964302+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=10"}
+INFO:     127.0.0.1:55437 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.971646+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=11"}
+INFO:     127.0.0.1:55438 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.978100+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=12"}
+INFO:     127.0.0.1:55412 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55406 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55441 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.985975+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=13"}
+INFO:     127.0.0.1:55442 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.991777+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=14"}
+INFO:     127.0.0.1:55443 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:14.998161+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=15"}
+INFO:     127.0.0.1:55392 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55393 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55444 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.004468+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=16"}
+INFO:     127.0.0.1:55445 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.010728+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=17"}
+INFO:     127.0.0.1:55446 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.017404+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=18"}
+INFO:     127.0.0.1:55394 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55447 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.025378+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=19"}
+INFO:     127.0.0.1:55449 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.030467+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=20"}
+INFO:     127.0.0.1:55450 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.036612+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=21"}
+INFO:     127.0.0.1:55395 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55451 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.041525+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=22"}
+INFO:     127.0.0.1:55453 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.046914+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=23"}
+INFO:     127.0.0.1:55454 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.052388+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=24"}
+INFO:     127.0.0.1:55456 - "WebSocket /ws?matchId=demo&since=8" [accepted]
+INFO:     connection open
+{"timestamp":"2026-12-27T11:01:15.057915+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket connected; active_match_subscriptions=25"}
+{"timestamp":"2026-12-27T11:01:15.264351+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:16.269077+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:17.275770+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:18.287707+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:18.344214+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-313' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344453+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-314' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344509+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-315' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344559+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-316' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344587+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-317' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344611+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-318' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344648+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-319' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344673+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-320' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344696+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-321' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:18.344719+00:00","level":"ERROR","logger":"asyncio","message":"Task was destroyed but it is pending!\ntask: <Task pending name='Task-322' coro=<Queue.get() running at /opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/queues.py:158> wait_for=<Future pending cb=[Task.task_wakeup()]>>"}
+{"timestamp":"2026-12-27T11:01:19.295608+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:20.299945+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:21.305789+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:22.313487+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:22.865483+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=24"}
+{"timestamp":"2026-12-27T11:01:22.866402+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=23"}
+{"timestamp":"2026-12-27T11:01:22.867367+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=22"}
+{"timestamp":"2026-12-27T11:01:22.868227+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=21"}
+{"timestamp":"2026-12-27T11:01:22.869084+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=20"}
+{"timestamp":"2026-12-27T11:01:22.869906+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=19"}
+{"timestamp":"2026-12-27T11:01:22.870836+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=18"}
+{"timestamp":"2026-12-27T11:01:22.871697+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=17"}
+{"timestamp":"2026-12-27T11:01:22.872574+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=16"}
+{"timestamp":"2026-12-27T11:01:22.873511+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=15"}
+{"timestamp":"2026-12-27T11:01:22.874339+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=14"}
+{"timestamp":"2026-12-27T11:01:22.875172+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=13"}
+{"timestamp":"2026-12-27T11:01:22.875992+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=12"}
+{"timestamp":"2026-12-27T11:01:22.876620+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=11"}
+{"timestamp":"2026-12-27T11:01:22.877623+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=10"}
+{"timestamp":"2026-12-27T11:01:22.878455+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=9"}
+{"timestamp":"2026-12-27T11:01:22.879059+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=8"}
+{"timestamp":"2026-12-27T11:01:22.879891+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=7"}
+{"timestamp":"2026-12-27T11:01:22.880686+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=6"}
+{"timestamp":"2026-12-27T11:01:22.881664+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=5"}
+{"timestamp":"2026-12-27T11:01:22.882437+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=4"}
+{"timestamp":"2026-12-27T11:01:22.883268+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=3"}
+{"timestamp":"2026-12-27T11:01:22.884018+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=2"}
+{"timestamp":"2026-12-27T11:01:22.884619+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=1"}
+{"timestamp":"2026-12-27T11:01:22.885432+00:00","level":"INFO","logger":"app.services.websocket","message":"WebSocket disconnected; active_match_subscriptions=0"}
+{"timestamp":"2026-12-27T11:01:23.319902+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+INFO:     127.0.0.1:55475 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55475 - "GET /api/matches/demo/balls?since=8&limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55475 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55475 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55476 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55482 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55479 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55478 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55481 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55477 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55485 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55487 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55491 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55489 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55480 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55484 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55475 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55490 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55488 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55483 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55506 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55494 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55513 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55507 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55492 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55503 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55498 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55502 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55493 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55497 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55499 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55500 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55505 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55486 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55476 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55527 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55508 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55509 - "POST /api/auth/ws-ticket HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55487 - "GET /api/matches/demo/balls?since=999999999999 HTTP/1.1" 200 OK
+{"timestamp":"2026-12-27T11:01:24.324970+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:25.331344+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:26.336585+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:27.343904+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:28.350603+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:29.356587+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:30.361438+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:31.369804+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:32.377918+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:33.384443+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:34.391640+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:35.395588+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:36.402867+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:37.410682+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:38.416123+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:39.423371+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:40.430426+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:41.436998+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:42.444741+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}
+{"timestamp":"2026-12-27T11:01:43.450895+00:00","level":"INFO","logger":"app.services.websocket","message":"PostgreSQL notification listener connected"}

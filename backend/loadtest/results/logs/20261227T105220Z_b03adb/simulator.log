@@ -1,0 +1,8 @@
+{"timestamp":"2026-12-27T10:52:25.382002+00:00","level":"INFO","logger":"__main__","message":"Demo simulator started"}
+{"timestamp":"2026-12-27T10:53:52.901247+00:00","level":"WARNING","logger":"__main__","message":"Simulator lock connection lost; checking controller ownership again"}
+{"timestamp":"2026-12-27T10:53:52.902862+00:00","level":"ERROR","logger":"__main__","message":"Simulator could not reconnect to PostgreSQL","exception_type":"OperationalError"}
+{"timestamp":"2026-12-27T10:53:53.906323+00:00","level":"ERROR","logger":"__main__","message":"Simulator could not reconnect to PostgreSQL","exception_type":"OperationalError"}
+{"timestamp":"2026-12-27T10:53:54.913060+00:00","level":"ERROR","logger":"__main__","message":"Simulator could not reconnect to PostgreSQL","exception_type":"OperationalError"}
+{"timestamp":"2026-12-27T10:53:55.918367+00:00","level":"ERROR","logger":"__main__","message":"Simulator could not reconnect to PostgreSQL","exception_type":"OperationalError"}
+{"timestamp":"2026-12-27T10:53:56.923178+00:00","level":"ERROR","logger":"__main__","message":"Simulator could not reconnect to PostgreSQL","exception_type":"OperationalError"}
+{"timestamp":"2026-12-27T10:53:57.936171+00:00","level":"INFO","logger":"__main__","message":"Demo simulator stopped"}

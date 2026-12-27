@@ -1,0 +1,20 @@
+{
+  "cleanup_timer_ms": 250,
+  "checkout_timeout_seconds": 2,
+  "before": {
+    "request_id": "probe_bf35202e0150",
+    "backend_pids": [78237,78238,78239,78240,78241,78242,78243,78244,78245,78246,78247,78248,78249,78250,78251],
+    "threads": 4,
+    "release_lag_ms": 1768.31,
+    "held_ms": 2018.32,
+    "handshake": "WebSocketDisconnect"
+  },
+  "after": {
+    "request_id": "probe_0d9a97a8546a",
+    "backend_pids": [78478,78479,78480,78481,78482,78483,78484,78485,78486,78487,78488,78489,78490,78491,78492],
+    "threads": 4,
+    "release_lag_ms": 1.40,
+    "held_ms": 251.41,
+    "handshake": "accepted"
+  }
+}

@@ -1,0 +1,1462 @@
+{
+  "backend_resources": {
+    "average_cpu_percent_sum": 16.19,
+    "max_cpu_percent_sum": 100.2,
+    "max_rss_mb_sum": 1044.406,
+    "sample_count": 10
+  },
+  "commentary_provider_performance": {
+    "latency_ms": {
+      "count": 0,
+      "max_ms": null,
+      "median_ms": null,
+      "p95_ms": null,
+      "p99_ms": null
+    },
+    "measured": false,
+    "note": "No external commentary provider was configured; deterministic mode has no provider request latency.",
+    "outcomes": {}
+  },
+  "database_and_commentary_correctness": {
+    "api_restart_reconnects_observed": false,
+    "ball_sequence_count_unique": true,
+    "ball_sequences_monotonic": true,
+    "chat_rows": 0,
+    "chat_sequence_count_unique": true,
+    "chat_sequences_monotonic": true,
+    "commentary_caught_up": true,
+    "commentary_completion_percent": 100.0,
+    "commentary_persist_delay": {
+      "count": 19,
+      "max_ms": 279.312,
+      "median_ms": 138.982,
+      "p95_ms": 279.312,
+      "p99_ms": 279.312
+    },
+    "commentary_retries_total": 0,
+    "commentary_rows": 19,
+    "completed_commentary_rows": 19,
+    "deterministic_commentary_rows": 19,
+    "duplicate_commentary_balls": 0,
+    "duplicate_prediction_groups": 0,
+    "duplicate_prediction_rejected": true,
+    "duplicate_prediction_status_409": 50,
+    "fan_simulator_control_status": 403,
+    "http_5xx_count": 0,
+    "missing_commentary_results": 0,
+    "overall_replay_complete": true,
+    "persisted_ball_count": 19,
+    "postgres_connections": {
+      "active": 1,
+      "configured_app_pool_capacity": 45,
+      "estimated_pool_utilization_percent": 26.667,
+      "idle": 11,
+      "max_connections": 100,
+      "total": 12
+    },
+    "postgres_settings": {
+      "effective_cache_size": "4GB",
+      "work_mem": "4MB"
+    },
+    "prediction_rows": 50,
+    "predictions_all_accepted": true,
+    "predictions_submitted_before_simulator": 50,
+    "settled_prediction_rows": 50,
+    "unauthorized_me_status": 401
+  },
+  "environment": {
+    "api_url": "http://127.0.0.1:8100/api",
+    "api_workers": 1,
+    "architecture": "arm64",
+    "client_count_max": 50,
+    "commentary_provider": "none",
+    "database": {
+      "database_host": "127.0.0.1",
+      "database_name": "krikbuzz_phase14_loadtest_rerun",
+      "max_connections": 100,
+      "postgres_version": "PostgreSQL 16.16 (Homebrew) on aarch64-apple-darwin25.6.0, compiled by Apple clang version 21.0.0 (clang-2100.4.1.1), 64-bit",
+      "shared_buffers": "128MB"
+    },
+    "database_max_overflow": "10",
+    "database_pool_size": "5",
+    "database_pool_timeout_seconds": "30",
+    "logical_cpu_count": 10,
+    "physical_memory_bytes": 17179869184,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "processor_description": "arm",
+    "python": "3.11.18",
+    "scenario_duration_seconds": 45.0,
+    "simulator_delivery_interval_seconds": 3,
+    "sustained_duration_seconds": 90.0
+  },
+  "failure_tests": [],
+  "generated_at_utc": "2026-12-27T11:58:58Z",
+  "http_status_counts": {
+    "200": 66,
+    "201": 151,
+    "401": 1,
+    "403": 1,
+    "409": 50
+  },
+  "overall_50_viewer_pass": false,
+  "postgres_activity_diagnostics": {
+    "recent_samples": [
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 1,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.469,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          }
+        ],
+        "sampled_at_epoch": 1798372688.170308
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 1,
+            "max_transaction_age_ms": 43.469,
+            "state": "active",
+            "wait_event": "transactionid",
+            "wait_event_type": "Lock"
+          },
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 8,
+            "max_transaction_age_ms": 44.415,
+            "state": "active",
+            "wait_event": "tuple",
+            "wait_event_type": "Lock"
+          },
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 1,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 1,
+            "max_transaction_age_ms": 44.247,
+            "state": "idle in transaction",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 4,
+            "max_transaction_age_ms": 3.251,
+            "state": "idle in transaction",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 2.212,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          }
+        ],
+        "sampled_at_epoch": 1798372690.1784341
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 0.926,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372692.184762
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.7,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372694.191749
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 0.762,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372696.195955
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.392,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372698.199771
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.048,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372700.205353
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.433,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372702.209256
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 1,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 1,
+            "max_transaction_age_ms": 1.266,
+            "state": "idle in transaction",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.01,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372704.215092
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 0.826,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372706.219161
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 0.751,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372708.2215161
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.552,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372710.228554
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.619,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372712.23421
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.066,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372714.240619
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 0.542,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372716.244127
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.413,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372718.2489972
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.52,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372720.2551029
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.429,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372722.260733
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.563,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372724.267334
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.634,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372726.27308
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.698,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372728.279212
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.628,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372730.286251
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 1.055,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372732.291004
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 0.898,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372734.296788
+      },
+      {
+        "processes": [
+          {
+            "application_name": "krikbuzz-api",
+            "connections": 5,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-commentary",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          },
+          {
+            "application_name": "krikbuzz-phase14-monitor",
+            "connections": 1,
+            "max_transaction_age_ms": 0.736,
+            "state": "active",
+            "wait_event": "",
+            "wait_event_type": ""
+          },
+          {
+            "application_name": "krikbuzz-simulator",
+            "connections": 2,
+            "max_transaction_age_ms": 0.0,
+            "state": "idle",
+            "wait_event": "ClientRead",
+            "wait_event_type": "Client"
+          }
+        ],
+        "sampled_at_epoch": 1798372736.300888
+      }
+    ],
+    "sample_count": 25,
+    "sample_errors": 0
+  },
+  "process_log_audit": {
+    "api.log": {
+      "database_error_lines": 0,
+      "error_lines": 0
+    },
+    "commentary-worker.log": {
+      "database_error_lines": 0,
+      "error_lines": 0
+    },
+    "simulator.log": {
+      "database_error_lines": 0,
+      "error_lines": 0
+    }
+  },
+  "report": "Krikbuzz Live Phase 14 load and reliability benchmark",
+  "rest_latency_by_endpoint": {
+    "/auth/me": {
+      "count": 1,
+      "max_ms": 4.636,
+      "median_ms": 4.636,
+      "p95_ms": 4.636,
+      "p99_ms": 4.636
+    },
+    "/auth/register": {
+      "count": 51,
+      "max_ms": 681.983,
+      "median_ms": 370.009,
+      "p95_ms": 627.259,
+      "p99_ms": 681.983
+    },
+    "/auth/ws-ticket": {
+      "count": 50,
+      "max_ms": 865.054,
+      "median_ms": 378.413,
+      "p95_ms": 767.811,
+      "p99_ms": 865.054
+    },
+    "/health": {
+      "count": 1,
+      "max_ms": 7.157,
+      "median_ms": 7.157,
+      "p95_ms": 7.157,
+      "p99_ms": 7.157
+    },
+    "/health/pool": {
+      "count": 10,
+      "max_ms": 301.497,
+      "median_ms": 6.076,
+      "p95_ms": 301.497,
+      "p99_ms": 301.497
+    },
+    "/matches/demo": {
+      "count": 2,
+      "max_ms": 10.229,
+      "median_ms": 8.531,
+      "p95_ms": 10.229,
+      "p99_ms": 10.229
+    },
+    "/matches/demo/balls?since=999999999999": {
+      "count": 52,
+      "max_ms": 583.72,
+      "median_ms": 87.842,
+      "p95_ms": 518.234,
+      "p99_ms": 583.72
+    },
+    "/matches/demo/predictions": {
+      "count": 100,
+      "max_ms": 365.012,
+      "median_ms": 155.826,
+      "p95_ms": 327.251,
+      "p99_ms": 365.012
+    },
+    "/matches/demo/predictions/markets": {
+      "count": 1,
+      "max_ms": 9.463,
+      "median_ms": 9.463,
+      "p95_ms": 9.463,
+      "p99_ms": 9.463
+    },
+    "/matches/demo/simulate": {
+      "count": 1,
+      "max_ms": 8.904,
+      "median_ms": 8.904,
+      "p95_ms": 8.904,
+      "p99_ms": 8.904
+    }
+  },
+  "runtime_diagnostics": {
+    "max_active_websocket_connections": 50,
+    "max_checkout_wait_ms": 100.98,
+    "max_connection_hold_ms": 603.672,
+    "max_listener_reconnect_count": 0,
+    "max_notification_catch_up_runs": 32,
+    "max_pool_checked_out": 3,
+    "max_pool_peak_checked_out": 15,
+    "max_pool_timeout_count": 0,
+    "max_websocket_background_tasks": 0,
+    "recent_samples": [
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 6.25,
+          "average_connection_hold_ms": 0.845,
+          "checked_in": 1,
+          "checked_out": 0,
+          "checkin_count": 1,
+          "checkout_count": 1,
+          "checkout_wait_count": 1,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 6.25,
+          "max_connection_hold_ms": 0.845,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 1,
+          "pool_overflow": -4,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 0,
+        "notification_catch_up_runs": 0,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 0
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 3.578,
+          "average_connection_hold_ms": 30.735,
+          "checked_in": 2,
+          "checked_out": 3,
+          "checkin_count": 541,
+          "checkout_count": 543,
+          "checkout_wait_count": 544,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [
+            {
+              "age_ms": 8.119,
+              "thread_name": "AnyIO worker thread"
+            },
+            {
+              "age_ms": 1.366,
+              "thread_name": "uvloop_2"
+            }
+          ],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 0,
+        "notification_catch_up_runs": 0,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 34
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.989,
+          "average_connection_hold_ms": 25.727,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 669,
+          "checkout_count": 669,
+          "checkout_wait_count": 669,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 12,
+        "notification_catch_up_runs": 4,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.936,
+          "average_connection_hold_ms": 25.291,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 681,
+          "checkout_count": 681,
+          "checkout_wait_count": 681,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 24,
+        "notification_catch_up_runs": 8,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.885,
+          "average_connection_hold_ms": 24.868,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 693,
+          "checkout_count": 693,
+          "checkout_wait_count": 693,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 36,
+        "notification_catch_up_runs": 12,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.836,
+          "average_connection_hold_ms": 24.461,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 705,
+          "checkout_count": 705,
+          "checkout_wait_count": 705,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 48,
+        "notification_catch_up_runs": 16,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.64,
+          "average_connection_hold_ms": 22.869,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 767,
+          "checkout_count": 767,
+          "checkout_wait_count": 767,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 60,
+        "notification_catch_up_runs": 20,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.6,
+          "average_connection_hold_ms": 22.534,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 779,
+          "checkout_count": 779,
+          "checkout_wait_count": 779,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 72,
+        "notification_catch_up_runs": 24,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.56,
+          "average_connection_hold_ms": 22.205,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 791,
+          "checkout_count": 791,
+          "checkout_wait_count": 791,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 84,
+        "notification_catch_up_runs": 28,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      },
+      {
+        "database_pool": {
+          "average_checkout_wait_ms": 2.522,
+          "average_connection_hold_ms": 21.886,
+          "checked_in": 5,
+          "checked_out": 0,
+          "checkin_count": 803,
+          "checkout_count": 803,
+          "checkout_wait_count": 803,
+          "configured_max_connections": 15,
+          "configured_max_overflow": 10,
+          "configured_pool_size": 5,
+          "max_checkout_wait_ms": 100.98,
+          "max_connection_hold_ms": 603.672,
+          "oldest_active_checkouts": [],
+          "peak_checked_out": 15,
+          "pool_overflow": 0,
+          "pool_size": 5,
+          "pool_timeout_count": 0
+        },
+        "notification_catch_up_queries": 96,
+        "notification_catch_up_runs": 32,
+        "notification_listener_reconnect_count": 0,
+        "websocket_background_tasks": 0,
+        "websocket_connections": 50
+      }
+    ],
+    "sample_count": 10
+  },
+  "scenarios": [
+    {
+      "api_restart_injected": false,
+      "ball_delivery_latency": {
+        "count": 900,
+        "max_ms": 39.547,
+        "median_ms": 11.683,
+        "p95_ms": 28.694,
+        "p99_ms": 37.774
+      },
+      "ball_events_received_after_replay": 900,
+      "chat_posts": 0,
+      "clients": 50,
+      "connection_attempts": 50,
+      "connection_success_rate_percent": 100.0,
+      "duplicate_events": 0,
+      "duration_seconds": 45.0,
+      "end_seq": 19,
+      "failed_connections": 0,
+      "intentional_disconnects": 0,
+      "missing_events_after_replay": 0,
+      "name": "50_viewers",
+      "out_of_order_events": 0,
+      "persisted_balls_during_scenario": 18,
+      "reconnect_attempts": 0,
+      "reconnect_success_rate_percent": null,
+      "reconnect_successes": 0,
+      "recovered_events_by_rest_replay": 0,
+      "replay_complete": true,
+      "replay_requests": 0,
+      "start_seq": 1,
+      "successful_connections": 50,
+      "unexpected_disconnects": 0
+    }
+  ],
+  "targets": {
+    "50_concurrent_viewers": true,
+    "50_viewer_websocket_connections_succeeded": true,
+    "authentication_and_admin_authorization_correct": true,
+    "ball_delivery_p95_under_1_second": true,
+    "chat_rate_limit_correct": false,
+    "commentary_worker_restart_recovered": false,
+    "duplicate_commentary_zero": true,
+    "missing_commentary_zero": true,
+    "missing_events_after_replay_zero": true,
+    "postgres_restart_recovered": true,
+    "prediction_concurrency_correct": true,
+    "regular_50_viewer_connections_stable": true,
+    "sustained_50_viewer_connections_stable": false,
+    "unexpected_http_5xx_zero": true
+  }
+}
