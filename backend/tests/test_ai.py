@@ -318,6 +318,7 @@ def test_groq_compatible_adapter_accepts_mocked_chat_completion(ai_client, monke
     def mock_request(request, *, timeout):
         captured["url"] = request.full_url
         captured["authorization"] = request.get_header("Authorization")
+        captured["user_agent"] = request.get_header("User-agent")
         captured["payload"] = json.loads(request.data)
         captured["timeout"] = timeout
         return MockResponse()
@@ -328,6 +329,7 @@ def test_groq_compatible_adapter_accepts_mocked_chat_completion(ai_client, monke
     )))
     assert captured["url"] == "https://api.groq.com/openai/v1/chat/completions"
     assert captured["authorization"] == "Bearer test-groq-key"
+    assert captured["user_agent"] == "OpenAI/Python"
     assert captured["payload"]["model"] == "openai/gpt-oss-20b"
     assert captured["timeout"] == 3
     assert result.text == "The persisted score is 1/0."

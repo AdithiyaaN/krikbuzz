@@ -71,7 +71,11 @@ class OpenAICompatibleProvider:
         http_request = urllib.request.Request(
             endpoint,
             data=body,
-            headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"},
+            headers={
+                "Authorization": f"Bearer {self.api_key}",
+                "Content-Type": "application/json",
+                "User-Agent": "OpenAI/Python",
+            },
             method="POST",
         )
         try:
