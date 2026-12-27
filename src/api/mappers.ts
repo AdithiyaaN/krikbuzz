@@ -41,6 +41,7 @@ function mapInnings(detail: MatchDetail['current_innings']): Innings | undefined
     target: detail.target ?? undefined,
     batters,
     bowlers,
+    extras: { wides: detail.extras.wides, noBalls: detail.extras.no_balls, byes: detail.extras.byes, legByes: detail.extras.leg_byes },
     fallOfWickets: [],
   };
 }

@@ -35,6 +35,7 @@ export interface Innings {
   target?: number;
   batters: Batter[];
   bowlers: Bowler[];
+  extras?: { wides: number; noBalls: number; byes: number; legByes: number };
   fallOfWickets: { batter: string; score: number; over: string }[];
 }
 
