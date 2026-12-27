@@ -19,7 +19,7 @@ def main() -> None:
 
     if arguments.command == "bootstrap-admin":
         settings = get_settings()
-    engine = create_database_engine(settings, application_name="krikbuzz-cli")
+        engine = create_database_engine(settings, application_name="krikbuzz-cli")
         try:
             session_factory = create_session_factory(engine)
             with session_factory() as db:
