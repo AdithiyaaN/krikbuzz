@@ -349,6 +349,7 @@ def test_openai_compatible_provider_sanitizes_auth_and_rate_limit_errors(ai_clie
         provider._generate_sync(GenerationRequest(task="ask_match", instructions="Use facts.", facts={"score": "1/0"}))
     assert "never-log-this" not in str(error.value)
     assert "private response" not in str(error.value)
+    assert f"HTTP {status}" in str(error.value)
 
 
 def test_ask_match_provider_timeout_uses_explicit_deterministic_fallback(ai_client) -> None:

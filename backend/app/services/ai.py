@@ -79,6 +79,9 @@ class OpenAICompatibleProvider:
                 data = json.loads(response.read(1_000_000).decode("utf-8"))
             text = data["choices"][0]["message"]["content"]
             return GenerationResponse(text=text, provider=self.provider_name, model=self.model_name)
+        except urllib.error.HTTPError as exc:
+            # HTTP status is useful for operations; never include response text or request details.
+            raise ProviderUnavailable(f"AI provider returned HTTP {exc.code}") from None
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError, IndexError, TypeError, ValueError) as exc:
             # Do not include provider payloads or secrets in the exception text.
             raise ProviderUnavailable("AI provider request failed") from exc

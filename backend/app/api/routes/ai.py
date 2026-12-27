@@ -10,7 +10,7 @@ from app.api.routes.matches import _lookup_match
 from app.models.ai import Commentary
 from app.models.match import Match
 from app.schemas.ai import AskMatchFact, AskMatchRequest, AskMatchResponse, CommentaryReplayResponse, CommentaryResponse
-from app.services.ai import GenerationRequest
+from app.services.ai import GenerationRequest, ProviderUnavailable
 from app.services.ask_match import AskRateLimited, answer_has_field_grounded_numbers, consume_ask_rate_limit, retrieve_answer_facts
 
 logger = logging.getLogger(__name__)
@@ -71,6 +71,11 @@ async def ask_match(
                 answer = generated
                 provider_name = result.provider
                 model_name = result.model
+        except ProviderUnavailable as exc:
+            # ProviderUnavailable messages contain only a generic failure or HTTP status.
+            logger.info("Ask Match provider unavailable (%s); returning deterministic persisted facts", exc)
+        except asyncio.TimeoutError:
+            logger.info("Ask Match provider timed out; returning deterministic persisted facts")
         except Exception:
             # Provider errors are intentionally not returned or logged with request content.
             logger.info("Ask Match provider unavailable; returning deterministic persisted facts")
