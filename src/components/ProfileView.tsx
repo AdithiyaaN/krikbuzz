@@ -19,7 +19,7 @@ export const ProfileView: React.FC<{ user: PublicUser; onLogout: () => void }> =
   const points = predictions.reduce((sum, item) => sum + (item.awarded_points ?? 0), 0);
   const correct = predictions.filter(item => item.result === 'exact' || item.result === 'adjacent').length;
   const accuracy = settled.length ? Math.round((correct / settled.length) * 100) : 0;
-  const stats = [['Points', points.toLocaleString()], ['Predictions', String(predictions.length)], ['Scoring', String(correct)], ['Accuracy', `${accuracy}%`]];
+  const stats = [['Points', points.toLocaleString()], ['Predictions', String(predictions.length)], ['Correct calls', String(correct)], ['Accuracy', `${accuracy}%`]];
 
   return <div className="space-y-5 pb-10">
     <header className="kb-page-header"><div><p className="kb-kicker">Your account</p><h1 className="kb-title mt-2">Fan profile</h1></div><button onClick={onLogout} className="kb-button-secondary px-3 py-2.5 text-xs"><LogOut className="h-4 w-4" />Sign out</button></header>

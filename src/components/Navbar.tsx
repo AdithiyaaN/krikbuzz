@@ -6,6 +6,7 @@ interface NavbarProps {
   currentTab: string;
   setCurrentTab: (tab: string) => void;
   isLoggedIn: boolean;
+  authLoading: boolean;
   onOpenAuth: () => void;
   username?: string;
 }
@@ -19,9 +20,11 @@ const links = [
   { id: 'ai-analyst', label: 'Ask the Match', icon: WandSparkles },
 ];
 
-export const Navbar: React.FC<NavbarProps> = ({ currentTab, setCurrentTab, isLoggedIn, onOpenAuth, username }) => {
+export const Navbar: React.FC<NavbarProps> = ({ currentTab, setCurrentTab, isLoggedIn, authLoading, onOpenAuth, username }) => {
   const { connectionStatus } = useLiveFeed();
-  const connectionLabel = !isLoggedIn
+  const connectionLabel = authLoading
+    ? 'RESTORING SESSION'
+    : !isLoggedIn
     ? 'SIGN IN FOR LIVE'
     : connectionStatus === 'connected'
       ? 'LIVE DATA CONNECTED'
@@ -53,7 +56,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentTab, setCurrentTab, isLog
         </div>
         {isLoggedIn ? <button onClick={() => setCurrentTab('profile')} className="flex items-center gap-2 border border-[#343b35] bg-[#111615] px-2.5 py-2 text-xs font-bold text-white hover:border-[#768371]" aria-label={`Open ${username ?? 'user'} profile`}>
           <span className="grid h-6 w-6 place-items-center bg-[#c8f36c] text-[11px] font-black text-[#0c110c]">{(username || 'U').slice(0, 1).toUpperCase()}</span><span className="hidden max-w-24 truncate sm:block">{username}</span>
-        </button> : <button onClick={onOpenAuth} className="kb-button-primary px-3.5 py-2 text-xs"><UserRound className="h-4 w-4" />Sign in</button>}
+        </button> : authLoading ? <span role="status" className="px-2.5 py-2 text-[9px] font-bold text-[#9aa59c]">Restoring…</span> : <button onClick={onOpenAuth} className="kb-button-primary px-3.5 py-2 text-xs"><UserRound className="h-4 w-4" />Sign in</button>}
       </div>
     </div>
     <div className="h-[2px] bg-gradient-to-r from-[#c8f36c]/70 via-[#c8f36c]/15 to-transparent" />

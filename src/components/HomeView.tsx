@@ -1,6 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowUpRight, CalendarDays, ChevronRight, MapPin, Radio, Trophy } from 'lucide-react';
 import type { Match } from '../types';
+import { useAuth } from '../auth/AuthContext';
+import { useLiveFeed } from '../live/LiveFeedContext';
 
 interface HomeViewProps {
   matches: Match[];
@@ -11,9 +13,12 @@ interface HomeViewProps {
 type MatchFilter = 'all' | 'live' | 'upcoming' | 'completed';
 
 export const HomeView: React.FC<HomeViewProps> = ({ matches, onSelectMatch, setCurrentTab }) => {
+  const { user, loading: authLoading } = useAuth();
+  const { connectionStatus } = useLiveFeed();
   const [filter, setFilter] = useState<MatchFilter>('all');
   const liveMatch = matches.find(match => match.status === 'live');
   const filtered = useMemo(() => matches.filter(match => filter === 'all' || match.status === filter), [filter, matches]);
+  const feedLabel = authLoading ? 'Restoring your session' : !user ? 'Sign in for live ball updates' : connectionStatus === 'connected' ? 'Live feed connected' : connectionStatus === 'connecting' ? 'Connecting to live feed' : connectionStatus === 'reconnecting' ? 'Reconnecting · replay enabled' : 'Live feed offline';
 
   return <div className="space-y-8 pb-10">
     {liveMatch && <section className="relative overflow-hidden border border-[#384333] bg-[#131a14]">
@@ -24,6 +29,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ matches, onSelectMatch, setC
             <span className="kb-pill kb-pill-live"><span className="kb-live-dot" />LIVE MATCH</span>
             <span className="kb-kicker">{liveMatch.tournament || 'Krikbuzz match centre'}</span>
           </div>
+          <p className="mb-4 flex items-center gap-2 text-[10px] font-bold text-[#aeb9aa]" aria-live="polite"><span className={`h-1.5 w-1.5 rounded-full ${user && connectionStatus === 'connected' ? 'bg-[#c8f36c]' : 'bg-[#8a9588]'}`} />{feedLabel}</p>
           <div className="flex items-center gap-3 sm:gap-5">
             {[liveMatch.teamA, liveMatch.teamB].map((team, index) => <React.Fragment key={team.id}>
               {index === 1 && <span className="font-serif text-xl italic text-[#657164]">v</span>}

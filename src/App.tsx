@@ -16,7 +16,7 @@ import { AuthProvider, useAuth } from './auth/AuthContext';
 import { LiveFeedProvider } from './live/LiveFeedContext';
 
 function AppContent() {
-  const { user, accessToken, logout } = useAuth();
+  const { user, accessToken, loading: authLoading, logout } = useAuth();
   const [currentTab, setCurrentTab] = useState('home');
   const [activeMatchId, setActiveMatchId] = useState('demo');
   const [matches, setMatches] = useState<Match[]>([]);
@@ -41,7 +41,7 @@ function AppContent() {
 
   return <LiveFeedProvider matchId={activeMatch?.id ?? null} token={accessToken}>
     <div className="min-h-screen bg-[#090c0d] pb-20 text-[#f3f5f1] antialiased xl:pb-0">
-      <Navbar currentTab={currentTab} setCurrentTab={setCurrentTab} isLoggedIn={!!user} onOpenAuth={() => setIsAuthOpen(true)} username={user?.username} />
+      <Navbar currentTab={currentTab} setCurrentTab={setCurrentTab} isLoggedIn={!!user} authLoading={authLoading} onOpenAuth={() => setIsAuthOpen(true)} username={user?.username} />
       <main className="kb-page min-h-[calc(100vh-70px)] py-5 sm:py-7">
         {loading && <div className="kb-card animate-pulse px-5 py-10 text-sm text-[#9aa59c]">Connecting to the score service…</div>}
         {!loading && error && <div role="alert" className="kb-alert flex flex-col items-start gap-3 px-5 py-5 sm:flex-row sm:items-center sm:justify-between"><span className="text-sm">{error}</span><button className="kb-button-secondary px-3 py-2 text-xs" onClick={() => location.reload()}>Retry connection</button></div>}
