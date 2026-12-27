@@ -1,15 +1,29 @@
 import React, { useEffect, useState } from 'react';
-import { LogOut } from 'lucide-react';
+import { LogOut, Medal, UserRound } from 'lucide-react';
 import { api } from '../api/client';
-import type { Prediction } from '../api/contracts';
-import type { PublicUser } from '../api/contracts';
+import type { Prediction, PublicUser } from '../api/contracts';
 
 export const ProfileView: React.FC<{ user: PublicUser; onLogout: () => void }> = ({ user, onLogout }) => {
   const [predictions, setPredictions] = useState<Prediction[]>([]);
-  useEffect(() => { let active = true; api.matches().then(matches => Promise.all(matches.map(match => api.myPredictions(match.id).catch(() => [] as Prediction[])))).then(groups => active && setPredictions(groups.flat())).catch(() => undefined); return () => { active = false; }; }, [user.id]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => {
+    let active = true;
+    api.matches().then(matches => Promise.all(matches.map(match => api.myPredictions(match.id).catch(() => [] as Prediction[]))))
+      .then(groups => { if (active) setPredictions(groups.flat()); })
+      .catch(reason => active && setError(reason instanceof Error ? reason.message : 'Could not load prediction history.'))
+      .finally(() => active && setLoading(false));
+    return () => { active = false; };
+  }, [user.id]);
   const settled = predictions.filter(item => item.settlement_status === 'settled');
   const points = predictions.reduce((sum, item) => sum + (item.awarded_points ?? 0), 0);
   const correct = predictions.filter(item => item.result === 'exact' || item.result === 'adjacent').length;
   const accuracy = settled.length ? Math.round((correct / settled.length) * 100) : 0;
-  return <div className="space-y-6 pb-20 max-w-4xl mx-auto"><div className="rounded-3xl bg-[#151E27] border border-[#25313D] p-6 lg:p-8 shadow-2xl"><div className="flex flex-col sm:flex-row items-center gap-6 pb-8 border-b border-[#25313D]"><div className="w-24 h-24 rounded-full bg-[#111820] border-4 border-[#B8F34A] flex items-center justify-center text-3xl font-black text-[#B8F34A]">{user.username.slice(0,1).toUpperCase()}</div><div className="text-center sm:text-left space-y-1"><h1 className="text-2xl font-black">{user.username}</h1><p className="text-sm text-[#8995A3]">{user.email}</p><div className="pt-2"><span className="px-3 py-1 rounded-full bg-[#111820] border border-[#25313D] text-[#8995A3] text-xs font-semibold">{user.role}</span></div></div><div className="sm:ml-auto"><button onClick={onLogout} className="flex items-center gap-2 bg-red-500/10 border border-red-500/30 text-red-400 font-semibold px-4 py-2.5 rounded-xl text-xs"><LogOut className="w-4 h-4" />Sign Out</button></div></div><div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6">{[['Total Points', points], ['Predictions', predictions.length], ['Correct', correct], ['Accuracy', `${accuracy}%`]].map(([label, value]) => <div key={String(label)} className="bg-[#111820] border border-[#25313D] p-4 rounded-2xl text-center"><div className="text-xs text-[#8995A3] font-semibold uppercase mb-1">{label}</div><div className="text-2xl font-black text-[#B8F34A] tabular-nums">{value}</div></div>)}</div><p className="text-xs text-[#8995A3] mt-4">Points reflect backend-settled prediction awards. History is loaded across available matches.</p></div><div className="space-y-4"><h3 className="text-xl font-bold">Prediction History & Performance</h3>{predictions.length === 0 ? <p className="text-sm text-[#8995A3]">No predictions found.</p> : predictions.slice().sort((a,b) => b.created_at.localeCompare(a.created_at)).slice(0,20).map(item => <div key={item.id} className="bg-[#151E27] border border-[#25313D] rounded-2xl p-4 flex items-center justify-between"><div><div className="font-semibold text-sm">Over {item.over_number} · {item.bucket}</div><div className="text-xs text-[#8995A3]">{item.settlement_status}{item.result ? ` · ${item.result}` : ''}</div></div><div className="text-right text-sm font-extrabold text-[#B8F34A]">{item.awarded_points ?? '—'} PTS</div></div>)}</div></div>;
+  const stats = [['Points', points.toLocaleString()], ['Predictions', String(predictions.length)], ['Scoring', String(correct)], ['Accuracy', `${accuracy}%`]];
+
+  return <div className="space-y-5 pb-10">
+    <header className="kb-page-header"><div><p className="kb-kicker">Your account</p><h1 className="kb-title mt-2">Fan profile</h1></div><button onClick={onLogout} className="kb-button-secondary px-3 py-2.5 text-xs"><LogOut className="h-4 w-4" />Sign out</button></header>
+    <section className="kb-card p-4 sm:p-6"><div className="flex items-center gap-4 border-b border-[#29302a] pb-5"><span className="grid h-14 w-14 place-items-center border border-[#64774c] bg-[#1c2618] text-[#c8f36c]"><UserRound className="h-6 w-6" /></span><div className="min-w-0"><h2 className="truncate text-lg font-black text-white">{user.username}</h2><p className="mt-1 truncate text-xs text-[#929c93]">{user.email}</p><span className="mt-2 inline-flex items-center gap-1 text-[9px] font-extrabold uppercase tracking-wider text-[#a9c878]"><Medal className="h-3 w-3" />{user.role}</span></div></div><div className="mt-4 grid grid-cols-2 gap-px border border-[#29302a] bg-[#29302a] sm:grid-cols-4">{stats.map(([label, value]) => <div key={label} className="bg-[#0d110f] px-3 py-3"><span className="kb-kicker !text-[9px]">{label}</span><span className="mt-1 block font-mono text-xl font-black text-white kb-tabular">{value}</span></div>)}</div><p className="mt-3 text-[10px] text-[#788479]">Points and accuracy reflect backend-settled predictions.</p></section>
+    <section><div className="mb-3"><p className="kb-kicker">Match record</p><h2 className="mt-1 text-base font-extrabold text-white">Prediction history</h2></div>{error && <p role="alert" className="kb-alert px-4 py-3 text-xs">{error}</p>}{loading && <div className="kb-card animate-pulse px-4 py-6 text-xs text-[#89948b]">Loading prediction history…</div>}{!loading && !error && predictions.length === 0 && <div className="kb-empty px-4 py-7 text-sm">No predictions recorded yet.</div>}{!loading && predictions.length > 0 && <div className="grid gap-2 md:grid-cols-2">{predictions.slice().sort((a, b) => b.created_at.localeCompare(a.created_at)).slice(0, 20).map(item => <article key={item.id} className="kb-card flex items-center justify-between gap-3 px-4 py-3"><div><p className="text-xs font-bold text-white">Over {item.over_number} <span className="text-[#627060]">·</span> {item.bucket} runs</p><p className="mt-1 text-[10px] text-[#89948b]">{item.settlement_status}{item.result ? ` · ${item.result}` : ''}</p></div><span className="font-mono text-xs font-black text-[#c8f36c] kb-tabular">{item.awarded_points ?? '—'} pts</span></article>)}</div>}</section>
+  </div>;
 };

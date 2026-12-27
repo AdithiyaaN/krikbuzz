@@ -14,9 +14,9 @@ function scoreText(runs: number, wickets: number, overs: string): string {
 
 function mapInnings(detail: MatchDetail['current_innings']): Innings | undefined {
   if (!detail) return undefined;
-  const batters: Batter[] = Object.values(detail.batters).map(batter => ({
+  const batters: Batter[] = Object.values(detail.batters).map((batter, index) => ({
     id: batter.batter_id,
-    name: batter.batter_id,
+    name: `Batter ${index + 1}`,
     runs: batter.runs,
     balls: batter.balls_faced,
     fours: batter.fours,
@@ -24,9 +24,9 @@ function mapInnings(detail: MatchDetail['current_innings']): Innings | undefined
     strikeRate: Number(batter.strike_rate.toFixed(2)),
     isStriker: batter.batter_id === detail.striker_id,
   }));
-  const bowlers: Bowler[] = Object.values(detail.bowlers).map(bowler => ({
+  const bowlers: Bowler[] = Object.values(detail.bowlers).map((bowler, index) => ({
     id: bowler.bowler_id,
-    name: bowler.bowler_id,
+    name: `Bowler ${index + 1}`,
     overs: bowler.overs,
     runs: bowler.runs_conceded,
     wickets: bowler.wickets,
@@ -57,11 +57,11 @@ function baseMatch(summary: MatchListItem): Match {
     status,
     teamA: {
       id: summary.home_team.id, name: summary.home_team.name, shortName: summary.home_team.short_name,
-      logoBg: 'bg-blue-600', score: 'Score unavailable',
+      logoBg: 'bg-[#42523c]', score: '—',
     },
     teamB: {
       id: summary.away_team.id, name: summary.away_team.name, shortName: summary.away_team.short_name,
-      logoBg: 'bg-amber-600', score: 'Score unavailable',
+      logoBg: 'bg-[#303e39]', score: '—',
     },
     currentSituation: currentScore
       ? `Innings ${currentScore.innings_number}: ${score}.`
