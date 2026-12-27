@@ -31,3 +31,5 @@ venv/
 .coverage
 htmlcov/
 .vercel
+test-results/
+playwright-report/

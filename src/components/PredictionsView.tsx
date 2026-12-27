@@ -22,7 +22,8 @@ export const PredictionsView: React.FC<{ match: Match; onOpenAuth: () => void }>
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
-  const latestBallSeq = balls.filter(ball => ball.match_id === match.id).at(-1)?.seq;
+  const latestBall = balls.filter(ball => ball.match_id === match.id).at(-1);
+  const latestOverKey = latestBall ? `${latestBall.innings ?? 0}:${latestBall.over}` : 'initial';
   const refreshRevision = useRef(0);
   const refresh = useCallback(async () => {
     const revision = ++refreshRevision.current;
@@ -36,7 +37,7 @@ export const PredictionsView: React.FC<{ match: Match; onOpenAuth: () => void }>
       if (revision === refreshRevision.current) { setError(reason instanceof Error ? reason.message : 'Could not load prediction markets.'); setLoading(false); }
     }
   }, [match.id, user]);
-  useEffect(() => { void refresh(); return () => { refreshRevision.current += 1; }; }, [refresh, latestBallSeq]);
+  useEffect(() => { void refresh(); return () => { refreshRevision.current += 1; }; }, [refresh, latestOverKey]);
   const market = useMemo(() => [...markets].reverse().find(item => item.status === 'open') ?? markets.at(-1), [markets]);
   const own = history.find(item => item.market_id === market?.id);
   const points = history.reduce((sum, item) => sum + (item.awarded_points ?? 0), 0);
