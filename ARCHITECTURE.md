@@ -83,7 +83,7 @@ backend/
       websocket.py       # ConnectionManager, NotificationListener, replay
       simulator.py       # Ball simulation logic
       commentary.py      # Durable AI commentary worker
-      ai.py              # Text provider factory (openai_compatible / none)
+      ai.py              # Shared OpenAI-compatible text adapter and separate provider factories
       moderation.py      # Chat moderation adapter
       ask_match.py       # Ask the Match grounding
       matches.py         # Match state restoration
@@ -99,6 +99,17 @@ backend/
     commentary_worker.py # CLI entry point for commentary worker
     cli.py               # Admin CLI (bootstrap-admin)
 ```
+
+### AI provider boundaries
+
+Ask the Match uses `ASK_AI_PROVIDER`, `ASK_AI_MODEL`, `ASK_AI_BASE_URL`,
+`ASK_AI_API_KEY`, and `ASK_AI_REQUEST_TIMEOUT_SECONDS`. Its provider instance
+is initialized by the API and is independent from the commentary provider
+(`AI_*`) and chat moderator (`MODERATION_*`). The initial Groq-compatible
+configuration uses `openai_compatible` with `openai/gpt-oss-20b` and
+`https://api.groq.com/openai/v1`. Credentials remain server-side. Ask Match
+retrieves persisted match facts before generation and retains deterministic
+fallback behavior when no provider is configured or a request fails.
 
 ---
 

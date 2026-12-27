@@ -1,7 +1,10 @@
 from collections.abc import Iterator
+import urllib.error
+import json
 
 import asyncio
 import pytest
+from pydantic import SecretStr
 from fastapi.testclient import TestClient
 from sqlalchemy import select, update
 
@@ -10,7 +13,14 @@ from app.main import create_app
 from app.models.ai import Commentary, CommentaryCursor
 from app.models.base import Base
 from app.models.match import Innings, Match
-from app.services.ai import GenerationResponse
+from app.services.ai import (
+    GenerationRequest,
+    GenerationResponse,
+    OpenAICompatibleProvider,
+    ProviderUnavailable,
+    create_ask_text_provider,
+    create_text_provider,
+)
 from app.services.ask_match import answer_has_field_grounded_numbers
 from app.services.commentary import (
     claim_commentary_job,
@@ -262,7 +272,7 @@ def test_ask_match_releases_database_transaction_before_provider_wait(ai_client,
                 model="test",
             )
 
-    app.state.text_provider = PoolObservingProvider()
+    app.state.ask_text_provider = PoolObservingProvider()
     response = client.post(
         "/api/matches/demo/ask",
         json={"question": "What is the current score?"},
@@ -271,6 +281,88 @@ def test_ask_match_releases_database_transaction_before_provider_wait(ai_client,
     assert response.status_code == 200
     assert provider_called == [True]
     assert len(db_sessions) == 1
+
+
+def test_ask_provider_configuration_is_independent_from_commentary(ai_client) -> None:
+    _client, app = ai_client
+    settings = app.state.settings
+    settings.ask_ai_provider = "openai_compatible"
+    settings.ask_ai_model = "openai/gpt-oss-20b"
+    settings.ask_ai_base_url = "https://api.groq.com/openai/v1"
+    settings.ask_ai_api_key = SecretStr("test-groq-key")
+    ask_provider = create_ask_text_provider(settings)
+    assert isinstance(ask_provider, OpenAICompatibleProvider)
+    assert ask_provider.model_name == "openai/gpt-oss-20b"
+    assert ask_provider.base_url == "https://api.groq.com/openai/v1"
+    assert ask_provider.timeout == settings.ask_ai_request_timeout_seconds
+    assert create_text_provider(settings) is None
+
+
+def test_groq_compatible_adapter_accepts_mocked_chat_completion(ai_client, monkeypatch) -> None:
+    _client, _app = ai_client
+    provider = OpenAICompatibleProvider(
+        model="openai/gpt-oss-20b", api_key="test-groq-key", base_url="https://api.groq.com/openai/v1", timeout=3,
+    )
+    captured = {}
+
+    class MockResponse:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return None
+
+        def read(self, _limit):
+            return b'{"choices":[{"message":{"content":"The persisted score is 1/0."}}]}'
+
+    def mock_request(request, *, timeout):
+        captured["url"] = request.full_url
+        captured["authorization"] = request.get_header("Authorization")
+        captured["payload"] = json.loads(request.data)
+        captured["timeout"] = timeout
+        return MockResponse()
+
+    monkeypatch.setattr("app.services.ai.urllib.request.urlopen", mock_request)
+    result = asyncio.run(provider.generate(GenerationRequest(
+        task="ask_match", instructions="Use only facts.", facts={"score": "1/0"},
+    )))
+    assert captured["url"] == "https://api.groq.com/openai/v1/chat/completions"
+    assert captured["authorization"] == "Bearer test-groq-key"
+    assert captured["payload"]["model"] == "openai/gpt-oss-20b"
+    assert captured["timeout"] == 3
+    assert result.text == "The persisted score is 1/0."
+    assert (result.provider, result.model) == ("openai_compatible", "openai/gpt-oss-20b")
+
+
+@pytest.mark.parametrize("status", [401, 429])
+def test_openai_compatible_provider_sanitizes_auth_and_rate_limit_errors(ai_client, monkeypatch, status) -> None:
+    _client, _app = ai_client
+    provider = OpenAICompatibleProvider(
+        model="openai/gpt-oss-20b", api_key="never-log-this", base_url="https://api.groq.com/openai/v1", timeout=1,
+    )
+
+    def fail_request(*_args, **_kwargs):
+        raise urllib.error.HTTPError("https://api.groq.com", status, "private response", {}, None)
+
+    monkeypatch.setattr("app.services.ai.urllib.request.urlopen", fail_request)
+    with pytest.raises(ProviderUnavailable) as error:
+        provider._generate_sync(GenerationRequest(task="ask_match", instructions="Use facts.", facts={"score": "1/0"}))
+    assert "never-log-this" not in str(error.value)
+    assert "private response" not in str(error.value)
+
+
+def test_ask_match_provider_timeout_uses_explicit_deterministic_fallback(ai_client) -> None:
+    client, app = ai_client
+    app.state.settings.ai_ask_rate_limit = 20
+    app.state.settings.ask_ai_request_timeout_seconds = 0.001
+    headers = _auth(client)
+    with app.state.session_factory() as db:
+        step_simulator(db, lambda _state: {"batter_runs": 4})
+    app.state.ask_text_provider = _SlowProvider()
+    response = client.post("/api/matches/demo/ask", json={"question": "What is the current score?"}, headers=headers)
+    assert response.status_code == 200
+    assert response.json()["provider"] == "deterministic"
+    assert "4/0" in response.json()["answer"]
 
 
 def test_ask_match_reports_missing_persisted_innings_and_rejects_oversized_question(ai_client) -> None:
@@ -288,7 +380,7 @@ def test_ask_match_rejects_hallucinated_numeric_answer_and_uses_fallback(ai_clie
     headers = _auth(client)
     with app.state.session_factory() as db:
         step_simulator(db, lambda _state: {"batter_runs": 2})
-    app.state.text_provider = _HallucinatingProvider()
+    app.state.ask_text_provider = _HallucinatingProvider()
     response = client.post("/api/matches/demo/ask", json={"question": "What is the current score?"}, headers=headers)
     assert response.status_code == 200
     assert "999" not in response.json()["answer"]
@@ -303,25 +395,25 @@ def test_ask_match_validates_numeric_claims_against_their_specific_fields(ai_cli
         step_simulator(db, lambda _state: {"batter_runs": 4})
         step_simulator(db, lambda _state: {"batter_runs": 2})
 
-    app.state.text_provider = _FixedAnswerProvider("The score is 6/0 after 0.2 overs in innings 1.")
+    app.state.ask_text_provider = _FixedAnswerProvider("The score is 6/0 after 0.2 overs in innings 1.")
     valid = client.post("/api/matches/demo/ask", json={"question": "What is the current score?"}, headers=headers)
     assert valid.status_code == 200 and valid.json()["provider"] == "fake"
 
-    app.state.text_provider = _FixedAnswerProvider("The score is 0/6 after 0.2 overs in innings 1.")
+    app.state.ask_text_provider = _FixedAnswerProvider("The score is 0/6 after 0.2 overs in innings 1.")
     wrong_score_wicket_context = client.post(
         "/api/matches/demo/ask", json={"question": "What is the current score?"}, headers=headers
     )
     assert wrong_score_wicket_context.status_code == 200
     assert wrong_score_wicket_context.json()["provider"] == "deterministic"
 
-    app.state.text_provider = _FixedAnswerProvider("6 wickets have fallen.")
+    app.state.ask_text_provider = _FixedAnswerProvider("6 wickets have fallen.")
     valid_number_wrong_field = client.post(
         "/api/matches/demo/ask", json={"question": "How many wickets have fallen?"}, headers=headers
     )
     assert valid_number_wrong_field.status_code == 200
     assert valid_number_wrong_field.json()["provider"] == "deterministic"
 
-    app.state.text_provider = _FixedAnswerProvider("The score is 6/0 after 0.2 overs in innings 9.")
+    app.state.ask_text_provider = _FixedAnswerProvider("The score is 6/0 after 0.2 overs in innings 9.")
     wrong_innings = client.post("/api/matches/demo/ask", json={"question": "What is the current score?"}, headers=headers)
     assert wrong_innings.status_code == 200 and wrong_innings.json()["provider"] == "deterministic"
 

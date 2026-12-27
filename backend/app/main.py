@@ -27,7 +27,7 @@ from app.services.websocket import (
     replay_commentary_events,
 )
 from app.services.moderation import configured_moderator
-from app.services.ai import create_text_provider
+from app.services.ai import create_ask_text_provider, create_text_provider
 
 logger = logging.getLogger(__name__)
 
@@ -57,6 +57,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             resolved_settings,
         )
         app.state.text_provider = create_text_provider(resolved_settings)
+        app.state.ask_text_provider = create_ask_text_provider(resolved_settings)
         if listener is not None:
             app.state.notification_listener = listener
             listener.start()

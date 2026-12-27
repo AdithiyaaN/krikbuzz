@@ -42,6 +42,11 @@ class Settings(BaseSettings):
     ai_api_key: SecretStr | None = None
     ai_base_url: str = ""
     ai_request_timeout_seconds: float = Field(default=8.0, gt=0, le=60)
+    ask_ai_provider: str = Field(default="none", min_length=1)
+    ask_ai_model: str = ""
+    ask_ai_api_key: SecretStr | None = None
+    ask_ai_base_url: str = ""
+    ask_ai_request_timeout_seconds: float = Field(default=12.0, gt=0, le=60)
     ai_commentary_poll_seconds: float = Field(default=0.5, gt=0, le=30)
     ai_commentary_concurrency: int = Field(default=4, ge=1, le=32)
     ai_commentary_max_attempts: int = Field(default=4, ge=1, le=10)
@@ -102,6 +107,15 @@ class Settings(BaseSettings):
                 not self.ai_api_key or not self.ai_api_key.get_secret_value() or not self.ai_model or not self.ai_base_url
             ):
                 raise ValueError("AI_PROVIDER=openai_compatible requires AI_API_KEY, AI_MODEL and AI_BASE_URL")
+            if self.ask_ai_provider.strip().lower() == "openai_compatible" and (
+                not self.ask_ai_api_key
+                or not self.ask_ai_api_key.get_secret_value()
+                or not self.ask_ai_model
+                or not self.ask_ai_base_url
+            ):
+                raise ValueError(
+                    "ASK_AI_PROVIDER=openai_compatible requires ASK_AI_API_KEY, ASK_AI_MODEL and ASK_AI_BASE_URL"
+                )
             if self.moderation_provider.strip().lower() == "openai_compatible" and (
                 not self.moderation_api_key
                 or not self.moderation_api_key.get_secret_value()

@@ -48,7 +48,7 @@ async def ask_match(
     provider_name = "deterministic"
     model_name = ""
     answer = fallback
-    provider = request.app.state.text_provider
+    provider = request.app.state.ask_text_provider
     if provider is not None and intent is not None and facts:
         try:
             result = await asyncio.wait_for(
@@ -64,7 +64,7 @@ async def ask_match(
                         max_output_chars=1000,
                     )
                 ),
-                timeout=settings.ai_request_timeout_seconds,
+                timeout=settings.ask_ai_request_timeout_seconds,
             )
             generated = result.text.strip()
             if generated and len(generated) <= 1000 and answer_has_field_grounded_numbers(generated, facts):

@@ -97,3 +97,19 @@ def create_text_provider(settings: Settings) -> TextGenerationProvider | None:
             timeout=settings.ai_request_timeout_seconds,
         )
     raise ValueError(f"Unsupported AI_PROVIDER: {settings.ai_provider}")
+
+
+def create_ask_text_provider(settings: Settings) -> TextGenerationProvider | None:
+    """Build the Ask Match provider independently from commentary configuration."""
+    provider = settings.ask_ai_provider.strip().lower()
+    if provider == "none":
+        return None
+    if provider == "openai_compatible":
+        key = settings.ask_ai_api_key.get_secret_value() if settings.ask_ai_api_key is not None else ""
+        return OpenAICompatibleProvider(
+            model=settings.ask_ai_model,
+            api_key=key,
+            base_url=settings.ask_ai_base_url,
+            timeout=settings.ask_ai_request_timeout_seconds,
+        )
+    raise ValueError(f"Unsupported ASK_AI_PROVIDER: {settings.ask_ai_provider}")
