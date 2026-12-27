@@ -3,7 +3,7 @@ nixPkgs = ["python311", "python311Packages.pip"]
 
 [phases.install]
 cmds = [
-  "python3 --version && which python3 && python3 -c 'import sys; print(sys.executable)' && pip --version && pip install -e ."
+  "python3 --version && which python3 && python3 -c 'import sys; print(sys.executable)' && python3 -m venv --without-pip /opt/venv && /opt/venv/bin/python --version && pip --python /opt/venv/bin/python --version && pip --python /opt/venv/bin/python install -e ."
 ]
 
 [start]
