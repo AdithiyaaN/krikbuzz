@@ -1,0 +1,187 @@
+import argparse
+import logging
+import signal
+import socket
+import threading
+import time
+from uuid import uuid4
+
+from sqlalchemy import text
+from sqlalchemy.engine import Engine
+from sqlalchemy.exc import SQLAlchemyError
+
+from app.core.config import get_settings
+from app.core.database import create_database_engine, create_session_factory
+from app.core.logging import configure_logging
+from app.models.match import Match
+from app.services.simulator import DEFAULT_DELIVERY_INTERVAL_SECONDS, prepare_demo_state, step_simulator
+from app.services.websocket import publish_ball_notification
+from app.services.process_status import heartbeat, stop_heartbeat
+
+logger = logging.getLogger(__name__)
+SIMULATOR_LOCK_KEY = "krikbuzz:simulator:demo"
+
+
+def _try_acquire_controller_lock(engine: Engine):
+    connection = engine.connect()
+    try:
+        acquired = bool(
+            connection.scalar(
+                text("SELECT pg_try_advisory_lock(hashtextextended(:lock_key, 0))"),
+                {"lock_key": SIMULATOR_LOCK_KEY},
+            )
+        )
+    except Exception:
+        connection.close()
+        raise
+    if not acquired:
+        connection.close()
+        return None
+    connection.commit()
+    return connection
+
+
+def simulator_controller_active(engine: Engine) -> bool:
+    """Check for an existing owner without retaining the ownership lock."""
+    if engine.dialect.name != "postgresql":
+        return False
+    connection = engine.connect()
+    try:
+        acquired = bool(
+            connection.scalar(
+                text("SELECT pg_try_advisory_lock(hashtextextended(:lock_key, 0))"),
+                {"lock_key": SIMULATOR_LOCK_KEY},
+            )
+        )
+        if acquired:
+            connection.scalar(
+                text("SELECT pg_advisory_unlock(hashtextextended(:lock_key, 0))"),
+                {"lock_key": SIMULATOR_LOCK_KEY},
+            )
+            connection.commit()
+        return not acquired
+    finally:
+        connection.close()
+
+
+def run_simulator(
+    engine: Engine,
+    *,
+    stop_event: threading.Event | None = None,
+    delivery_interval: float = DEFAULT_DELIVERY_INTERVAL_SECONDS,
+) -> bool:
+    """Run the demo controller until stopped. Returns false if already owned."""
+    if engine.dialect.name != "postgresql":
+        raise RuntimeError("The demo simulator requires PostgreSQL advisory locks")
+    controller_connection = _try_acquire_controller_lock(engine)
+    if controller_connection is None:
+        logger.info("Demo simulator already has an active controller")
+        return False
+
+    stop = stop_event or threading.Event()
+    session_factory = create_session_factory(engine)
+    instance_id = f"simulator:{socket.gethostname()}:{__import__('os').getpid()}:{uuid4().hex}"
+    logger.info("Demo simulator started")
+    last_heartbeat = 0.0
+    try:
+        with session_factory() as db:
+            prepare_demo_state(db)
+        next_delivery = time.monotonic()
+        while not stop.is_set():
+            try:
+                # Advisory locks are session-scoped. If a database disconnect
+                # loses this connection, reacquire ownership before any more
+                # deliveries can be written.
+                try:
+                    controller_connection.exec_driver_sql("SELECT 1")
+                    controller_connection.commit()
+                except SQLAlchemyError:
+                    logger.warning("Simulator lock connection lost; checking controller ownership again")
+                    try:
+                        controller_connection.close()
+                    except SQLAlchemyError:
+                        pass
+                    controller_connection = None
+                    while not stop.is_set() and controller_connection is None:
+                        try:
+                            controller_connection = _try_acquire_controller_lock(engine)
+                        except SQLAlchemyError:
+                            logger.exception("Simulator could not reconnect to PostgreSQL")
+                            stop.wait(1.0)
+                            continue
+                        if controller_connection is None:
+                            logger.error("Another simulator owns the demo match; stopping this controller")
+                            return False
+                if time.monotonic() - last_heartbeat >= 10:
+                    heartbeat(session_factory, instance_id, "simulator")
+                    last_heartbeat = time.monotonic()
+                with session_factory() as db:
+                    persisted_ball = step_simulator(db)
+                if persisted_ball is None:
+                    # Innings/cycle transition; immediately continue so the next
+                    # delivery is not delayed by a full delivery interval.
+                    continue
+                # step_simulator's transaction has committed before returning.
+                # Notifications are best-effort wakeups; PostgreSQL remains the
+                # source of truth and listener reconnects perform catch-up.
+                publish_ball_notification(engine, persisted_ball.match_id, persisted_ball.seq)
+                next_delivery += delivery_interval
+                stop.wait(max(0.0, next_delivery - time.monotonic()))
+            except SQLAlchemyError:
+                logger.exception("Demo simulator step failed; persisted state remains authoritative")
+                next_delivery = time.monotonic() + min(delivery_interval, 1.0)
+                stop.wait(min(delivery_interval, 1.0))
+    finally:
+        try:
+            stop_heartbeat(session_factory, instance_id)
+        except SQLAlchemyError:
+            logger.exception("Could not remove simulator heartbeat during shutdown")
+        if controller_connection is not None:
+            try:
+                controller_connection.scalar(
+                    text("SELECT pg_advisory_unlock(hashtextextended(:lock_key, 0))"),
+                    {"lock_key": SIMULATOR_LOCK_KEY},
+                )
+            finally:
+                controller_connection.close()
+        logger.info("Demo simulator stopped")
+    return True
+
+
+def _initialize() -> None:
+    settings = get_settings()
+    engine = create_database_engine(settings, application_name="krikbuzz-simulator-init")
+    try:
+        with create_session_factory(engine)() as db:
+            match = prepare_demo_state(db)
+            logger.info("Demo match %s and its current prediction market are prepared", match.slug)
+    finally:
+        engine.dispose()
+
+
+def _run() -> None:
+    configure_logging()
+    settings = get_settings()
+    engine = create_database_engine(settings, application_name="krikbuzz-simulator")
+    stop = threading.Event()
+    signal.signal(signal.SIGTERM, lambda _signum, _frame: stop.set())
+    signal.signal(signal.SIGINT, lambda _signum, _frame: stop.set())
+    try:
+        run_simulator(engine, stop_event=stop)
+    finally:
+        engine.dispose()
+
+
+def main() -> None:
+    configure_logging()
+    parser = argparse.ArgumentParser(description="Krikbuzz Live demo match simulator")
+    parser.add_argument("command", choices=("init-demo", "run"))
+    args = parser.parse_args()
+    if args.command == "init-demo":
+        _initialize()
+    else:
+        _run()
+
+
+if __name__ == "__main__":
+    main()

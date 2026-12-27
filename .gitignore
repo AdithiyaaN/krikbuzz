@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Python backend
+backend/.env
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/*.egg-info/
+backend/alembic/versions/*.pyc
+
+# Local editor and OS files
+.DS_Store
+
+# Root Python environment
+.venv/
+venv/
+
+# All local environment files except examples
+.env.*
+!.env.example
+!.env.*.example
+
+# Build and test artifacts
+.pytest_cache/
+.coverage
+htmlcov/

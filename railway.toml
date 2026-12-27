@@ -1,0 +1,15 @@
+# Railway configuration for the Krikbuzz Live API service.
+# This file configures the FastAPI web service.
+# The simulator and commentary worker are separate Railway services
+# configured via backend/railway-simulator.toml and backend/railway-commentary.toml.
+
+[build]
+builder = "nixpacks"
+buildCommand = "cd backend && pip install -e ."
+
+[deploy]
+startCommand = "cd backend && alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 2"
+healthcheckPath = "/api/health"
+healthcheckTimeout = 30
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3

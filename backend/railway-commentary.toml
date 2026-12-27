@@ -1,0 +1,12 @@
+# Railway configuration for the Krikbuzz Live AI commentary worker service.
+# Deploy this as a separate Railway service (not a web service — it has no HTTP port).
+# Multiple instances are safe; job claiming uses row-level locking.
+
+[build]
+builder = "nixpacks"
+buildCommand = "pip install -e ."
+
+[deploy]
+startCommand = "python -m app.commentary_worker"
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 10

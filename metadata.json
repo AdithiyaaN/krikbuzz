@@ -1,0 +1,6 @@
+{
+  "name": "Krikbuzz Live",
+  "description": "Professional cricket live-score platform and match centre with AI analyst, predictions, and real-time fan chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

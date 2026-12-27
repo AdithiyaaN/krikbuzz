@@ -1,0 +1,13 @@
+# Railway configuration for the Krikbuzz Live match simulator service.
+# Deploy this as a separate Railway service (not a web service — it has no HTTP port).
+# Only one instance of this service should run at a time.
+# The PostgreSQL advisory lock prevents dual-controller, but Railway should deploy exactly one replica.
+
+[build]
+builder = "nixpacks"
+buildCommand = "pip install -e ."
+
+[deploy]
+startCommand = "python -m app.simulator run"
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 10
