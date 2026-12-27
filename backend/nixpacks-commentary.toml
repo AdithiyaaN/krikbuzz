@@ -2,7 +2,7 @@
 nixPkgs = ["python311"]
 
 [phases.install]
-cmds = ["pip install -e ."]
+cmds = ["python3 -m pip install -e ."]
 
 [start]
-cmd = "python -m app.commentary_worker"
+cmd = "python3 -m app.commentary_worker"
