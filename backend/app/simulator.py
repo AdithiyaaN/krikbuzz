@@ -20,6 +20,8 @@ from app.services.process_status import heartbeat, stop_heartbeat
 
 logger = logging.getLogger(__name__)
 SIMULATOR_LOCK_KEY = "krikbuzz:simulator:demo"
+LOCK_RETRY_INITIAL_SECONDS = 1.0
+LOCK_RETRY_MAX_SECONDS = 30.0
 
 
 def _try_acquire_controller_lock(engine: Engine):
@@ -64,21 +66,47 @@ def simulator_controller_active(engine: Engine) -> bool:
         connection.close()
 
 
+def _acquire_controller_lock(engine: Engine, stop: threading.Event):
+    """Wait for exclusive simulator ownership, backing off while another owns it."""
+    delay = LOCK_RETRY_INITIAL_SECONDS
+    attempt = 0
+    while not stop.is_set():
+        attempt += 1
+        try:
+            connection = _try_acquire_controller_lock(engine)
+        except SQLAlchemyError:
+            logger.exception("Simulator could not connect while waiting for controller ownership")
+            connection = None
+        if connection is not None:
+            logger.info("Demo simulator acquired controller ownership after %s attempt(s)", attempt)
+            return connection
+        logger.info(
+            "Demo simulator controller lock is held; retrying in %.1f seconds (attempt %s)",
+            delay,
+            attempt,
+        )
+        if stop.wait(delay):
+            break
+        delay = min(delay * 2, LOCK_RETRY_MAX_SECONDS)
+    return None
+
+
 def run_simulator(
     engine: Engine,
     *,
     stop_event: threading.Event | None = None,
     delivery_interval: float = DEFAULT_DELIVERY_INTERVAL_SECONDS,
 ) -> bool:
-    """Run the demo controller until stopped. Returns false if already owned."""
+    """Run the demo controller until stopped, waiting for exclusive ownership."""
     if engine.dialect.name != "postgresql":
         raise RuntimeError("The demo simulator requires PostgreSQL advisory locks")
-    controller_connection = _try_acquire_controller_lock(engine)
-    if controller_connection is None:
-        logger.info("Demo simulator already has an active controller")
-        return False
-
     stop = stop_event or threading.Event()
+    # Keep the lock-acquisition retry policy independent of delivery processing.
+    # No match state is prepared or changed until this process owns the lock.
+    controller_connection = _acquire_controller_lock(engine, stop)
+    if controller_connection is None:
+        logger.info("Demo simulator shutdown requested before controller ownership")
+        return False
     session_factory = create_session_factory(engine)
     instance_id = f"simulator:{socket.gethostname()}:{__import__('os').getpid()}:{uuid4().hex}"
     logger.info("Demo simulator started")
@@ -102,16 +130,9 @@ def run_simulator(
                     except SQLAlchemyError:
                         pass
                     controller_connection = None
-                    while not stop.is_set() and controller_connection is None:
-                        try:
-                            controller_connection = _try_acquire_controller_lock(engine)
-                        except SQLAlchemyError:
-                            logger.exception("Simulator could not reconnect to PostgreSQL")
-                            stop.wait(1.0)
-                            continue
-                        if controller_connection is None:
-                            logger.error("Another simulator owns the demo match; stopping this controller")
-                            return False
+                    controller_connection = _acquire_controller_lock(engine, stop)
+                    if controller_connection is None:
+                        break
                 if time.monotonic() - last_heartbeat >= 10:
                     heartbeat(session_factory, instance_id, "simulator")
                     last_heartbeat = time.monotonic()
