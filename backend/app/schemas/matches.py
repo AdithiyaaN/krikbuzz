@@ -1,4 +1,5 @@
 from datetime import datetime
+from typing import Literal
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict
@@ -21,6 +22,12 @@ class CurrentScoreResponse(BaseModel):
     overs: str
 
 
+class BatterDetail(BatterStatistics):
+    status: Literal["striker", "non_striker", "dismissed", "yet_to_bat"]
+    dismissal_type: str | None = None
+    dismissed_by_bowler_id: str | None = None
+
+
 class MatchListItem(BaseModel):
     id: UUID
     slug: str
@@ -35,6 +42,7 @@ class MatchListItem(BaseModel):
 
 class InningsDetail(BaseModel):
     id: UUID
+    cycle_id: UUID
     innings_number: int
     batting_team: TeamResponse
     bowling_team: TeamResponse
@@ -42,15 +50,28 @@ class InningsDetail(BaseModel):
     wickets: int
     legal_balls: int
     overs: str
+    overs_limit: int
     target: int | None
     status: str
     striker_id: str | None
     non_striker_id: str | None
     current_bowler_id: str
-    batters: dict[str, BatterStatistics]
+    dismissed_batter_ids: list[str]
+    yet_to_bat_ids: list[str]
+    batters: dict[str, BatterDetail]
     bowlers: dict[str, BowlerStatistics]
     extras: ExtrasBreakdown
     run_rate: float
+
+
+class MatchCycleDetail(BaseModel):
+    id: UUID
+    cycle_number: int
+    status: str
+    result: str | None
+    started_at: datetime
+    completed_at: datetime | None
+    innings: list[InningsDetail]
 
 
 class MatchDetail(BaseModel):
@@ -62,6 +83,7 @@ class MatchDetail(BaseModel):
     venue: str
     scheduled_start: datetime
     current_innings: InningsDetail | None
+    cycle: MatchCycleDetail | None = None
 
 
 class BallResponse(BaseModel):
@@ -70,6 +92,8 @@ class BallResponse(BaseModel):
     id: UUID
     match_id: UUID
     innings_id: UUID
+    cycle_id: UUID
+    cycle_number: int
     seq: int
     over_number: int
     ball_number: int

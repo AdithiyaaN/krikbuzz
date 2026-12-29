@@ -22,13 +22,14 @@ from sqlalchemy.orm import Session, aliased, sessionmaker
 
 from app.models.chat import ChatMessage
 from app.models.ai import Commentary
-from app.models.match import Ball, Innings, Match
+from app.models.match import Ball, Innings, Match, MatchCycle, Team
 from app.models.user import User, WebSocketTicket
 
 logger = logging.getLogger(__name__)
 NOTIFY_CHANNEL = "krikbuzz_ball_events"
 CHAT_NOTIFY_CHANNEL = "krikbuzz_chat_events"
 AI_NOTIFY_CHANNEL = "krikbuzz_ai_events"
+MATCH_STATE_NOTIFY_CHANNEL = "krikbuzz_match_state_events"
 TICKET_LIFETIME_SECONDS = 30
 OUTBOUND_QUEUE_SIZE = 64
 
@@ -106,22 +107,36 @@ def _event_rows(db: Session, match_id: UUID, since: int):
     )
     ball = aliased(Ball, cumulative)
     return db.execute(
-        select(ball, cumulative.c.total_score, cumulative.c.wickets, cumulative.c.legal_balls, Innings.innings_number)
+        select(
+            ball,
+            cumulative.c.total_score,
+            cumulative.c.wickets,
+            cumulative.c.legal_balls,
+            Innings.innings_number,
+            Innings.cycle_id,
+            MatchCycle.cycle_number,
+            Innings.status,
+        )
         .join(Innings, Innings.id == ball.innings_id)
+        .join(MatchCycle, MatchCycle.id == Innings.cycle_id)
         .where(ball.seq > since)
         .order_by(ball.seq.asc())
     ).all()
 
 
 def _ball_event(row: Any) -> dict[str, object]:
-    ball, score, wickets, legal_balls, innings_number = row
+    ball, score, wickets, legal_balls, innings_number, cycle_id, cycle_number, innings_status = row
     overs = f"{legal_balls // 6}.{legal_balls % 6}"
     run_rate = (float(score) * 6 / legal_balls) if legal_balls else 0.0
     return {
         "type": "ball",
         "match_id": str(ball.match_id),
         "seq": ball.seq,
+        "cycle_id": str(cycle_id),
+        "cycle_number": cycle_number,
+        "innings_id": str(ball.innings_id),
         "innings": innings_number,
+        "innings_status": innings_status,
         "over": ball.over_number,
         "ball": ball.ball_number,
         "striker": ball.striker_id,
@@ -142,6 +157,81 @@ def _ball_event(row: Any) -> dict[str, object]:
 def replay_events(session_factory: sessionmaker[Session], match_id: UUID, since: int) -> list[dict[str, object]]:
     with session_factory() as db:
         return [_ball_event(row) for row in _event_rows(db, match_id, since)]
+
+
+def replay_match_state(session_factory: sessionmaker[Session], match_id: UUID) -> dict[str, object] | None:
+    """Return a durable lifecycle snapshot without introducing a sequence cursor."""
+    with session_factory() as db:
+        match = db.get(Match, match_id)
+        if match is None:
+            return None
+        innings = db.get(Innings, match.current_innings_id) if match.current_innings_id else None
+        cycle = db.get(MatchCycle, innings.cycle_id) if innings is not None else None
+        if innings is None or cycle is None:
+            return {
+                "type": "match.state",
+                "match_id": str(match.id),
+                "slug": match.slug,
+                "status": match.status,
+                "cycle": None,
+                "current_innings": None,
+            }
+        batting_team = db.get(Team, innings.batting_team_id)
+        bowling_team = db.get(Team, innings.bowling_team_id)
+        return {
+            "type": "match.state",
+            "match_id": str(match.id),
+            "slug": match.slug,
+            "status": match.status,
+            "venue": match.venue,
+            "cycle": {
+                "id": str(cycle.id),
+                "cycle_number": cycle.cycle_number,
+                "status": cycle.status,
+                "result": cycle.result,
+                "started_at": cycle.started_at.isoformat(),
+                "completed_at": cycle.completed_at.isoformat() if cycle.completed_at else None,
+            },
+            "current_innings": {
+                "id": str(innings.id),
+                "cycle_id": str(innings.cycle_id),
+                "innings_number": innings.innings_number,
+                "status": innings.status,
+                "batting_team": (
+                    {"id": str(batting_team.id), "name": batting_team.name, "short_name": batting_team.short_name}
+                    if batting_team
+                    else None
+                ),
+                "bowling_team": (
+                    {"id": str(bowling_team.id), "name": bowling_team.name, "short_name": bowling_team.short_name}
+                    if bowling_team
+                    else None
+                ),
+                "runs": innings.runs,
+                "wickets": innings.wickets,
+                "legal_balls": innings.legal_balls,
+                "overs_limit": innings.overs_limit,
+                "target": innings.target,
+            },
+        }
+
+
+def _match_state_key(event: dict[str, object] | None) -> tuple[object, ...] | None:
+    if event is None:
+        return None
+    cycle = event.get("cycle")
+    innings = event.get("current_innings")
+    if not isinstance(cycle, dict) or not isinstance(innings, dict):
+        return (event.get("status"), None, None)
+    return (
+        event.get("status"),
+        cycle.get("id"),
+        cycle.get("status"),
+        cycle.get("result"),
+        innings.get("id"),
+        innings.get("status"),
+        innings.get("target"),
+    )
 
 
 def replay_chat_events(session_factory: sessionmaker[Session], match_id: UUID, since: int, limit: int | None = None) -> list[dict[str, object]]:
@@ -215,6 +305,7 @@ class Subscription:
     last_enqueued: int
     last_chat_enqueued: int = 0
     last_commentary_enqueued: int = 0
+    last_match_state_key: tuple[object, ...] | None = None
     user_id: UUID | None = None
     queue: asyncio.Queue[dict[str, object]] = field(
         default_factory=lambda: asyncio.Queue(maxsize=OUTBOUND_QUEUE_SIZE)
@@ -292,6 +383,9 @@ class ConnectionManager:
             logger.info("WebSocket connected; active_match_subscriptions=%s", sum(map(len, self.subscriptions.values())))
             return True
 
+    def prime_match_state(self, subscription: Subscription, event: dict[str, object] | None) -> None:
+        subscription.last_match_state_key = _match_state_key(event)
+
     def _remove_locked(self, subscription: Subscription) -> None:
         current = self.subscriptions.get(subscription.match_id)
         if current is not None:
@@ -345,12 +439,13 @@ class ConnectionManager:
             since_chat = min(sub.last_chat_enqueued for sub in targets)
             since_commentary = min(sub.last_commentary_enqueued for sub in targets)
         self.catch_up_runs += 1
-        self.catch_up_queries += 3
+        self.catch_up_queries += 4
         try:
             balls, chats, commentary = await self.run_db(
                 replay_match_events, self.session_factory, match_id,
                 since_ball, since_chat, since_commentary,
             )
+            match_state = await self.run_db(replay_match_state, self.session_factory, match_id)
         except SQLAlchemyPoolTimeout:
             logger.exception("Persisted WebSocket replay timed out waiting for a database connection")
             return
@@ -365,10 +460,26 @@ class ConnectionManager:
                     for event in events:
                         if not self._enqueue(sub, event):
                             break
+                if match_state is not None:
+                    self._enqueue(sub, match_state)
 
     def _enqueue(self, sub: Subscription, event: dict[str, object]) -> bool:
         if sub.closed:
             return False
+        if event.get("type") == "match.state":
+            state_key = _match_state_key(event)
+            if state_key == sub.last_match_state_key:
+                return True
+            try:
+                sub.queue.put_nowait(event)
+            except asyncio.QueueFull:
+                sub.closed = True
+                self._track_task(asyncio.create_task(
+                    sub.websocket.close(code=1013, reason="Live queue overflow; reconnect to replay")
+                ))
+                return False
+            sub.last_match_state_key = state_key
+            return True
         is_chat = event.get("type") == "chat.message"
         is_commentary = event.get("type") == "ai.commentary"
         seq = int(event["chat_seq"] if is_chat else event["commentary_seq"] if is_commentary else event["seq"])
@@ -459,6 +570,19 @@ def publish_commentary_notification(engine: Engine, match_id: UUID, commentary_s
         logger.exception("Could not publish an AI commentary notification after commit")
 
 
+def publish_match_state_notification(engine: Engine, match_id: UUID) -> None:
+    if engine.dialect.name != "postgresql":
+        return
+    try:
+        with engine.begin() as connection:
+            connection.exec_driver_sql(
+                "SELECT pg_notify(%s, %s)",
+                (MATCH_STATE_NOTIFY_CHANNEL, json.dumps({"match_id": str(match_id)})),
+            )
+    except Exception:
+        logger.exception("Could not publish a match-state notification after transition commit")
+
+
 class NotificationListener:
     """Dedicated reconnecting psycopg LISTEN connection per API process."""
 
@@ -490,6 +614,7 @@ class NotificationListener:
                     connection.execute(f"LISTEN {NOTIFY_CHANNEL}")
                     connection.execute(f"LISTEN {CHAT_NOTIFY_CHANNEL}")
                     connection.execute(f"LISTEN {AI_NOTIFY_CHANNEL}")
+                    connection.execute(f"LISTEN {MATCH_STATE_NOTIFY_CHANNEL}")
                     logger.info("PostgreSQL notification listener connected")
                     self._schedule_catch_up()
                     backoff_seconds = 0.5

@@ -25,6 +25,7 @@ from app.services.websocket import (
     replay_events,
     replay_chat_events,
     replay_commentary_events,
+    replay_match_state,
 )
 from app.services.moderation import configured_moderator
 from app.services.ai import create_ask_text_provider, create_text_provider
@@ -180,6 +181,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             return
         replay_gate_held = True
         history: list[dict[str, object]] = []
+        match_state_event: dict[str, object] | None = None
         receive_task: asyncio.Task | None = None
         event_task: asyncio.Task | None = None
         try:
@@ -189,6 +191,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             history = await execution.run(replay_events, session_factory, match_id, since)
             chat_history = await execution.run(replay_chat_events, session_factory, match_id, since_chat)
             commentary_history = await execution.run(replay_commentary_events, session_factory, match_id, since_commentary)
+            match_state_event = await execution.run(replay_match_state, session_factory, match_id)
+            manager.prime_match_state(sub, match_state_event)
             if history:
                 sub.last_enqueued = max(sub.last_enqueued, int(history[-1]["seq"]))
             if chat_history:
@@ -218,6 +222,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                         last_commentary_sent = seq
                     else:
                         last_sent = seq
+            if match_state_event is not None:
+                await websocket.send_json(match_state_event)
             while True:
                 if receive_task is None:
                     receive_task = asyncio.create_task(websocket.receive())
@@ -232,18 +238,22 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                     await websocket.send_json({"type": "heartbeat", "timestamp": datetime.now(timezone.utc).isoformat()})
                 elif event_task in done:
                     event = event_task.result()
-                    is_chat = event.get("type") == "chat.message"
-                    is_commentary = event.get("type") == "ai.commentary"
-                    seq = int(event["chat_seq"] if is_chat else event["commentary_seq"] if is_commentary else event["seq"])
-                    cursor = last_chat_sent if is_chat else last_commentary_sent if is_commentary else last_sent
-                    if seq > cursor:
+                    event_type = event.get("type")
+                    if event_type == "match.state":
                         await websocket.send_json(event)
-                        if is_chat:
-                            last_chat_sent = seq
-                        elif is_commentary:
-                            last_commentary_sent = seq
-                        else:
-                            last_sent = seq
+                    else:
+                        is_chat = event_type == "chat.message"
+                        is_commentary = event_type == "ai.commentary"
+                        seq = int(event["chat_seq"] if is_chat else event["commentary_seq"] if is_commentary else event["seq"])
+                        cursor = last_chat_sent if is_chat else last_commentary_sent if is_commentary else last_sent
+                        if seq > cursor:
+                            await websocket.send_json(event)
+                            if is_chat:
+                                last_chat_sent = seq
+                            elif is_commentary:
+                                last_commentary_sent = seq
+                            else:
+                                last_sent = seq
                 if receive_task in done:
                     received = receive_task.result()
                     receive_task = None

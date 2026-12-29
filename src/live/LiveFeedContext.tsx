@@ -1,11 +1,15 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { api, createWebSocketUrl } from '../api/client';
-import type { ApiChatMessage, BallEvent, BallResponse, ChatEvent, CommentaryEvent, CommentaryRecord } from '../api/contracts';
+import type { ApiChatMessage, BallEvent, BallResponse, ChatEvent, CommentaryEvent, CommentaryRecord, MatchStateEvent } from '../api/contracts';
 
 export interface FeedBall {
   type: 'ball';
   match_id: string;
   seq: number;
+  cycle_id?: string;
+  cycle_number?: number;
+  innings_id?: string;
+  innings_status?: 'in_progress' | 'completed';
   innings?: number;
   over: number;
   ball: number;
@@ -30,6 +34,7 @@ interface LiveFeedContextValue {
   balls: FeedBall[];
   chatMessages: ChatEvent[];
   commentary: CommentaryEvent[];
+  matchState: MatchStateEvent | null;
   connectionStatus: FeedConnectionStatus;
   connectionError: string | null;
 }
@@ -49,7 +54,8 @@ function readCursor(key: string): number {
 
 function mapReplayBall(ball: BallResponse): FeedBall {
   return {
-    type: 'ball', match_id: ball.match_id, seq: ball.seq, over: ball.over_number, ball: ball.ball_number,
+    type: 'ball', match_id: ball.match_id, seq: ball.seq, cycle_id: ball.cycle_id,
+    cycle_number: ball.cycle_number, innings_id: ball.innings_id, over: ball.over_number, ball: ball.ball_number,
     striker: ball.striker_id, bowler: ball.bowler_id, batter_runs: ball.batter_runs, extras: ball.extras,
     total_runs: ball.total_runs, wicket: ball.wicket_type !== null, legal_delivery: ball.is_legal,
     timestamp: ball.occurred_at,
@@ -116,10 +122,21 @@ function isCommentaryEvent(value: unknown): value is CommentaryEvent {
     && typeof value.timestamp === 'string';
 }
 
+function isMatchStateEvent(value: unknown): value is MatchStateEvent {
+  return isRecord(value)
+    && value.type === 'match.state'
+    && typeof value.match_id === 'string'
+    && typeof value.slug === 'string'
+    && (value.status === 'live' || value.status === 'scheduled' || value.status === 'completed')
+    && (value.cycle === null || isRecord(value.cycle))
+    && (value.current_innings === null || isRecord(value.current_innings));
+}
+
 export const LiveFeedProvider: React.FC<React.PropsWithChildren<{ matchId: string | null; token: string | null }>> = ({ matchId, token, children }) => {
   const [balls, setBalls] = useState<FeedBall[]>([]);
   const [chatMessages, setChatMessages] = useState<ChatEvent[]>([]);
   const [commentary, setCommentary] = useState<CommentaryEvent[]>([]);
+  const [matchState, setMatchState] = useState<MatchStateEvent | null>(null);
   const [connectionStatus, setConnectionStatus] = useState<FeedConnectionStatus>('offline');
   const [connectionError, setConnectionError] = useState<string | null>(null);
 
@@ -127,6 +144,7 @@ export const LiveFeedProvider: React.FC<React.PropsWithChildren<{ matchId: strin
     setBalls([]);
     setChatMessages([]);
     setCommentary([]);
+    setMatchState(null);
     setConnectionError(null);
     if (!matchId || !token) {
       setConnectionStatus('offline');
@@ -213,6 +231,12 @@ export const LiveFeedProvider: React.FC<React.PropsWithChildren<{ matchId: strin
         } else if (isCommentaryEvent(value)) {
           if (value.commentary_seq > commentaryCursor + 1) await recoverCommentary(value.commentary_seq);
           rememberCommentary(value);
+        } else if (isMatchStateEvent(value) && value.match_id === matchId) {
+          setMatchState(current => {
+            const oldKey = current ? `${current.cycle?.id ?? ''}:${current.cycle?.status ?? ''}:${current.current_innings?.id ?? ''}:${current.current_innings?.status ?? ''}:${current.status}` : '';
+            const newKey = `${value.cycle?.id ?? ''}:${value.cycle?.status ?? ''}:${value.current_innings?.id ?? ''}:${value.current_innings?.status ?? ''}:${value.status}`;
+            return oldKey === newKey ? current : value;
+          });
         }
       } catch {
         setConnectionError('Live update recovery failed. Reconnecting to restore missed events.');
@@ -269,8 +293,8 @@ export const LiveFeedProvider: React.FC<React.PropsWithChildren<{ matchId: strin
   const visibleBalls = useMemo(() => balls.filter(item => item.match_id === matchId), [balls, matchId]);
   const visibleChat = useMemo(() => chatMessages.filter(item => item.match_id === matchId), [chatMessages, matchId]);
   const visibleCommentary = useMemo(() => commentary.filter(item => item.match_id === matchId), [commentary, matchId]);
-  const value = useMemo(() => ({ matchId, balls: visibleBalls, chatMessages: visibleChat, commentary: visibleCommentary, connectionStatus, connectionError }), [
-    matchId, visibleBalls, visibleChat, visibleCommentary, connectionStatus, connectionError,
+  const value = useMemo(() => ({ matchId, balls: visibleBalls, chatMessages: visibleChat, commentary: visibleCommentary, matchState, connectionStatus, connectionError }), [
+    matchId, visibleBalls, visibleChat, visibleCommentary, matchState, connectionStatus, connectionError,
   ]);
   return <LiveFeedContext.Provider value={value}>{children}</LiveFeedContext.Provider>;
 };

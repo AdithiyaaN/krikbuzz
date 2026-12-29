@@ -51,6 +51,9 @@ export interface BatterStats {
   fours: number;
   sixes: number;
   strike_rate: number;
+  status?: 'striker' | 'non_striker' | 'dismissed' | 'yet_to_bat';
+  dismissal_type?: string | null;
+  dismissed_by_bowler_id?: string | null;
 }
 
 export interface BowlerStats {
@@ -64,6 +67,7 @@ export interface BowlerStats {
 
 export interface InningsDetail {
   id: string;
+  cycle_id?: string;
   innings_number: number;
   batting_team: TeamResponse;
   bowling_team: TeamResponse;
@@ -71,25 +75,41 @@ export interface InningsDetail {
   wickets: number;
   legal_balls: number;
   overs: string;
+  overs_limit?: number;
   target: number | null;
   status: 'in_progress' | 'completed';
   striker_id: string | null;
   non_striker_id: string | null;
   current_bowler_id: string;
+  dismissed_batter_ids?: string[];
+  yet_to_bat_ids?: string[];
   batters: Record<string, BatterStats>;
   bowlers: Record<string, BowlerStats>;
   extras: { wides: number; no_balls: number; byes: number; leg_byes: number };
   run_rate: number;
 }
 
+export interface MatchCycleDetail {
+  id: string;
+  cycle_number: number;
+  status: 'running' | 'completed';
+  result: string | null;
+  started_at: string;
+  completed_at: string | null;
+  innings: InningsDetail[];
+}
+
 export interface MatchDetail extends Omit<MatchListItem, 'current_score' | 'current_innings'> {
   current_innings: InningsDetail | null;
+  cycle?: MatchCycleDetail | null;
 }
 
 export interface BallResponse {
   id: string;
   match_id: string;
   innings_id: string;
+  cycle_id?: string;
+  cycle_number?: number;
   seq: number;
   over_number: number;
   ball_number: number;
@@ -215,7 +235,11 @@ export interface BallEvent {
   type: 'ball';
   match_id: string;
   seq: number;
+  cycle_id?: string;
+  cycle_number?: number;
+  innings_id?: string;
   innings: number;
+  innings_status?: 'in_progress' | 'completed';
   over: number;
   ball: number;
   striker: string;
@@ -230,6 +254,35 @@ export interface BallEvent {
   overs: string;
   run_rate: number;
   timestamp: string;
+}
+
+export interface MatchStateEvent {
+  type: 'match.state';
+  match_id: string;
+  slug: string;
+  status: BackendMatchStatus;
+  venue?: string;
+  cycle: {
+    id: string;
+    cycle_number: number;
+    status: 'running' | 'completed';
+    result: string | null;
+    started_at: string;
+    completed_at: string | null;
+  } | null;
+  current_innings: {
+    id: string;
+    cycle_id: string;
+    innings_number: number;
+    status: 'in_progress' | 'completed';
+    batting_team: { id: string; name: string; short_name: string } | null;
+    bowling_team: { id: string; name: string; short_name: string } | null;
+    runs: number;
+    wickets: number;
+    legal_balls: number;
+    overs_limit: number;
+    target: number | null;
+  } | null;
 }
 
 export interface ChatEvent extends ApiChatMessage {

@@ -15,7 +15,7 @@ from app.main import create_app
 from app.models.base import Base
 from app.models.match import Ball
 from app.models.user import User, WebSocketTicket
-from app.services.websocket import ConnectionManager, OUTBOUND_QUEUE_SIZE, Subscription, replay_events
+from app.services.websocket import ConnectionManager, OUTBOUND_QUEUE_SIZE, Subscription, replay_events, replay_match_state
 from app.services.websocket import publish_ball_notification
 from app.services.matches import initialize_demo_match
 from app.services.simulator import step_simulator
@@ -276,6 +276,8 @@ def test_logout_closes_only_that_users_active_websockets(match_client) -> None:
             assert second_socket.accepted_subprotocol == "krikbuzz-live-v1"
             assert len(manager.subscriptions_by_user[first_id]) == 1
             assert len(manager.subscriptions_by_user[second_id]) == 1
+            assert first_socket.receive_json()["type"] == "match.state"
+            assert second_socket.receive_json()["type"] == "match.state"
 
             response = client.post(
                 "/api/auth/logout", headers={"Authorization": f"Bearer {first_token}"}
@@ -327,9 +329,11 @@ def test_manager_coalesces_replay_work_for_all_clients(match_client) -> None:
 
     manager = ConnectionManager(app.state.session_factory)
     subscriptions = [Subscription(FakeWebSocket(), match.id, 0) for _ in range(25)]
+    state = replay_match_state(app.state.session_factory, match.id)
 
     async def check() -> None:
         for sub in subscriptions:
+            manager.prime_match_state(sub, state)
             await manager.register(sub)
         for _ in range(25):
             manager.schedule_match_drain(match.id)
@@ -337,10 +341,46 @@ def test_manager_coalesces_replay_work_for_all_clients(match_client) -> None:
         await task
         await asyncio.sleep(0)
         assert manager.catch_up_runs == 1
-        assert manager.catch_up_queries == 3
+        assert manager.catch_up_queries == 4
         assert all(sub.queue.qsize() == 1 for sub in subscriptions)
         await manager.shutdown()
         assert manager.active_background_tasks == 0
+
+    asyncio.run(check())
+
+
+def test_websocket_lifecycle_snapshot_recovers_innings_transition_once(match_client, monkeypatch) -> None:
+    _, app = match_client
+    match = _init_demo(app)
+    import app.services.matches as match_service
+
+    monkeypatch.setattr(match_service, "DEMO_OVERS_LIMIT", 1)
+    for _ in range(6):
+        _deliver(app, lambda _state: {"batter_runs": 0})
+    state = replay_match_state(app.state.session_factory, match.id)
+
+    class FakeWebSocket:
+        async def close(self, **_kwargs):
+            return None
+
+    manager = ConnectionManager(app.state.session_factory)
+    sub = Subscription(FakeWebSocket(), match.id, 6)
+    manager.prime_match_state(sub, state)
+
+    async def check() -> None:
+        await manager.register(sub)
+        # The simulator commits the innings transition before the state query.
+        _deliver(app, lambda _state: {"batter_runs": 0})
+        await manager.publish_hint(match.id)
+        events = [sub.queue.get_nowait() for _ in range(sub.queue.qsize())]
+        state_events = [event for event in events if event.get("type") == "match.state"]
+        assert len(state_events) == 1
+        assert state_events[0]["cycle"]["cycle_number"] == 1
+        assert state_events[0]["current_innings"]["innings_number"] == 2
+        assert state_events[0]["current_innings"]["target"] == 1
+        await manager.publish_hint(match.id)
+        assert sub.queue.empty()
+        await manager.shutdown()
 
     asyncio.run(check())
 
@@ -370,6 +410,7 @@ def test_replay_live_handoff_keeps_events_committed_during_snapshot(match_client
 
     manager = ConnectionManager(app.state.session_factory)
     sub = Subscription(FakeWebSocket(), match.id, 0)
+    manager.prime_match_state(sub, replay_match_state(app.state.session_factory, match.id))
     query_started = threading.Event()
     allow_query = threading.Event()
 
@@ -418,11 +459,13 @@ def test_queue_overflow_marks_client_for_reconnect(match_client) -> None:
     sub = Subscription(ws, match.id, 0)
     healthy_ws = FakeWebSocket()
     healthy = Subscription(healthy_ws, match.id, OUTBOUND_QUEUE_SIZE)
+    manager = ConnectionManager(app.state.session_factory)
+    manager.prime_match_state(sub, replay_match_state(app.state.session_factory, match.id))
+    manager.prime_match_state(healthy, replay_match_state(app.state.session_factory, match.id))
     for seq in range(OUTBOUND_QUEUE_SIZE):
         sub.queue.put_nowait({"seq": seq})
 
     async def check() -> None:
-        manager = ConnectionManager(app.state.session_factory)
         await manager.register(sub)
         await manager.register(healthy)
         await manager.publish_hint(match.id)

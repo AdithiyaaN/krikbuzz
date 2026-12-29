@@ -153,6 +153,38 @@ def test_match_list_detail_and_ball_replay_pagination(match_client) -> None:
     assert last_page["has_more"] is False
 
 
+def test_api_exposes_authoritative_batter_status_and_dismissal(match_client) -> None:
+    client, app = match_client
+    _init_demo(app)
+    first = _deliver(app, lambda _state: {"batter_runs": 1})
+    assert first is not None
+    with app.state.session_factory() as db:
+        innings = db.get(Innings, first.innings_id)
+        assert innings is not None
+        assert innings.batting_order[0] == "IND-BAT-01"
+        assert innings.batting_order[1] == "IND-BAT-02"
+
+    detail = client.get("/api/matches/demo").json()
+    batters = detail["current_innings"]["batters"]
+    assert batters["IND-BAT-02"]["status"] == "striker"
+    assert batters["IND-BAT-01"]["status"] == "non_striker"
+    assert batters["IND-BAT-03"]["status"] == "yet_to_bat"
+
+    _deliver(
+        app,
+        lambda _state: {
+            "wicket": {"dismissal": "caught", "dismissed_batter_id": "IND-BAT-02"}
+        },
+    )
+    detail = client.get("/api/matches/demo").json()
+    batters = detail["current_innings"]["batters"]
+    assert batters["IND-BAT-03"]["status"] == "striker"
+    assert batters["IND-BAT-01"]["status"] == "non_striker"
+    assert batters["IND-BAT-02"]["status"] == "dismissed"
+    assert batters["IND-BAT-02"]["dismissal_type"] == "caught"
+    assert batters["IND-BAT-04"]["status"] == "yet_to_bat"
+
+
 def test_replay_since_filters_and_unknown_match_returns_404(match_client) -> None:
     client, app = match_client
     _init_demo(app)
@@ -182,7 +214,7 @@ def test_simulator_recovery_replays_persisted_deliveries(match_client) -> None:
 
 
 def test_sequence_remains_monotonic_across_innings_and_cycles(match_client, monkeypatch) -> None:
-    _, app = match_client
+    client, app = match_client
     _init_demo(app)
     import app.services.matches as match_service
 
@@ -193,12 +225,27 @@ def test_sequence_remains_monotonic_across_innings_and_cycles(match_client, monk
         seqs.append(ball.seq)
     # First innings completes; this call advances to innings two without a ball.
     assert _deliver(app, lambda _state: {"batter_runs": 0}) is None
+    second_innings = client.get("/api/matches/demo").json()
+    assert second_innings["cycle"]["cycle_number"] == 1
+    assert len(second_innings["cycle"]["innings"]) == 2
+    assert second_innings["current_innings"]["innings_number"] == 2
+    assert second_innings["current_innings"]["target"] == 1
     for _ in range(6):
         ball = _deliver(app, lambda _state: {"batter_runs": 0})
         seqs.append(ball.seq)
     # Completion is persisted, then the following step starts the next cycle.
     assert _deliver(app, lambda _state: {"batter_runs": 0}) is None
+    completed = client.get("/api/matches/demo").json()
+    assert completed["status"] == "completed"
+    assert completed["cycle"]["status"] == "completed"
+    assert completed["cycle"]["completed_at"] is not None
+    assert len(completed["cycle"]["innings"]) == 2
     assert _deliver(app, lambda _state: {"batter_runs": 0}) is None
+    new_cycle = client.get("/api/matches/demo").json()
+    assert new_cycle["status"] == "live"
+    assert new_cycle["cycle"]["cycle_number"] == 2
+    assert new_cycle["cycle"]["id"] != completed["cycle"]["id"]
+    assert len(new_cycle["cycle"]["innings"]) == 1
     next_cycle_ball = _deliver(app, lambda _state: {"batter_runs": 0})
     assert next_cycle_ball is not None
     seqs.append(next_cycle_ball.seq)

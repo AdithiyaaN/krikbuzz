@@ -1,4 +1,5 @@
 export type MatchStatus = 'live' | 'upcoming' | 'completed';
+export type BatterStatus = 'striker' | 'non_striker' | 'dismissed' | 'yet_to_bat';
 
 export interface Batter {
   id: string;
@@ -9,6 +10,10 @@ export interface Batter {
   sixes: number;
   strikeRate: number;
   isStriker: boolean;
+  isNonStriker: boolean;
+  status: BatterStatus;
+  dismissalType?: string;
+  dismissedBy?: string;
 }
 
 export interface Bowler {
@@ -29,10 +34,13 @@ export interface MatchScore {
 
 export interface Innings {
   id: string;
+  cycleId?: string;
   inningsNumber: number;
   teamName: string;
   score: MatchScore;
   target?: number;
+  status: 'in_progress' | 'completed';
+  oversLimit: number;
   batters: Batter[];
   bowlers: Bowler[];
   extras?: { wides: number; noBalls: number; byes: number; legByes: number };
@@ -69,6 +77,15 @@ export interface Match {
   runRate: number;
   requiredRunRate?: number;
   target?: number;
+  cycle?: {
+    id: string;
+    number: number;
+    status: 'running' | 'completed';
+    result: string | null;
+    startedAt: string;
+    completedAt: string | null;
+    innings: Innings[];
+  };
   currentScore?: string;
 }
 

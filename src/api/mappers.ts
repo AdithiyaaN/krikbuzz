@@ -1,4 +1,4 @@
-import type { BallResponse, MatchDetail, MatchListItem } from './contracts';
+import type { BallResponse, InningsDetail, MatchDetail, MatchListItem } from './contracts';
 import type { FeedBall } from '../live/LiveFeedContext';
 import type { Batter, Bowler, Innings, Match } from '../types';
 
@@ -12,21 +12,37 @@ function scoreText(runs: number, wickets: number, overs: string): string {
   return `${runs}/${wickets} (${overs} ov)`;
 }
 
-function mapInnings(detail: MatchDetail['current_innings']): Innings | undefined {
-  if (!detail) return undefined;
-  const batters: Batter[] = Object.values(detail.batters).map((batter, index) => ({
-    id: batter.batter_id,
-    name: `Batter ${index + 1}`,
-    runs: batter.runs,
-    balls: batter.balls_faced,
-    fours: batter.fours,
-    sixes: batter.sixes,
-    strikeRate: Number(batter.strike_rate.toFixed(2)),
-    isStriker: batter.batter_id === detail.striker_id,
-  }));
-  const bowlers: Bowler[] = Object.values(detail.bowlers).map((bowler, index) => ({
+function playerLabel(id: string, role: 'Batter' | 'Bowler'): string {
+  const number = id.match(/(?:BAT|BOWL)-(\d+)$/)?.[1];
+  return number ? `${role} ${Number(number)}` : role;
+}
+
+function mapInnings(detail: InningsDetail): Innings {
+  const batters: Batter[] = Object.values(detail.batters)
+    .sort((left, right) => left.batter_id.localeCompare(right.batter_id))
+    .map(batter => {
+      const status = batter.status
+        ?? (batter.batter_id === detail.striker_id ? 'striker'
+          : batter.batter_id === detail.non_striker_id ? 'non_striker'
+            : detail.dismissed_batter_ids?.includes(batter.batter_id) ? 'dismissed' : 'yet_to_bat');
+      return {
+        id: batter.batter_id,
+        name: playerLabel(batter.batter_id, 'Batter'),
+        runs: batter.runs,
+        balls: batter.balls_faced,
+        fours: batter.fours,
+        sixes: batter.sixes,
+        strikeRate: Number(batter.strike_rate.toFixed(2)),
+        isStriker: status === 'striker',
+        isNonStriker: status === 'non_striker',
+        status,
+        dismissalType: batter.dismissal_type ?? undefined,
+        dismissedBy: batter.dismissed_by_bowler_id ? playerLabel(batter.dismissed_by_bowler_id, 'Bowler') : undefined,
+      };
+    });
+  const bowlers: Bowler[] = Object.values(detail.bowlers).sort((left, right) => left.bowler_id.localeCompare(right.bowler_id)).map(bowler => ({
     id: bowler.bowler_id,
-    name: `Bowler ${index + 1}`,
+    name: playerLabel(bowler.bowler_id, 'Bowler'),
     overs: bowler.overs,
     runs: bowler.runs_conceded,
     wickets: bowler.wickets,
@@ -35,10 +51,13 @@ function mapInnings(detail: MatchDetail['current_innings']): Innings | undefined
   bowlers.sort((left, right) => Number(right.id === detail.current_bowler_id) - Number(left.id === detail.current_bowler_id));
   return {
     id: detail.id,
+    cycleId: detail.cycle_id,
     inningsNumber: detail.innings_number,
     teamName: detail.batting_team.name,
     score: { runs: detail.runs, wickets: detail.wickets, overs: detail.overs },
     target: detail.target ?? undefined,
+    status: detail.status,
+    oversLimit: detail.overs_limit ?? 20,
     batters,
     bowlers,
     extras: { wides: detail.extras.wides, noBalls: detail.extras.no_balls, byes: detail.extras.byes, legByes: detail.extras.leg_byes },
@@ -95,19 +114,37 @@ export function mapMatchDetail(detail: MatchDetail, summary?: MatchListItem): Ma
   const current = detail.current_innings;
   if (!current) return match;
   const innings = mapInnings(current);
-  const isHomeBatting = current.batting_team.id === detail.home_team.id;
-  if (isHomeBatting) {
-    match.teamA.innings = innings;
-    match.teamA.score = scoreText(current.runs, current.wickets, current.overs);
-  } else {
-    match.teamB.innings = innings;
-    match.teamB.score = scoreText(current.runs, current.wickets, current.overs);
+  const cycleInnings = detail.cycle?.innings.map(mapInnings) ?? [innings];
+  for (const cycleInningsDetail of cycleInnings) {
+    const isHomeBatting = cycleInningsDetail.teamName === detail.home_team.name;
+    if (isHomeBatting) {
+      match.teamA.innings = cycleInningsDetail;
+      match.teamA.score = scoreText(cycleInningsDetail.score.runs, cycleInningsDetail.score.wickets, cycleInningsDetail.score.overs);
+    } else {
+      match.teamB.innings = cycleInningsDetail;
+      match.teamB.score = scoreText(cycleInningsDetail.score.runs, cycleInningsDetail.score.wickets, cycleInningsDetail.score.overs);
+    }
   }
+  match.cycle = detail.cycle ? {
+    id: detail.cycle.id,
+    number: detail.cycle.cycle_number,
+    status: detail.cycle.status,
+    result: detail.cycle.result,
+    startedAt: detail.cycle.started_at,
+    completedAt: detail.cycle.completed_at,
+    innings: cycleInnings,
+  } : undefined;
   match.currentOver = current.overs;
   match.runRate = Number(current.run_rate.toFixed(2));
   match.target = current.target ?? undefined;
+  const ballsRemaining = current.overs_limit === undefined
+    ? undefined
+    : Math.max(0, current.overs_limit * 6 - current.legal_balls);
+  match.requiredRunRate = current.target !== null && current.target !== undefined && ballsRemaining
+    ? Math.max(0, current.target - current.runs) * 6 / ballsRemaining
+    : undefined;
   match.currentSituation = current.target
-    ? `${current.batting_team.name} batting · target ${current.target}.`
+    ? `${current.batting_team.name} batting · target ${current.target} · ${Math.max(0, current.target - current.runs)} needed${ballsRemaining ? ` from ${ballsRemaining} legal balls` : ''}.`
     : `${current.batting_team.name} batting in innings ${current.innings_number}.`;
   match.currentScore = scoreText(current.runs, current.wickets, current.overs);
   return match;
@@ -122,6 +159,8 @@ export function mapBallResult(ball: BallResponse | FeedBall): string {
 
 export function mapBallReplayItem(ball: BallResponse | FeedBall): {
   id: string;
+  cycleId?: string;
+  inningsId?: string;
   overNumber: string;
   result: string;
   runs: number;
@@ -134,6 +173,8 @@ export function mapBallReplayItem(ball: BallResponse | FeedBall): {
   const wicket = 'wicket_type' in ball ? ball.wicket_type !== null : ball.wicket;
   return {
     id: 'id' in ball ? ball.id : `${ball.match_id}-${ball.seq}`,
+    cycleId: ball.cycle_id,
+    inningsId: ball.innings_id,
     overNumber: `${over}.${number}`,
     result: mapBallResult(ball),
     runs: ball.total_runs,

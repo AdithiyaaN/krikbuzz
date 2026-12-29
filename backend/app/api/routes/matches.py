@@ -4,13 +4,15 @@ from fastapi import Request, APIRouter, HTTPException, Query, status
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.models.match import Ball, Innings, Match, Team
+from app.models.match import Ball, Innings, Match, MatchCycle, Team
 from app.schemas.matches import (
     BallReplayResponse,
     BallResponse,
+    BatterDetail,
     CurrentScoreResponse,
     InningsDetail,
     MatchDetail,
+    MatchCycleDetail,
     MatchListItem,
     TeamResponse,
 )
@@ -63,6 +65,57 @@ def _match_list_item(db: Session, match: Match) -> MatchListItem:
     )
 
 
+def _innings_detail(db: Session, match: Match, innings: Innings) -> InningsDetail:
+    state = restore_innings_state(db, match, innings)
+    stats = calculate_statistics(state)
+    dismissals = {
+        record.wicket.dismissed_batter_id: (record.wicket.dismissal.value, record.bowler_id)
+        for record in state.deliveries
+        if record.wicket is not None
+    }
+    yet_to_bat_ids = list(state.batting_order[state.next_batter_index :])
+    batters: dict[str, BatterDetail] = {}
+    for batter_id, statistics in stats.batters.items():
+        if batter_id == state.striker_id:
+            batter_status = "striker"
+        elif batter_id == state.non_striker_id:
+            batter_status = "non_striker"
+        elif batter_id in state.dismissed_batter_ids:
+            batter_status = "dismissed"
+        else:
+            batter_status = "yet_to_bat"
+        dismissal_type, dismissed_by = dismissals.get(batter_id, (None, None))
+        batters[batter_id] = BatterDetail(
+            **statistics.model_dump(),
+            status=batter_status,
+            dismissal_type=dismissal_type,
+            dismissed_by_bowler_id=dismissed_by,
+        )
+    return InningsDetail(
+        id=innings.id,
+        cycle_id=innings.cycle_id,
+        innings_number=innings.innings_number,
+        batting_team=_team_response(db, innings.batting_team_id),
+        bowling_team=_team_response(db, innings.bowling_team_id),
+        runs=state.total_runs,
+        wickets=state.wickets,
+        legal_balls=state.legal_balls,
+        overs=format_overs(state.legal_balls),
+        overs_limit=innings.overs_limit,
+        target=innings.target,
+        status=state.status.value,
+        striker_id=state.striker_id,
+        non_striker_id=state.non_striker_id,
+        current_bowler_id=state.current_bowler_id,
+        dismissed_batter_ids=list(state.dismissed_batter_ids),
+        yet_to_bat_ids=yet_to_bat_ids,
+        batters=batters,
+        bowlers=stats.bowlers,
+        extras=stats.extras,
+        run_rate=stats.run_rate,
+    )
+
+
 @router.get("", response_model=list[MatchListItem])
 async def list_matches(request: Request) -> list[MatchListItem]:
     def operation(db: Session):
@@ -77,29 +130,18 @@ async def match_detail(request: Request, match_id: str) -> MatchDetail:
     def operation(db: Session):
         match = _lookup_match(db, match_id)
         current = db.get(Innings, match.current_innings_id) if match.current_innings_id else None
-        current_detail = None
-        if current is not None:
-            state = restore_innings_state(db, match, current)
-            stats = calculate_statistics(state)
-            current_detail = InningsDetail(
-                id=current.id,
-                innings_number=current.innings_number,
-                batting_team=_team_response(db, current.batting_team_id),
-                bowling_team=_team_response(db, current.bowling_team_id),
-                runs=state.total_runs,
-                wickets=state.wickets,
-                legal_balls=state.legal_balls,
-                overs=format_overs(state.legal_balls),
-                target=current.target,
-                status=state.status.value,
-                striker_id=state.striker_id,
-                non_striker_id=state.non_striker_id,
-                current_bowler_id=state.current_bowler_id,
-                batters=stats.batters,
-                bowlers=stats.bowlers,
-                extras=stats.extras,
-                run_rate=stats.run_rate,
-            )
+        cycle = db.get(MatchCycle, current.cycle_id) if current is not None else None
+        cycle_innings = (
+            db.scalars(
+                select(Innings)
+                .where(Innings.cycle_id == cycle.id)
+                .order_by(Innings.innings_number.asc())
+            ).all()
+            if cycle is not None
+            else []
+        )
+        innings_details = [_innings_detail(db, match, innings) for innings in cycle_innings]
+        current_detail = next((innings for innings in innings_details if innings.id == current.id), None) if current else None
         return MatchDetail(
             id=match.id,
             slug=match.slug,
@@ -109,6 +151,19 @@ async def match_detail(request: Request, match_id: str) -> MatchDetail:
             venue=match.venue,
             scheduled_start=match.scheduled_start,
             current_innings=current_detail,
+            cycle=(
+                MatchCycleDetail(
+                    id=cycle.id,
+                    cycle_number=cycle.cycle_number,
+                    status=cycle.status,
+                    result=cycle.result,
+                    started_at=cycle.started_at,
+                    completed_at=cycle.completed_at,
+                    innings=innings_details,
+                )
+                if cycle is not None
+                else None
+            ),
         )
 
     return await request.app.state.database.session(operation)
@@ -123,8 +178,10 @@ async def replay_balls(
 ) -> BallReplayResponse:
     def operation(db: Session):
         match = _lookup_match(db, match_id)
-        rows = db.scalars(
-            select(Ball)
+        rows = db.execute(
+            select(Ball, Innings.cycle_id, MatchCycle.cycle_number)
+            .join(Innings, Innings.id == Ball.innings_id)
+            .join(MatchCycle, MatchCycle.id == Innings.cycle_id)
             .where(Ball.match_id == match.id, Ball.seq > since)
             .order_by(Ball.seq.asc())
             .limit(limit + 1)
@@ -136,9 +193,19 @@ async def replay_balls(
             match_id=match.id,
             since=since,
             latest_seq=latest_seq,
-            next_since=page[-1].seq if has_more and page else None,
+            next_since=page[-1][0].seq if has_more and page else None,
             has_more=has_more,
-            balls=[BallResponse.model_validate(ball) for ball in page],
+            balls=[
+                BallResponse.model_validate(
+                    {
+                        **{name: getattr(ball, name) for name in BallResponse.model_fields if hasattr(ball, name)},
+                        "cycle_id": cycle_id,
+                        "cycle_number": cycle_number,
+                    },
+                    from_attributes=True,
+                )
+                for ball, cycle_id, cycle_number in page
+            ],
         )
 
     return await request.app.state.database.session(operation)

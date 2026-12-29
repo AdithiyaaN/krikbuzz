@@ -6,7 +6,7 @@ import threading
 import time
 from uuid import uuid4
 
-from sqlalchemy import text
+from sqlalchemy import select, text
 from sqlalchemy.engine import Engine
 from sqlalchemy.exc import SQLAlchemyError
 
@@ -15,13 +15,14 @@ from app.core.database import create_database_engine, create_session_factory
 from app.core.logging import configure_logging
 from app.models.match import Match
 from app.services.simulator import DEFAULT_DELIVERY_INTERVAL_SECONDS, prepare_demo_state, step_simulator
-from app.services.websocket import publish_ball_notification
+from app.services.websocket import publish_ball_notification, publish_match_state_notification
 from app.services.process_status import heartbeat, stop_heartbeat
 
 logger = logging.getLogger(__name__)
 SIMULATOR_LOCK_KEY = "krikbuzz:simulator:demo"
 LOCK_RETRY_INITIAL_SECONDS = 1.0
 LOCK_RETRY_MAX_SECONDS = 30.0
+MATCH_COMPLETION_DISPLAY_SECONDS = 5.0
 
 
 def _try_acquire_controller_lock(engine: Engine):
@@ -139,6 +140,22 @@ def run_simulator(
                 with session_factory() as db:
                     persisted_ball = step_simulator(db)
                 if persisted_ball is None:
+                    # A no-ball step means persisted lifecycle state advanced:
+                    # innings break, completed cycle, or a new simulator cycle.
+                    with session_factory() as db:
+                        current_match = db.scalar(select(Match).where(Match.slug == "demo"))
+                        if current_match is not None:
+                            match_id = current_match.id
+                            match_completed = current_match.status == "completed"
+                        else:
+                            match_id = None
+                            match_completed = False
+                    if match_id is not None:
+                        publish_match_state_notification(engine, match_id)
+                    if match_completed:
+                        # Keep the completed result observable before the next
+                        # continuous simulator cycle begins.
+                        stop.wait(MATCH_COMPLETION_DISPLAY_SECONDS)
                     # Innings/cycle transition; immediately continue so the next
                     # delivery is not delayed by a full delivery interval.
                     continue
