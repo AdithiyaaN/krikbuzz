@@ -94,6 +94,16 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     async def database_busy(request, exc):
         return JSONResponse({"detail": "Database temporarily busy"}, status_code=503, headers={"Retry-After": "1"})
 
+    @application.exception_handler(Exception)
+    async def internal_error(request, exc):
+        # Starlette's outer ServerErrorMiddleware generates unhandled 500s
+        # outside CORSMiddleware. Preserve exact-origin CORS on those responses
+        # so browsers can expose the HTTP error instead of masking it as CORS.
+        origin = request.headers.get("origin", "").rstrip("/")
+        headers = {"Access-Control-Allow-Origin": origin, "Vary": "Origin"} if origin in resolved_settings.allowed_origins else {}
+        logger.error("Unhandled API request error", exc_info=(type(exc), exc, exc.__traceback__))
+        return JSONResponse({"detail": "Internal server error"}, status_code=500, headers=headers)
+
     @application.websocket("/ws")
     async def match_feed(websocket: WebSocket) -> None:
         origin = websocket.headers.get("origin")

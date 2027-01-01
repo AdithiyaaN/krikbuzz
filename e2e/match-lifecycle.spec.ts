@@ -135,3 +135,49 @@ test('batter roles, innings transitions and match completion are cycle-safe', as
   await expect(dialog).toHaveCount(0);
   await expect(page.getByRole('heading', { name: 'Home XI won by 1 run' })).toHaveCount(0);
 });
+
+test('completed filter opens a persisted historical cycle scorecard', async ({ page }) => {
+  page.on('pageerror', error => console.error('browser page error:', error.stack));
+  const historical = details('completed');
+  if (!historical.cycle) throw new Error('historical fixture requires a cycle');
+  historical.cycle.id = 'cycle-archive';
+  historical.cycle.cycle_number = 7;
+  historical.cycle.innings.forEach(item => { item.cycle_id = 'cycle-archive'; });
+  await page.route('**/api/matches', route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{
+    id: 'match-1', slug: 'demo', home_team: home, away_team: away, status: 'live', venue: 'Krikbuzz Ground',
+    scheduled_start: '2026-01-01T00:00:00Z', current_innings: 1,
+    current_score: { innings_number: 1, runs: 11, wickets: 0, legal_balls: 1, overs: '0.1' },
+  }]) }));
+  await page.route('**/api/matches/cycles/completed**', route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({
+    total: 1, limit: 20, offset: 0, has_more: false, cycles: [{
+      id: 'cycle-archive', match_id: 'match-1', slug: 'demo', cycle_number: 7,
+      result: 'Home XI won by 1 run', venue: 'Krikbuzz Ground', started_at: '2026-01-01T00:00:00Z', completed_at: '2026-01-01T01:00:00Z',
+      home_team: home, away_team: away,
+      innings: [
+        { id: 'innings-archive-1', innings_number: 1, batting_team: home, runs: 11, wickets: 0, legal_balls: 6, overs: '1.0' },
+        { id: 'innings-archive-2', innings_number: 2, batting_team: away, runs: 10, wickets: 0, legal_balls: 6, overs: '1.0' },
+      ],
+    }],
+  }) }));
+  await page.route('**/api/matches/match-1**', route => {
+    if (new URL(route.request().url()).pathname.endsWith('/balls')) {
+      return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ match_id: 'match-1', since: 0, latest_seq: 0, next_since: null, has_more: false, balls: [] }) });
+    }
+    return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(historical) });
+  });
+
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  await page.getByRole('button', { name: 'completed', exact: true }).click();
+  const card = page.getByRole('button', { name: /View Home XI versus Away XI, completed cycle 7 scorecard/ });
+  await expect(card).toBeVisible();
+  await expect(card).toContainText('11/0 (1.0)');
+  await expect(card).toContainText('10/0 (1.0)');
+  await expect(card).toContainText('Home XI won by 1 run');
+  await expect(card).toContainText('Krikbuzz Ground');
+  await card.click();
+  await expect(page.getByRole('heading', { name: 'Home XI won by 1 run' })).toBeVisible();
+  await page.getByRole('tab', { name: 'Scorecard' }).click();
+  await expect(page.getByRole('heading', { name: /Home XI · 11\/0/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Away XI · 10\/0/ })).toBeVisible();
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+});

@@ -9,7 +9,7 @@ import { useAuth } from '../auth/AuthContext';
 
 type CentreTab = 'commentary' | 'scorecard' | 'stats';
 
-export const MatchCentre: React.FC<{ match: Match; onOpenPredictions: () => void; onOpenAuth: () => void }> = ({ match: initialMatch, onOpenPredictions, onOpenAuth }) => {
+export const MatchCentre: React.FC<{ match: Match; cycleId?: string; onOpenPredictions: () => void; onOpenAuth: () => void }> = ({ match: initialMatch, cycleId, onOpenPredictions, onOpenAuth }) => {
   const [matchState, setMatchState] = useState(initialMatch);
   const match = matchState.id === initialMatch.id ? matchState : initialMatch;
   const [ballReplay, setBallReplay] = useState<{ matchId: string; balls: BallResponse[] }>({ matchId: initialMatch.id, balls: [] });
@@ -39,7 +39,7 @@ export const MatchCentre: React.FC<{ match: Match; onOpenPredictions: () => void
   useEffect(() => {
     const revision = ++detailRequestRevision.current;
     const timer = window.setTimeout(() => {
-      api.match(initialMatch.id)
+      api.match(initialMatch.id, cycleId)
         .then(detail => {
           if (revision === detailRequestRevision.current) {
             setMatchState(mapMatchDetail(detail));
@@ -58,7 +58,7 @@ export const MatchCentre: React.FC<{ match: Match; onOpenPredictions: () => void
       window.clearTimeout(timer);
       if (revision === detailRequestRevision.current) detailRequestRevision.current += 1;
     };
-  }, [initialMatch.id, newestLiveSeq, liveMatchState]);
+  }, [cycleId, initialMatch.id, newestLiveSeq, liveMatchState]);
 
   useEffect(() => {
     if (!completionOpen) return;
@@ -224,7 +224,7 @@ export const MatchCentre: React.FC<{ match: Match; onOpenPredictions: () => void
           const nextIndex = event.key === 'ArrowRight' ? (currentIndex + 1) % tabButtons.length : event.key === 'ArrowLeft' ? (currentIndex - 1 + tabButtons.length) % tabButtons.length : event.key === 'Home' ? 0 : event.key === 'End' ? tabButtons.length - 1 : currentIndex;
           if (nextIndex !== currentIndex) { event.preventDefault(); tabButtons[nextIndex]?.focus(); tabButtons[nextIndex]?.click(); }
         }} className={`flex shrink-0 items-center gap-2 border-b-2 px-3 py-3 text-xs font-bold ${tab === key ? 'border-[#c8f36c] text-white' : 'border-transparent text-[#8d988e] hover:text-white'}`}><Icon className={`h-4 w-4 ${tab === key ? 'text-[#c8f36c]' : ''}`} />{label}</button>)}
-        <button onClick={onOpenPredictions} className="ml-auto flex shrink-0 items-center gap-2 px-3 py-3 text-xs font-bold text-[#c8f36c]">Over predictor <ArrowRight className="h-3.5 w-3.5" /></button>
+        {!cycleId && <button onClick={onOpenPredictions} className="ml-auto flex shrink-0 items-center gap-2 px-3 py-3 text-xs font-bold text-[#c8f36c]">Over predictor <ArrowRight className="h-3.5 w-3.5" /></button>}
       </div>
       {tab === 'commentary' && <div id="match-panel-commentary" role="tabpanel" aria-labelledby="match-tab-commentary" tabIndex={0} className="space-y-2">
         {feed.length === 0 && <div className="kb-empty px-4 py-7 text-center text-sm">No persisted deliveries are available.</div>}

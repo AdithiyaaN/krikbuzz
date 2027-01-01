@@ -1,27 +1,49 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowUpRight, CalendarDays, ChevronRight, MapPin, Radio, Trophy } from 'lucide-react';
-import type { Match } from '../types';
+import type { CompletedMatchCycle, Match } from '../types';
 import { useAuth } from '../auth/AuthContext';
 import { useLiveFeed } from '../live/LiveFeedContext';
 
 interface HomeViewProps {
   matches: Match[];
-  onSelectMatch: (matchId: string) => void;
+  completedCycles: CompletedMatchCycle[];
+  completedTotal: number;
+  completedLoading: boolean;
+  completedError: string | null;
+  completedHasMore: boolean;
+  onRetryCompleted: () => void;
+  onLoadMoreCompleted: () => void;
+  onSelectMatch: (matchId: string, cycleId?: string) => void;
   setCurrentTab: (tab: string) => void;
 }
 
 type MatchFilter = 'all' | 'live' | 'upcoming' | 'completed';
 
-export const HomeView: React.FC<HomeViewProps> = ({ matches, onSelectMatch, setCurrentTab }) => {
+export const HomeView: React.FC<HomeViewProps> = ({ matches, completedCycles, completedTotal, completedLoading, completedError, completedHasMore, onRetryCompleted, onLoadMoreCompleted, onSelectMatch, setCurrentTab }) => {
   const { user, loading: authLoading } = useAuth();
   const { connectionStatus } = useLiveFeed();
   const [filter, setFilter] = useState<MatchFilter>('all');
   const liveMatch = matches.find(match => match.status === 'live');
-  const filtered = useMemo(() => matches.filter(match => filter === 'all' || match.status === filter), [filter, matches]);
+  const completedCycleMatchIds = useMemo(() => new Set(completedCycles.map(cycle => cycle.matchId)), [completedCycles]);
+  const legacyCompleted = useMemo(() => completedLoading ? [] : matches.filter(match => match.status === 'completed' && !completedCycleMatchIds.has(match.id)), [completedCycleMatchIds, completedLoading, matches]);
+  const currentMatches = useMemo(() => matches.filter(match => match.status !== 'completed'), [matches]);
+  const completedEntries = useMemo(() => [
+    ...completedCycles.map(cycle => ({ kind: 'cycle' as const, cycle })),
+    ...legacyCompleted.map(match => ({ kind: 'match' as const, match })),
+  ].sort((left, right) => {
+    const leftDate = left.kind === 'cycle' ? left.cycle.completedAt ?? left.cycle.startedAt : left.match.date;
+    const rightDate = right.kind === 'cycle' ? right.cycle.completedAt ?? right.cycle.startedAt : right.match.date;
+    return new Date(rightDate).getTime() - new Date(leftDate).getTime();
+  }), [completedCycles, legacyCompleted]);
+  const filtered = useMemo(() => {
+    if (filter === 'completed') return completedEntries;
+    const current = currentMatches.filter(match => filter === 'all' || match.status === filter).map(match => ({ kind: 'match' as const, match }));
+    return filter === 'all' ? [...current, ...completedEntries] : current;
+  }, [completedEntries, currentMatches, filter]);
   const feedLabel = authLoading ? 'Restoring your session' : !user ? 'Sign in for live ball updates' : connectionStatus === 'connected' ? 'Live feed connected' : connectionStatus === 'connecting' ? 'Connecting to live feed' : connectionStatus === 'reconnecting' ? 'Reconnecting · replay enabled' : 'Live feed offline';
 
   return <div className="space-y-8 pb-10">
-    {liveMatch && <section className="relative overflow-hidden border border-[#384333] bg-[#131a14]">
+    {liveMatch && filter !== 'completed' && <section className="relative overflow-hidden border border-[#384333] bg-[#131a14]">
       <div className="pointer-events-none absolute inset-y-0 right-0 w-[48%] opacity-[.12]" aria-hidden="true" style={{ backgroundImage: 'repeating-linear-gradient(116deg, transparent 0, transparent 25px, #b4da7a 26px, transparent 27px)' }} />
       <div className="relative grid gap-6 p-5 sm:p-7 lg:grid-cols-[1.25fr_.75fr] lg:items-center lg:p-9">
         <div>
@@ -65,25 +87,20 @@ export const HomeView: React.FC<HomeViewProps> = ({ matches, onSelectMatch, setC
         </div>
       </div>
 
-      {filtered.length === 0 ? <div className="kb-empty px-5 py-8 text-center text-sm">No {filter === 'all' ? '' : `${filter} `}matches are available.</div> : <div className="grid gap-3 lg:grid-cols-2">
-        {filtered.map(match => <button key={match.id} onClick={() => { onSelectMatch(match.id); setCurrentTab('match-centre'); }} className="kb-card group min-w-0 p-4 text-left transition-colors hover:border-[#65745b] sm:p-5">
-          <div className="mb-4 flex items-center justify-between gap-2 border-b border-[#252c28] pb-3">
-            <span className="kb-kicker truncate">{match.tournament || 'Krikbuzz'} <span className="px-1 text-[#586259]">/</span> {match.matchTitle}</span>
-            <span className={`kb-pill shrink-0 ${match.status === 'live' ? 'kb-pill-live' : ''}`}>{match.status === 'live' ? <><span className="kb-live-dot" />LIVE</> : match.status}</span>
-          </div>
-          <div className="grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-3">
-            {[match.teamA, match.teamB].map(team => <React.Fragment key={team.id}>
-              <span className="flex min-w-0 items-center gap-3"><span className={`grid h-9 w-9 shrink-0 place-items-center ${team.logoBg} text-[10px] font-black text-white`}>{team.shortName}</span><span className="truncate text-sm font-bold text-[#e5ebe3]">{team.name}</span></span>
-              <span className="font-mono text-right text-sm font-bold text-white kb-tabular">{team.score}</span>
-            </React.Fragment>)}
-          </div>
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#252c28] pt-3 text-[11px]">
-            <span className="min-w-0 truncate text-[#929c93]">{match.currentScore ? `Current innings · ${match.currentScore}` : match.currentSituation}</span>
-            <span className="flex shrink-0 items-center gap-1 text-[#c8f36c]">Centre <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" /></span>
-          </div>
-          {match.status === 'upcoming' && <div className="mt-3 flex items-center gap-1.5 text-[10px] text-[#89948b]"><CalendarDays className="h-3 w-3" />{match.date}</div>}
-        </button>)}
+      {filter !== 'completed' && completedError && <div role="alert" className="kb-alert mb-3 flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-xs"><span>Completed results could not be loaded: {completedError}</span><button onClick={onRetryCompleted} className="kb-button-secondary px-3 py-2 text-[10px]">Retry</button></div>}
+      {filter === 'completed' && completedLoading && <div role="status" className="kb-card px-5 py-8 text-center text-sm text-[#a8b1a9]">Loading completed matches…</div>}
+      {filter === 'completed' && !completedLoading && completedError && <div role="alert" className="kb-alert flex flex-col items-center gap-3 px-4 py-6 text-center text-sm"><span>Completed matches could not be loaded. {completedError}</span><button onClick={onRetryCompleted} className="kb-button-secondary px-3 py-2 text-xs">Retry</button></div>}
+      {!(filter === 'completed' && (completedLoading || completedError)) && filtered.length === 0 && <div className="kb-empty px-5 py-8 text-center text-sm">{filter === 'completed' ? 'No completed matches are available.' : filter === 'all' ? 'No matches are available.' : `No ${filter} matches are available.`}</div>}
+      {!(filter === 'completed' && (completedLoading || completedError)) && filtered.length > 0 && <div className="grid gap-3 lg:grid-cols-2">
+        {filtered.map(entry => entry.kind === 'cycle' ? <button key={`cycle-${entry.cycle.id}`} onClick={() => { onSelectMatch(entry.cycle.matchId, entry.cycle.id); setCurrentTab('match-centre'); }} aria-label={`View ${entry.cycle.homeTeam.name} versus ${entry.cycle.awayTeam.name}, completed cycle ${entry.cycle.cycleNumber} scorecard`} className="kb-card group min-w-0 p-4 text-left transition-colors hover:border-[#65745b] sm:p-5">
+          <div className="mb-4 flex items-center justify-between gap-2 border-b border-[#252c28] pb-3"><span className="kb-kicker truncate">{entry.cycle.slug.toUpperCase()} · CYCLE {entry.cycle.cycleNumber}</span><span className="kb-pill shrink-0">COMPLETED</span></div>
+          <div className="grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-3">{[entry.cycle.homeTeam, entry.cycle.awayTeam].map(team => { const score = entry.cycle.innings.find(innings => innings.battingTeamId === team.id); return <React.Fragment key={team.id}><span className="flex min-w-0 items-center gap-3"><span className={`grid h-9 w-9 shrink-0 place-items-center ${team.logoBg} text-[10px] font-black text-white`}>{team.shortName}</span><span className="truncate text-sm font-bold text-[#e5ebe3]">{team.name}</span></span><span className="font-mono text-right text-sm font-bold text-white kb-tabular">{score ? `${score.runs}/${score.wickets} (${score.overs})` : '—'}</span></React.Fragment>; })}</div>
+          <p className="mt-4 text-sm font-bold text-[#d6e3cc]">{entry.cycle.result || 'Match finished · result unavailable'}</p>
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-[#252c28] pt-3 text-[11px]"><span className="flex min-w-0 items-center gap-1.5 truncate text-[#929c93]"><MapPin className="h-3 w-3 shrink-0" />{entry.cycle.venue}</span><span className="flex shrink-0 items-center gap-1 text-[#c8f36c]">View Scorecard <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" /></span></div>
+          {entry.cycle.completedAt && <div className="mt-3 flex items-center gap-1.5 text-[10px] text-[#89948b]"><CalendarDays className="h-3 w-3" />Completed {new Date(entry.cycle.completedAt).toLocaleString()}</div>}
+        </button> : <button key={`match-${entry.match.id}`} onClick={() => { onSelectMatch(entry.match.id); setCurrentTab('match-centre'); }} className="kb-card group min-w-0 p-4 text-left transition-colors hover:border-[#65745b] sm:p-5"><div className="mb-4 flex items-center justify-between gap-2 border-b border-[#252c28] pb-3"><span className="kb-kicker truncate">{entry.match.tournament || 'Krikbuzz'} · {entry.match.matchTitle}</span><span className="kb-pill">COMPLETED</span></div><div className="grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-3">{[entry.match.teamA, entry.match.teamB].map(team => <React.Fragment key={team.id}><span className="flex min-w-0 items-center gap-3"><span className={`grid h-9 w-9 shrink-0 place-items-center ${team.logoBg} text-[10px] font-black text-white`}>{team.shortName}</span><span className="truncate text-sm font-bold text-[#e5ebe3]">{team.name}</span></span><span className="font-mono text-right text-sm font-bold text-white kb-tabular">{team.score}</span></React.Fragment>)}</div><p className="mt-4 text-sm font-bold text-[#d6e3cc]">{entry.match.currentSituation}</p><span className="mt-3 flex items-center justify-end gap-1 border-t border-[#252c28] pt-3 text-[11px] text-[#c8f36c]">View Scorecard <ChevronRight className="h-3.5 w-3.5" /></span></button>)}
       </div>}
+      {(filter === 'completed' || filter === 'all') && completedHasMore && <div className="mt-4 flex justify-center"><button disabled={completedLoading} onClick={onLoadMoreCompleted} className="kb-button-secondary px-4 py-2.5 text-xs disabled:opacity-50">{completedLoading ? 'Loading…' : `Load more completed (${completedCycles.length} of ${completedTotal})`}</button></div>}
       <div className="mt-4 flex items-center gap-2 text-[10px] text-[#738075]"><Trophy className="h-3.5 w-3.5" />Scores and fixture details are supplied by the match API.</div>
     </section>
   </div>;

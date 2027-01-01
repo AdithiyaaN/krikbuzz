@@ -89,6 +89,36 @@ export interface Match {
   currentScore?: string;
 }
 
+export interface CompletedMatchCycle {
+  id: string;
+  matchId: string;
+  slug: string;
+  cycleNumber: number;
+  result: string | null;
+  venue: string;
+  startedAt: string;
+  completedAt: string | null;
+  homeTeam: { id: string; name: string; shortName: string; logoBg: string };
+  awayTeam: { id: string; name: string; shortName: string; logoBg: string };
+  innings: {
+    id: string;
+    inningsNumber: number;
+    battingTeamId: string;
+    runs: number;
+    wickets: number;
+    legalBalls: number;
+    overs: string;
+  }[];
+}
+
+export interface CompletedMatchCyclePage {
+  cycles: CompletedMatchCycle[];
+  total: number;
+  limit: number;
+  offset: number;
+  hasMore: boolean;
+}
+
 export interface UserPrediction {
   id: string;
   matchId: string;

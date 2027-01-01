@@ -9,6 +9,9 @@ from app.schemas.matches import (
     BallReplayResponse,
     BallResponse,
     BatterDetail,
+    CompletedInningsSummary,
+    CompletedMatchCycle,
+    CompletedMatchCyclePage,
     CurrentScoreResponse,
     InningsDetail,
     MatchDetail,
@@ -125,12 +128,83 @@ async def list_matches(request: Request) -> list[MatchListItem]:
     return await request.app.state.database.session(operation)
 
 
-@router.get("/{match_id}", response_model=MatchDetail)
-async def match_detail(request: Request, match_id: str) -> MatchDetail:
+@router.get("/cycles/completed", response_model=CompletedMatchCyclePage)
+async def completed_match_cycles(
+    request: Request,
+    limit: int = Query(default=20, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> CompletedMatchCyclePage:
+    """Return persisted historical cycles independently of the match's current cycle."""
     def operation(db: Session):
+        completed_filter = MatchCycle.status == "completed"
+        total = int(db.scalar(select(func.count()).select_from(MatchCycle).where(completed_filter)) or 0)
+        rows = db.execute(
+            select(MatchCycle, Match)
+            .join(Match, Match.id == MatchCycle.match_id)
+            .where(completed_filter)
+            .order_by(func.coalesce(MatchCycle.completed_at, MatchCycle.started_at).desc(), MatchCycle.id.desc())
+            .offset(offset)
+            .limit(limit)
+        ).all()
+        cycles: list[CompletedMatchCycle] = []
+        for cycle, match in rows:
+            innings_rows = db.scalars(
+                select(Innings)
+                .where(Innings.cycle_id == cycle.id)
+                .order_by(Innings.innings_number.asc())
+            ).all()
+            cycles.append(
+                CompletedMatchCycle(
+                    id=cycle.id,
+                    match_id=match.id,
+                    slug=match.slug,
+                    cycle_number=cycle.cycle_number,
+                    result=cycle.result,
+                    venue=match.venue,
+                    started_at=cycle.started_at,
+                    completed_at=cycle.completed_at,
+                    home_team=_team_response(db, match.home_team_id),
+                    away_team=_team_response(db, match.away_team_id),
+                    innings=[
+                        CompletedInningsSummary(
+                            id=innings.id,
+                            innings_number=innings.innings_number,
+                            batting_team=_team_response(db, innings.batting_team_id),
+                            runs=innings.runs,
+                            wickets=innings.wickets,
+                            legal_balls=innings.legal_balls,
+                            overs=format_overs(innings.legal_balls),
+                        )
+                        for innings in innings_rows
+                    ],
+                )
+            )
+        return CompletedMatchCyclePage(
+            cycles=cycles,
+            total=total,
+            limit=limit,
+            offset=offset,
+            has_more=offset + len(cycles) < total,
+        )
+
+    return await request.app.state.database.session(operation)
+
+
+@router.get("/{match_id}", response_model=MatchDetail)
+async def match_detail(request: Request, match_id: str, cycle_id: UUID | None = None) -> MatchDetail:
+    def operation(db: Session):
+        # Detail reconstruction reads the innings summary and its delivery log
+        # in separate SQL statements. Pin both reads to one PostgreSQL snapshot
+        # so a concurrent simulator commit cannot make them appear inconsistent.
+        if db.get_bind().dialect.name == "postgresql":
+            db.connection(execution_options={"isolation_level": "REPEATABLE READ"})
         match = _lookup_match(db, match_id)
         current = db.get(Innings, match.current_innings_id) if match.current_innings_id else None
-        cycle = db.get(MatchCycle, current.cycle_id) if current is not None else None
+        cycle = db.get(MatchCycle, cycle_id) if cycle_id is not None else (db.get(MatchCycle, current.cycle_id) if current else None)
+        if cycle is not None and cycle.match_id != match.id:
+            raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Match cycle not found")
+        if cycle_id is not None and cycle is None:
+            raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Match cycle not found")
         cycle_innings = (
             db.scalars(
                 select(Innings)
@@ -140,6 +214,8 @@ async def match_detail(request: Request, match_id: str) -> MatchDetail:
             if cycle is not None
             else []
         )
+        if cycle_id is not None:
+            current = cycle_innings[-1] if cycle_innings else None
         innings_details = [_innings_detail(db, match, innings) for innings in cycle_innings]
         current_detail = next((innings for innings in innings_details if innings.id == current.id), None) if current else None
         return MatchDetail(
@@ -147,7 +223,7 @@ async def match_detail(request: Request, match_id: str) -> MatchDetail:
             slug=match.slug,
             home_team=_team_response(db, match.home_team_id),
             away_team=_team_response(db, match.away_team_id),
-            status=match.status,
+            status="completed" if cycle is not None and cycle.status == "completed" else match.status,
             venue=match.venue,
             scheduled_start=match.scheduled_start,
             current_innings=current_detail,

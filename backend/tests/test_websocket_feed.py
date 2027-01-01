@@ -213,13 +213,16 @@ def test_websocket_exception_cleans_subscription_and_database_session(match_clie
     event.listen(app.state.engine, "checkout", on_checkout)
     event.listen(app.state.engine, "checkin", on_checkin)
 
+    replay_started = threading.Event()
+
     def fail_replay(*_args, **_kwargs):
+        replay_started.set()
         raise RuntimeError("injected replay error")
 
     monkeypatch.setattr("app.main.replay_events", fail_replay)
     with pytest.raises(RuntimeError, match="injected replay error"):
         with _connect(client, "/ws?matchId=demo&since=0", ticket):
-            pass
+            assert replay_started.wait(5)
     assert app.state.websocket_manager.active_connections == 0
     assert active_dbapi_connections == 0
 

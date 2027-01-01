@@ -1,6 +1,6 @@
-import type { BallResponse, InningsDetail, MatchDetail, MatchListItem } from './contracts';
+import type { BallResponse, CompletedMatchCycle as CompletedMatchCycleContract, CompletedMatchCyclePage as CompletedMatchCyclePageContract, InningsDetail, MatchDetail, MatchListItem } from './contracts';
 import type { FeedBall } from '../live/LiveFeedContext';
-import type { Batter, Bowler, Innings, Match } from '../types';
+import type { Batter, Bowler, CompletedMatchCycle, CompletedMatchCyclePage, Innings, Match } from '../types';
 
 function formatDate(value: string): string {
   const date = new Date(value);
@@ -97,6 +97,46 @@ function baseMatch(summary: MatchListItem): Match {
 
 export function mapMatchSummary(summary: MatchListItem): Match {
   return baseMatch(summary);
+}
+
+function mapCompletedCycle(item: CompletedMatchCycleContract): CompletedMatchCycle {
+  const mapTeam = (team: CompletedMatchCycleContract['home_team'], logoBg: string) => ({
+    id: team.id,
+    name: team.name,
+    shortName: team.short_name,
+    logoBg,
+  });
+  return {
+    id: item.id,
+    matchId: item.match_id,
+    slug: item.slug,
+    cycleNumber: item.cycle_number,
+    result: item.result,
+    venue: item.venue,
+    startedAt: item.started_at,
+    completedAt: item.completed_at,
+    homeTeam: mapTeam(item.home_team, 'bg-[#42523c]'),
+    awayTeam: mapTeam(item.away_team, 'bg-[#303e39]'),
+    innings: item.innings.map(innings => ({
+      id: innings.id,
+      inningsNumber: innings.innings_number,
+      battingTeamId: innings.batting_team.id,
+      runs: innings.runs,
+      wickets: innings.wickets,
+      legalBalls: innings.legal_balls,
+      overs: innings.overs,
+    })),
+  };
+}
+
+export function mapCompletedMatchCycles(page: CompletedMatchCyclePageContract): CompletedMatchCyclePage {
+  return {
+    cycles: page.cycles.map(mapCompletedCycle),
+    total: page.total,
+    limit: page.limit,
+    offset: page.offset,
+    hasMore: page.has_more,
+  };
 }
 
 export function mapMatchDetail(detail: MatchDetail, summary?: MatchListItem): Match {

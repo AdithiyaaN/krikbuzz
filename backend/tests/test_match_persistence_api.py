@@ -153,6 +153,33 @@ def test_match_list_detail_and_ball_replay_pagination(match_client) -> None:
     assert last_page["has_more"] is False
 
 
+def test_unhandled_match_error_keeps_allowed_origin_cors_header(monkeypatch) -> None:
+    origin = "https://krikbuzz-live-lilac-three.vercel.app"
+    settings = Settings(
+        app_env="test",
+        app_name="Match Test API",
+        database_url="sqlite+pysqlite:///:memory:",
+        api_prefix="/api",
+        jwt_secret_key="match-test-secret-long-enough-for-hs256-signing",
+        jwt_algorithm="HS256",
+        access_token_expire_minutes=15,
+        admin_email="admin@example.com",
+        allowed_origins=[origin],
+    )
+    app = create_app(settings)
+
+    def fail_lookup(*_args):
+        raise RuntimeError("injected failure")
+
+    monkeypatch.setattr("app.api.routes.matches._lookup_match", fail_lookup)
+    with TestClient(app, raise_server_exceptions=False) as client:
+        Base.metadata.create_all(app.state.engine)
+        response = client.get("/api/matches/demo", headers={"Origin": origin})
+    assert response.status_code == 500
+    assert response.headers["access-control-allow-origin"] == origin
+    assert response.json() == {"detail": "Internal server error"}
+
+
 def test_api_exposes_authoritative_batter_status_and_dismissal(match_client) -> None:
     client, app = match_client
     _init_demo(app)
@@ -240,15 +267,40 @@ def test_sequence_remains_monotonic_across_innings_and_cycles(match_client, monk
     assert completed["cycle"]["status"] == "completed"
     assert completed["cycle"]["completed_at"] is not None
     assert len(completed["cycle"]["innings"]) == 2
+    history_page = client.get("/api/matches/cycles/completed?limit=1&offset=0").json()
+    assert history_page["total"] == 1
+    assert history_page["has_more"] is False
+    historical_cycle = history_page["cycles"][0]
+    assert historical_cycle["id"] == completed["cycle"]["id"]
+    assert historical_cycle["result"] == completed["cycle"]["result"]
+    assert [innings["runs"] for innings in historical_cycle["innings"]] == [0, 0]
+    historical_scorecard = client.get(
+        f"/api/matches/demo?cycle_id={historical_cycle['id']}"
+    ).json()
+    assert historical_scorecard["status"] == "completed"
+    assert historical_scorecard["cycle"]["id"] == historical_cycle["id"]
+    historical_scores = [innings["runs"] for innings in historical_scorecard["cycle"]["innings"]]
     assert _deliver(app, lambda _state: {"batter_runs": 0}) is None
     new_cycle = client.get("/api/matches/demo").json()
     assert new_cycle["status"] == "live"
+    assert client.get("/api/matches").json()[0]["status"] == "live"
     assert new_cycle["cycle"]["cycle_number"] == 2
     assert new_cycle["cycle"]["id"] != completed["cycle"]["id"]
     assert len(new_cycle["cycle"]["innings"]) == 1
+    assert new_cycle["status"] == "live"
+    preserved = client.get(
+        f"/api/matches/demo?cycle_id={historical_cycle['id']}"
+    ).json()
+    assert [innings["runs"] for innings in preserved["cycle"]["innings"]] == historical_scores
+    assert client.get("/api/matches/cycles/completed?limit=1&offset=0").json()["cycles"][0]["id"] == historical_cycle["id"]
     next_cycle_ball = _deliver(app, lambda _state: {"batter_runs": 0})
     assert next_cycle_ball is not None
     seqs.append(next_cycle_ball.seq)
+    preserved_after_new_delivery = client.get(
+        f"/api/matches/demo?cycle_id={historical_cycle['id']}"
+    ).json()
+    assert [innings["runs"] for innings in preserved_after_new_delivery["cycle"]["innings"]] == historical_scores
+    assert client.get("/api/matches/cycles/completed?limit=1&offset=0").json()["cycles"][0]["id"] == historical_cycle["id"]
     assert seqs == list(range(1, 14))
     with app.state.session_factory() as db:
         assert db.scalar(select(func.count()).select_from(MatchCycle)) == 2

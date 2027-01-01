@@ -74,6 +74,38 @@ class MatchCycleDetail(BaseModel):
     innings: list[InningsDetail]
 
 
+class CompletedInningsSummary(BaseModel):
+    id: UUID
+    innings_number: int
+    batting_team: TeamResponse
+    runs: int
+    wickets: int
+    legal_balls: int
+    overs: str
+
+
+class CompletedMatchCycle(BaseModel):
+    id: UUID
+    match_id: UUID
+    slug: str
+    cycle_number: int
+    result: str | None
+    venue: str
+    started_at: datetime
+    completed_at: datetime | None
+    home_team: TeamResponse
+    away_team: TeamResponse
+    innings: list[CompletedInningsSummary]
+
+
+class CompletedMatchCyclePage(BaseModel):
+    cycles: list[CompletedMatchCycle]
+    total: int
+    limit: int
+    offset: int
+    has_more: bool
+
+
 class MatchDetail(BaseModel):
     id: UUID
     slug: str

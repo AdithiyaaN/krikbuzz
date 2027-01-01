@@ -4,6 +4,7 @@ import type {
   BallReplayResponse,
   ChatReplayResponse,
   CommentaryReplayResponse,
+  CompletedMatchCyclePage,
   LeaderboardResponse,
   MatchDetail,
   MatchListItem,
@@ -123,7 +124,10 @@ export const api = {
   logout: () => post<{ status: 'ok' }>('/auth/logout'),
   websocketTicket: () => post<WebSocketTicket>('/auth/ws-ticket'),
   matches: () => get<MatchListItem[]>('/matches'),
-  match: (matchId: string) => get<MatchDetail>(`/matches/${encodeURIComponent(matchId)}`),
+  completedMatchCycles: (limit = 20, offset = 0) =>
+    get<CompletedMatchCyclePage>(`/matches/cycles/completed?limit=${limit}&offset=${offset}`),
+  match: (matchId: string, cycleId?: string) =>
+    get<MatchDetail>(`/matches/${encodeURIComponent(matchId)}${cycleId ? `?cycle_id=${encodeURIComponent(cycleId)}` : ''}`),
   balls: (matchId: string, since: number, limit = 100) =>
     get<BallReplayResponse>(`/matches/${encodeURIComponent(matchId)}/balls?since=${since}&limit=${limit}`),
   predictionMarkets: (matchId: string) => get<PredictionMarket[]>(`/matches/${encodeURIComponent(matchId)}/predictions/markets`),

@@ -99,6 +99,38 @@ export interface MatchCycleDetail {
   innings: InningsDetail[];
 }
 
+export interface CompletedInningsSummary {
+  id: string;
+  innings_number: number;
+  batting_team: TeamResponse;
+  runs: number;
+  wickets: number;
+  legal_balls: number;
+  overs: string;
+}
+
+export interface CompletedMatchCycle {
+  id: string;
+  match_id: string;
+  slug: string;
+  cycle_number: number;
+  result: string | null;
+  venue: string;
+  started_at: string;
+  completed_at: string | null;
+  home_team: TeamResponse;
+  away_team: TeamResponse;
+  innings: CompletedInningsSummary[];
+}
+
+export interface CompletedMatchCyclePage {
+  cycles: CompletedMatchCycle[];
+  total: number;
+  limit: number;
+  offset: number;
+  has_more: boolean;
+}
+
 export interface MatchDetail extends Omit<MatchListItem, 'current_score' | 'current_innings'> {
   current_innings: InningsDetail | null;
   cycle?: MatchCycleDetail | null;
