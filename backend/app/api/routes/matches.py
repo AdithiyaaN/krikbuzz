@@ -138,6 +138,10 @@ async def completed_match_cycles(
     limit = min(limit, request.app.state.settings.match_cycle_retention_per_fixture)
 
     def operation(db: Session):
+        # Cycle rows and their innings are read in separate statements while
+        # the retention worker may cascade-delete older cycles concurrently.
+        if db.get_bind().dialect.name == "postgresql":
+            db.connection(execution_options={"isolation_level": "REPEATABLE READ"})
         completed_filter = MatchCycle.status == "completed"
         total = min(
             int(db.scalar(select(func.count()).select_from(MatchCycle).where(completed_filter)) or 0),
