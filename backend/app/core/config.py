@@ -28,6 +28,7 @@ class Settings(BaseSettings):
     jwt_secret_key: SecretStr = Field(min_length=32)
     jwt_algorithm: str = Field(default="HS256", min_length=1)
     access_token_expire_minutes: int = Field(default=15, gt=0)
+    match_cycle_retention_per_fixture: int = Field(default=15, ge=1, le=15)
     admin_email: EmailStr
     allowed_origins: list[str] = Field(default_factory=lambda: ["http://localhost:3000", "http://127.0.0.1:3000"])
     max_websocket_connections_per_user: int = Field(default=5, ge=1, le=100)

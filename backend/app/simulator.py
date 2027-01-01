@@ -17,6 +17,7 @@ from app.models.match import Match
 from app.services.simulator import DEFAULT_DELIVERY_INTERVAL_SECONDS, prepare_demo_state, step_simulator
 from app.services.websocket import publish_ball_notification, publish_match_state_notification
 from app.services.process_status import heartbeat, stop_heartbeat
+from app.services.retention import CompletedCycleRetentionWorker
 
 logger = logging.getLogger(__name__)
 SIMULATOR_LOCK_KEY = "krikbuzz:simulator:demo"
@@ -97,6 +98,7 @@ def run_simulator(
     *,
     stop_event: threading.Event | None = None,
     delivery_interval: float = DEFAULT_DELIVERY_INTERVAL_SECONDS,
+    completed_cycle_retention: int = 15,
 ) -> bool:
     """Run the demo controller until stopped, waiting for exclusive ownership."""
     if engine.dialect.name != "postgresql":
@@ -110,11 +112,21 @@ def run_simulator(
         return False
     session_factory = create_session_factory(engine)
     instance_id = f"simulator:{socket.gethostname()}:{__import__('os').getpid()}:{uuid4().hex}"
+    retention_worker = None
     logger.info("Demo simulator started")
     last_heartbeat = 0.0
     try:
         with session_factory() as db:
-            prepare_demo_state(db)
+            match = prepare_demo_state(db)
+        retention_worker = CompletedCycleRetentionWorker(
+            session_factory,
+            match.id,
+            retention_limit=completed_cycle_retention,
+        )
+        retention_worker.start()
+        # Also drain any backlog after a restart; cycle deletion runs off the
+        # delivery loop and never shares a delivery transaction.
+        retention_worker.request_cleanup()
         next_delivery = time.monotonic()
         while not stop.is_set():
             try:
@@ -153,6 +165,7 @@ def run_simulator(
                     if match_id is not None:
                         publish_match_state_notification(engine, match_id)
                     if match_completed:
+                        retention_worker.request_cleanup()
                         # Keep the completed result observable before the next
                         # continuous simulator cycle begins.
                         stop.wait(MATCH_COMPLETION_DISPLAY_SECONDS)
@@ -170,6 +183,8 @@ def run_simulator(
                 next_delivery = time.monotonic() + min(delivery_interval, 1.0)
                 stop.wait(min(delivery_interval, 1.0))
     finally:
+        if retention_worker is not None:
+            retention_worker.stop()
         try:
             stop_heartbeat(session_factory, instance_id)
         except SQLAlchemyError:
@@ -205,7 +220,11 @@ def _run() -> None:
     signal.signal(signal.SIGTERM, lambda _signum, _frame: stop.set())
     signal.signal(signal.SIGINT, lambda _signum, _frame: stop.set())
     try:
-        run_simulator(engine, stop_event=stop)
+        run_simulator(
+            engine,
+            stop_event=stop,
+            completed_cycle_retention=settings.match_cycle_retention_per_fixture,
+        )
     finally:
         engine.dispose()
 

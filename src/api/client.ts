@@ -124,7 +124,7 @@ export const api = {
   logout: () => post<{ status: 'ok' }>('/auth/logout'),
   websocketTicket: () => post<WebSocketTicket>('/auth/ws-ticket'),
   matches: () => get<MatchListItem[]>('/matches'),
-  completedMatchCycles: (limit = 20, offset = 0) =>
+  completedMatchCycles: (limit = 15, offset = 0) =>
     get<CompletedMatchCyclePage>(`/matches/cycles/completed?limit=${limit}&offset=${offset}`),
   match: (matchId: string, cycleId?: string) =>
     get<MatchDetail>(`/matches/${encodeURIComponent(matchId)}${cycleId ? `?cycle_id=${encodeURIComponent(cycleId)}` : ''}`),

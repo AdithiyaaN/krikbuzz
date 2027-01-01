@@ -48,7 +48,7 @@ function AppContent() {
     setCompletedLoading(true);
     setCompletedError(null);
     try {
-      const page = mapCompletedMatchCycles(await api.completedMatchCycles(20, offset));
+      const page = mapCompletedMatchCycles(await api.completedMatchCycles(15, offset));
       setCompletedCycles(current => {
         const items = append ? [...current, ...page.cycles] : page.cycles;
         return [...new Map(items.map(item => [item.id, item])).values()];
@@ -74,7 +74,7 @@ function AppContent() {
         {loading && <div className="kb-card animate-pulse px-5 py-10 text-sm text-[#9aa59c]">Connecting to the score service…</div>}
         {!loading && error && <div role="alert" className="kb-alert flex flex-col items-start gap-3 px-5 py-5 sm:flex-row sm:items-center sm:justify-between"><span className="text-sm">{error}</span><button className="kb-button-secondary px-3 py-2 text-xs" onClick={() => location.reload()}>Retry connection</button></div>}
         {!loading && !error && matches.length === 0 && <div className="kb-empty px-5 py-10 text-center"><h1 className="text-lg font-extrabold text-white">No matches available</h1><p className="mt-2 text-sm">The API returned an empty match list.</p></div>}
-        {!loading && !error && currentTab === 'home' && <HomeView matches={matches} completedCycles={completedCycles} completedTotal={completedTotal} completedLoading={completedLoading} completedError={completedError} completedHasMore={completedHasMore} onRetryCompleted={() => { void loadCompletedCycles(0, false); }} onLoadMoreCompleted={() => { void loadCompletedCycles(completedOffset + 20, true); }} onSelectMatch={(id, cycleId) => { setActiveMatchId(id); setActiveCycleId(cycleId ?? null); setCurrentTab('match-centre'); }} setCurrentTab={setCurrentTab} />}
+        {!loading && !error && currentTab === 'home' && <HomeView matches={matches} completedCycles={completedCycles} completedTotal={completedTotal} completedLoading={completedLoading} completedError={completedError} completedHasMore={completedHasMore} onRetryCompleted={() => { void loadCompletedCycles(0, false); }} onLoadMoreCompleted={() => { void loadCompletedCycles(completedOffset + 15, true); }} onSelectMatch={(id, cycleId) => { setActiveMatchId(id); setActiveCycleId(cycleId ?? null); setCurrentTab('match-centre'); }} setCurrentTab={setCurrentTab} />}
         {!loading && !error && activeMatch && currentTab === 'match-centre' && <MatchCentre match={activeMatch} cycleId={activeCycleId ?? undefined} onOpenPredictions={() => setCurrentTab('predictions')} onOpenAuth={() => setIsAuthOpen(true)} />}
         {!loading && !error && activeMatch && currentTab === 'predictions' && <PredictionsView match={activeMatch} onOpenAuth={() => setIsAuthOpen(true)} />}
         {currentTab === 'leaderboard' && <LeaderboardView />}

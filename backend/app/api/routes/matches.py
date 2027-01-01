@@ -131,13 +131,18 @@ async def list_matches(request: Request) -> list[MatchListItem]:
 @router.get("/cycles/completed", response_model=CompletedMatchCyclePage)
 async def completed_match_cycles(
     request: Request,
-    limit: int = Query(default=20, ge=1, le=100),
+    limit: int = Query(default=15, ge=1, le=100),
     offset: int = Query(default=0, ge=0),
 ) -> CompletedMatchCyclePage:
     """Return persisted historical cycles independently of the match's current cycle."""
+    limit = min(limit, request.app.state.settings.match_cycle_retention_per_fixture)
+
     def operation(db: Session):
         completed_filter = MatchCycle.status == "completed"
-        total = int(db.scalar(select(func.count()).select_from(MatchCycle).where(completed_filter)) or 0)
+        total = min(
+            int(db.scalar(select(func.count()).select_from(MatchCycle).where(completed_filter)) or 0),
+            request.app.state.settings.match_cycle_retention_per_fixture,
+        )
         rows = db.execute(
             select(MatchCycle, Match)
             .join(Match, Match.id == MatchCycle.match_id)

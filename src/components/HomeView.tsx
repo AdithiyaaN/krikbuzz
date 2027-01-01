@@ -34,7 +34,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ matches, completedCycles, co
     const leftDate = left.kind === 'cycle' ? left.cycle.completedAt ?? left.cycle.startedAt : left.match.date;
     const rightDate = right.kind === 'cycle' ? right.cycle.completedAt ?? right.cycle.startedAt : right.match.date;
     return new Date(rightDate).getTime() - new Date(leftDate).getTime();
-  }), [completedCycles, legacyCompleted]);
+  }).slice(0, 15), [completedCycles, legacyCompleted]);
   const filtered = useMemo(() => {
     if (filter === 'completed') return completedEntries;
     const current = currentMatches.filter(match => filter === 'all' || match.status === filter).map(match => ({ kind: 'match' as const, match }));
